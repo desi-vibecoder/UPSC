@@ -62,6 +62,14 @@
       min-height: 100vh;
     }
 
+    .layout.sidebar-hidden {
+      grid-template-columns: 1fr;
+    }
+
+    .layout.sidebar-hidden .sidebar {
+      display: none;
+    }
+
     .topbar {
       display: none;
       position: sticky;
@@ -69,10 +77,21 @@
       z-index: 20;
       background: var(--bg);
       border-bottom: 1px solid var(--border);
-      padding: 0.65rem 1rem;
+      padding: 0.6rem 1rem;
       align-items: center;
       justify-content: space-between;
       gap: 0.75rem;
+    }
+
+    .floating-controls {
+      display: none;
+      align-items: center;
+      gap: 0.45rem;
+      margin-bottom: 1rem;
+    }
+
+    .layout.sidebar-hidden .floating-controls {
+      display: flex;
     }
 
     .sidebar {
@@ -92,7 +111,14 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 0 0.35rem;
+      padding: 0 0.2rem;
+      gap: 0.4rem;
+    }
+
+    .brand-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
     }
 
     .brand {
@@ -108,14 +134,20 @@
       border: 1px solid var(--border);
       color: var(--muted);
       border-radius: 6px;
-      padding: 0.25rem 0.5rem;
-      font-size: 0.8rem;
+      padding: 0.22rem 0.48rem;
+      font-size: 0.85rem;
+      line-height: 1.2;
       cursor: pointer;
     }
 
     .icon-btn:hover {
       color: var(--text);
       background: var(--surface-hover);
+    }
+
+    .emoji-btn {
+      font-size: 0.95rem;
+      padding: 0.2rem 0.45rem;
     }
 
     .search {
@@ -141,7 +173,7 @@
     }
 
     .folder-group {
-      margin-top: 0.35rem;
+      margin-top: 0.3rem;
     }
 
     .folder-label {
@@ -162,6 +194,17 @@
     .folder-label:hover {
       color: var(--text);
       background: var(--surface-hover);
+    }
+
+    .folder-chevron {
+      font-size: 0.7rem;
+      width: 0.75rem;
+      display: inline-block;
+      transition: transform 0.12s ease;
+    }
+
+    .folder-group:not(.collapsed) > .folder-label .folder-chevron {
+      transform: rotate(90deg);
     }
 
     .folder-items {
@@ -378,6 +421,10 @@
         display: flex;
       }
 
+      .layout.sidebar-hidden .floating-controls {
+        display: none;
+      }
+
       .sidebar {
         position: fixed;
         inset: 0 auto 0 0;
@@ -385,10 +432,15 @@
         z-index: 30;
         transform: translateX(-100%);
         transition: transform 0.18s ease;
+        display: flex !important;
       }
 
       .sidebar.open {
         transform: translateX(0);
+      }
+
+      #hideSidebarBtn {
+        display: none;
       }
 
       .main {
@@ -399,16 +451,19 @@
 </head>
 <body>
   <header class="topbar">
-    <button class="icon-btn" id="menuBtn" aria-label="Toggle navigation">Menu</button>
+    <button class="icon-btn" id="menuBtn" aria-label="Toggle sidebar">☰</button>
     <span class="brand" id="mobileBrand">UPSC</span>
-    <button class="icon-btn" id="mobileThemeBtn" aria-label="Toggle theme">Theme</button>
+    <button class="icon-btn emoji-btn" id="mobileThemeBtn" aria-label="Toggle theme" title="Toggle theme">☀️</button>
   </header>
 
-  <div class="layout">
+  <div class="layout" id="layout">
     <aside class="sidebar" id="sidebar">
       <div class="brand-row">
         <span class="brand" id="desktopBrand">UPSC</span>
-        <button class="icon-btn" id="themeBtn" aria-label="Toggle theme">Light</button>
+        <div class="brand-actions">
+          <button class="icon-btn emoji-btn" id="themeBtn" aria-label="Toggle theme" title="Toggle theme">☀️</button>
+          <button class="icon-btn" id="hideSidebarBtn" aria-label="Hide sidebar" title="Hide sidebar">«</button>
+        </div>
       </div>
       <input class="search" id="searchInput" type="search" placeholder="Filter notes..." aria-label="Filter notes" />
       <nav class="tree" id="fileTree">
@@ -418,6 +473,10 @@
 
     <main class="main" id="mainArea">
       <div class="container">
+        <div class="floating-controls">
+          <button class="icon-btn" id="showSidebarBtn" aria-label="Show sidebar" title="Show sidebar">☰</button>
+          <button class="icon-btn emoji-btn" id="floatingThemeBtn" aria-label="Toggle theme" title="Toggle theme">☀️</button>
+        </div>
         <div class="breadcrumb" id="breadcrumb"></div>
         <article class="prose" id="content">
           <div class="status">Loading...</div>
@@ -442,9 +501,11 @@
       const state = {
         files: [],
         activePath: "README.md",
-        filter: ""
+        filter: "",
+        expandedFolders: new Set()
       };
 
+      const layout = document.getElementById("layout");
       const sidebar = document.getElementById("sidebar");
       const fileTreeEl = document.getElementById("fileTree");
       const contentEl = document.getElementById("content");
@@ -452,15 +513,21 @@
       const searchInput = document.getElementById("searchInput");
       const themeBtn = document.getElementById("themeBtn");
       const mobileThemeBtn = document.getElementById("mobileThemeBtn");
+      const floatingThemeBtn = document.getElementById("floatingThemeBtn");
       const menuBtn = document.getElementById("menuBtn");
+      const hideSidebarBtn = document.getElementById("hideSidebarBtn");
+      const showSidebarBtn = document.getElementById("showSidebarBtn");
       const lightbox = document.getElementById("lightbox");
       const lightboxImg = document.getElementById("lightboxImg");
 
       function applyTheme(theme) {
         document.documentElement.setAttribute("data-theme", theme);
-        const nextLabel = theme === "dark" ? "Light" : "Dark";
-        themeBtn.textContent = nextLabel;
-        mobileThemeBtn.textContent = nextLabel;
+        const emoji = theme === "dark" ? "☀️" : "🌙";
+        const tip = theme === "dark" ? "Switch to light theme" : "Switch to dark theme";
+        [themeBtn, mobileThemeBtn, floatingThemeBtn].forEach((btn) => {
+          btn.textContent = emoji;
+          btn.title = tip;
+        });
         try { localStorage.setItem("upsc_theme", theme); } catch (_) {}
       }
 
@@ -476,10 +543,26 @@
 
       themeBtn.addEventListener("click", toggleTheme);
       mobileThemeBtn.addEventListener("click", toggleTheme);
+      floatingThemeBtn.addEventListener("click", toggleTheme);
+
+      function setDesktopSidebarHidden(hidden) {
+        layout.classList.toggle("sidebar-hidden", hidden);
+        try { localStorage.setItem("upsc_sidebar_hidden", hidden ? "1" : "0"); } catch (_) {}
+      }
+
+      const savedHidden = (() => {
+        try { return localStorage.getItem("upsc_sidebar_hidden") === "1"; } catch (_) { return false; }
+      })();
+      setDesktopSidebarHidden(savedHidden);
+
+      hideSidebarBtn.addEventListener("click", () => setDesktopSidebarHidden(true));
+      showSidebarBtn.addEventListener("click", () => setDesktopSidebarHidden(false));
 
       menuBtn.addEventListener("click", () => sidebar.classList.toggle("open"));
-      document.getElementById("mainArea").addEventListener("click", () => {
-        sidebar.classList.remove("open");
+      document.getElementById("mainArea").addEventListener("click", (e) => {
+        if (!e.target.closest("#showSidebarBtn")) {
+          sidebar.classList.remove("open");
+        }
       });
 
       function goHome() {
@@ -514,7 +597,6 @@
 
       function formatLabel(filename) {
         const base = filename.replace(/\.md$/i, "");
-        // Make PIB filenames cleaner in sidebar: YYYY-MM-DD_slug_PRID -> YYYY-MM-DD · title
         const m = base.match(/^(\d{4}-\d{2}-\d{2})_(.+?)_(\d+)$/);
         if (m) {
           const nice = m[2].replace(/-/g, " ");
@@ -542,7 +624,7 @@
         return root;
       }
 
-      function renderTreeNode(node, parentEl, depth) {
+      function renderTreeNode(node, parentEl, depth, prefix) {
         const filesSorted = [...node.files].sort((a, b) => {
           if (a === "README.md") return -1;
           if (b === "README.md") return 1;
@@ -564,21 +646,40 @@
           parentEl.appendChild(a);
         }
 
+        const isFiltering = state.filter.trim().length > 0;
         const dirNames = Object.keys(node.folders).sort((a, b) => a.localeCompare(b));
         for (const dir of dirNames) {
+          const folderPath = prefix ? `${prefix}/${dir}` : dir;
+          const isExpanded = isFiltering || state.expandedFolders.has(folderPath);
+
           const group = document.createElement("div");
-          group.className = "folder-group";
+          group.className = "folder-group" + (isExpanded ? "" : " collapsed");
 
           const label = document.createElement("div");
           label.className = "folder-label";
-          label.textContent = dir.replace(/_/g, " ");
+
+          const chevron = document.createElement("span");
+          chevron.className = "folder-chevron";
+          chevron.textContent = "▸";
+
+          const text = document.createElement("span");
+          text.textContent = dir.replace(/_/g, " ");
+
+          label.appendChild(chevron);
+          label.appendChild(text);
+
           label.addEventListener("click", () => {
-            group.classList.toggle("collapsed");
+            const collapsed = group.classList.toggle("collapsed");
+            if (collapsed) {
+              state.expandedFolders.delete(folderPath);
+            } else {
+              state.expandedFolders.add(folderPath);
+            }
           });
 
           const items = document.createElement("div");
           items.className = "folder-items";
-          renderTreeNode(node.folders[dir], items, depth + 1);
+          renderTreeNode(node.folders[dir], items, depth + 1, folderPath);
 
           group.appendChild(label);
           group.appendChild(items);
@@ -598,7 +699,7 @@
           return;
         }
         const tree = buildTree(filtered);
-        renderTreeNode(tree, fileTreeEl, 0);
+        renderTreeNode(tree, fileTreeEl, 0, "");
       }
 
       function fallbackMarkdown(md) {
