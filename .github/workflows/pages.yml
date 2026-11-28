@@ -24,24 +24,8 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Generate files.json index
-        run: |
-          python3 - <<'EOF'
-          import json, os, re
-
-          exts = re.compile(r"\.(md|png|jpe?g|webp|gif|svg|avif)$", re.I)
-          skip_dirs = {".git", ".github", "skills"}
-          files = []
-          for root, dirs, filenames in os.walk("."):
-              dirs[:] = sorted(d for d in dirs if d not in skip_dirs and not d.startswith("."))
-              for fn in sorted(filenames):
-                  if exts.search(fn):
-                      rel = os.path.relpath(os.path.join(root, fn), ".").replace(os.sep, "/")
-                      files.append(rel)
-          with open("files.json", "w", encoding="utf-8") as f:
-              json.dump({"files": files}, f, indent=2)
-          print(f"Indexed {len(files)} files")
-          EOF
+      - name: Build files.json and graph.json index
+        run: python3 scripts/build_index.py
 
       - name: Setup Pages
         uses: actions/configure-pages@v5

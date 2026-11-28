@@ -1,9 +1,20 @@
+---
+date: 2026-11-28
+prid: 2343068
+tags: [PIB, CurrentAffairs, Prelims, GS3, MinistryofRailways]
+---
+
 # Indian Railways Achieves Breakthrough in 5.3-km-long Tunnel No. 10 of Sivok-Rangpo New Line Project
 
 - **Ministry / Department:** Ministry of Railways
 - **Posted On:** 28 NOV 2026 4:59PM by PIB Delhi
 - **PRID:** 2343068
 - **Source:** https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2343068
+
+## Related UPSC Syllabus
+
+- [[prelims/GS/syllabus|Prelims GS Syllabus]]
+- [[mains/GS_3/syllabus|Mains GS-3 Syllabus (Economy, Infra, S&T, Environment, Security)]]
 
 ## Key Highlights
 
@@ -26,7 +37,5 @@ The 45-km Sivok-Rangpo broad gauge new line project passes through Darjeeling an
 The project also includes 23 bridges and will serve the stations of Sivok, Riyang, Melli and Rangpo, along with an underground halt at Teesta Bazaar. At Sivok, the line will connect with the existing New Jalpaiguri-Alipurduar railway route, linking Sikkim to the national railway network.
 
 Once operational, the Sivok-Rangpo railway line will provide direct railway connectivity to Sikkim. It will offer residents and tourists a safer, faster and more reliable alternative to National Highway 10. The rail link is also expected to facilitate the movement of essential goods, provide local businesses with better access to markets and give a boost to tourism in the state.
-
-*
 
 **Dharmendra Tewari / Dr. Nayan Solanki / Vikas Jha**

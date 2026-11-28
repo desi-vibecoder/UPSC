@@ -16,6 +16,8 @@
       --muted: #8b949e;
       --accent: #6cb6ff;
       --code-bg: #151b26;
+      --tag-bg: rgba(108, 182, 255, 0.1);
+      --tag-border: rgba(108, 182, 255, 0.25);
       --shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
     }
 
@@ -29,6 +31,8 @@
       --muted: #656d76;
       --accent: #0969da;
       --code-bg: #f3f4f6;
+      --tag-bg: rgba(9, 105, 218, 0.08);
+      --tag-border: rgba(9, 105, 218, 0.22);
       --shadow: 0 8px 28px rgba(0, 0, 0, 0.1);
     }
 
@@ -81,6 +85,12 @@
       align-items: center;
       justify-content: space-between;
       gap: 0.75rem;
+    }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
     }
 
     .floating-controls {
@@ -140,9 +150,11 @@
       cursor: pointer;
     }
 
-    .icon-btn:hover {
+    .icon-btn:hover,
+    .icon-btn.active {
       color: var(--text);
       background: var(--surface-hover);
+      border-color: var(--accent);
     }
 
     .emoji-btn {
@@ -245,7 +257,7 @@
     }
 
     .main {
-      padding: 2.25rem 1.75rem 4rem;
+      padding: 2rem 1.75rem 4rem;
       min-width: 0;
     }
 
@@ -254,11 +266,51 @@
       margin: 0 auto;
     }
 
+    .doc-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-bottom: 0.85rem;
+    }
+
     .breadcrumb {
       font-size: 0.8rem;
       color: var(--muted);
-      margin-bottom: 1.25rem;
       word-break: break-word;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .tag-pill,
+    .inline-tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      line-height: 1.4;
+      padding: 0.12rem 0.52rem;
+      border-radius: 999px;
+      background: var(--tag-bg);
+      border: 1px solid var(--tag-border);
+      color: var(--accent);
+      cursor: pointer;
+    }
+
+    .tag-pill:hover,
+    .inline-tag:hover {
+      text-decoration: none;
+      filter: brightness(1.15);
+    }
+
+    .wikilink.unresolved {
+      color: var(--muted);
+      border-bottom: 1px dashed var(--muted);
+      cursor: help;
     }
 
     article.prose h1,
@@ -382,6 +434,206 @@
       color: var(--muted);
     }
 
+    /* Backlinks panel */
+    .backlinks-panel {
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .backlinks-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 0.85rem;
+    }
+
+    .backlinks-title {
+      font-size: 0.84rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .backlink-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+
+    .backlink-card {
+      display: block;
+      padding: 0.75rem 0.9rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text);
+      transition: border-color 0.12s ease, background 0.12s ease;
+    }
+
+    .backlink-card:hover {
+      border-color: var(--accent);
+      background: var(--surface-hover);
+      text-decoration: none;
+    }
+
+    .backlink-source {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .backlink-path {
+      font-size: 0.75rem;
+      color: var(--muted);
+      margin-top: 0.1rem;
+    }
+
+    .backlink-snippet {
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin-top: 0.35rem;
+      line-height: 1.5;
+    }
+
+    /* Graph view */
+    .graph-view {
+      display: none;
+      flex-direction: column;
+      gap: 0.75rem;
+      height: calc(100vh - 4.5rem);
+      min-height: 460px;
+    }
+
+    .graph-view.active {
+      display: flex;
+    }
+
+    .reader-view.hidden {
+      display: none;
+    }
+
+    .graph-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      padding: 0.55rem 0.75rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.82rem;
+    }
+
+    .graph-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .graph-toggle-group {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    .graph-toggle-btn {
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      padding: 0.25rem 0.6rem;
+      font-size: 0.8rem;
+      cursor: pointer;
+    }
+
+    .graph-toggle-btn.active {
+      background: var(--surface-hover);
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .graph-check {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      color: var(--muted);
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .graph-canvas-wrap {
+      position: relative;
+      flex: 1;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    #graphCanvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+      cursor: grab;
+    }
+
+    #graphCanvas:active {
+      cursor: grabbing;
+    }
+
+    .graph-legend {
+      position: absolute;
+      left: 0.75rem;
+      bottom: 0.7rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      padding: 0.35rem 0.6rem;
+      background: rgba(11, 14, 20, 0.75);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 0.74rem;
+      color: var(--muted);
+      pointer-events: none;
+    }
+
+    [data-theme="light"] .graph-legend {
+      background: rgba(255, 255, 255, 0.88);
+    }
+
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+
+    .legend-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    .graph-tooltip {
+      position: absolute;
+      pointer-events: none;
+      display: none;
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.3rem 0.55rem;
+      font-size: 0.78rem;
+      max-width: 280px;
+      box-shadow: var(--shadow);
+      z-index: 10;
+    }
+
     .status {
       color: var(--muted);
       font-size: 0.92rem;
@@ -446,6 +698,10 @@
       .main {
         padding: 1.4rem 1.1rem 3rem;
       }
+
+      .graph-view {
+        height: calc(100vh - 6.5rem);
+      }
     }
   </style>
 </head>
@@ -453,7 +709,10 @@
   <header class="topbar">
     <button class="icon-btn" id="menuBtn" aria-label="Toggle sidebar">☰</button>
     <span class="brand" id="mobileBrand">UPSC</span>
-    <button class="icon-btn emoji-btn" id="mobileThemeBtn" aria-label="Toggle theme" title="Toggle theme">☀️</button>
+    <div class="topbar-actions">
+      <button class="icon-btn emoji-btn" id="mobileGraphBtn" aria-label="Toggle linking web" title="Linking web">🕸️</button>
+      <button class="icon-btn emoji-btn" id="mobileThemeBtn" aria-label="Toggle theme" title="Toggle theme">☀️</button>
+    </div>
   </header>
 
   <div class="layout" id="layout">
@@ -461,11 +720,12 @@
       <div class="brand-row">
         <span class="brand" id="desktopBrand">UPSC</span>
         <div class="brand-actions">
+          <button class="icon-btn emoji-btn" id="graphBtn" aria-label="Toggle linking web" title="Linking web">🕸️</button>
           <button class="icon-btn emoji-btn" id="themeBtn" aria-label="Toggle theme" title="Toggle theme">☀️</button>
           <button class="icon-btn" id="hideSidebarBtn" aria-label="Hide sidebar" title="Hide sidebar">«</button>
         </div>
       </div>
-      <input class="search" id="searchInput" type="search" placeholder="Filter notes..." aria-label="Filter notes" />
+      <input class="search" id="searchInput" type="search" placeholder="Filter notes or #tags..." aria-label="Filter notes or tags" />
       <nav class="tree" id="fileTree">
         <div class="status">Loading notes...</div>
       </nav>
@@ -475,12 +735,57 @@
       <div class="container">
         <div class="floating-controls">
           <button class="icon-btn" id="showSidebarBtn" aria-label="Show sidebar" title="Show sidebar">☰</button>
+          <button class="icon-btn emoji-btn" id="floatingGraphBtn" aria-label="Toggle linking web" title="Linking web">🕸️</button>
           <button class="icon-btn emoji-btn" id="floatingThemeBtn" aria-label="Toggle theme" title="Toggle theme">☀️</button>
         </div>
-        <div class="breadcrumb" id="breadcrumb"></div>
-        <article class="prose" id="content">
-          <div class="status">Loading...</div>
-        </article>
+
+        <section class="reader-view" id="readerView">
+          <div class="doc-header">
+            <div class="breadcrumb" id="breadcrumb"></div>
+            <button class="icon-btn" id="localGraphJumpBtn" title="View local connections">Local Web</button>
+          </div>
+          <div class="tag-row" id="tagRow"></div>
+          <article class="prose" id="content">
+            <div class="status">Loading...</div>
+          </article>
+          <section class="backlinks-panel" id="backlinksPanel" style="display:none;"></section>
+        </section>
+
+        <section class="graph-view" id="graphView">
+          <div class="graph-toolbar">
+            <div class="graph-controls">
+              <div class="graph-toggle-group">
+                <button class="graph-toggle-btn active" id="modeGlobalBtn">Global</button>
+                <button class="graph-toggle-btn" id="modeLocalBtn">Local</button>
+              </div>
+              <div class="graph-toggle-group" id="hopGroup" style="display:none;">
+                <button class="graph-toggle-btn active" id="hop1Btn">1-hop</button>
+                <button class="graph-toggle-btn" id="hop2Btn">2-hop</button>
+              </div>
+              <label class="graph-check">
+                <input type="checkbox" id="showTagsCheck" checked />
+                <span>#tags</span>
+              </label>
+            </div>
+            <div class="graph-controls">
+              <button class="icon-btn" id="zoomInBtn" title="Zoom in">+</button>
+              <button class="icon-btn" id="zoomOutBtn" title="Zoom out">−</button>
+              <button class="icon-btn" id="zoomResetBtn" title="Reset view">Reset</button>
+              <button class="icon-btn" id="closeGraphBtn" title="Back to note">✕</button>
+            </div>
+          </div>
+          <div class="graph-canvas-wrap" id="graphCanvasWrap">
+            <canvas id="graphCanvas"></canvas>
+            <div class="graph-tooltip" id="graphTooltip"></div>
+            <div class="graph-legend">
+              <span class="legend-item"><i class="legend-dot" style="background:#38bdf8"></i>Prelims</span>
+              <span class="legend-item"><i class="legend-dot" style="background:#a78bfa"></i>Mains</span>
+              <span class="legend-item"><i class="legend-dot" style="background:#34d399"></i>Interview</span>
+              <span class="legend-item"><i class="legend-dot" style="background:#fbbf24"></i>Current Affairs</span>
+              <span class="legend-item"><i class="legend-dot" style="background:#64748b"></i>#Tag</span>
+            </div>
+          </div>
+        </section>
       </div>
     </main>
   </div>
@@ -498,11 +803,26 @@
       const REPO = "UPSC";
       const BRANCH = "main";
 
+      const GROUP_COLORS = {
+        prelims: "#38bdf8",
+        mains: "#a78bfa",
+        interview: "#34d399",
+        Current_Affairs: "#fbbf24",
+        root: "#6cb6ff",
+        tag: "#64748b"
+      };
+
       const state = {
         files: [],
+        graph: { nodes: [], edges: [], backlinks: {}, tagNodes: {}, aliases: {} },
+        nodeById: {},
         activePath: "README.md",
         filter: "",
-        expandedFolders: new Set()
+        expandedFolders: new Set(),
+        graphOpen: false,
+        graphMode: "global",
+        localHops: 1,
+        showTags: true
       };
 
       const layout = document.getElementById("layout");
@@ -510,10 +830,29 @@
       const fileTreeEl = document.getElementById("fileTree");
       const contentEl = document.getElementById("content");
       const breadcrumbEl = document.getElementById("breadcrumb");
+      const tagRowEl = document.getElementById("tagRow");
+      const backlinksPanelEl = document.getElementById("backlinksPanel");
       const searchInput = document.getElementById("searchInput");
+
       const themeBtn = document.getElementById("themeBtn");
       const mobileThemeBtn = document.getElementById("mobileThemeBtn");
       const floatingThemeBtn = document.getElementById("floatingThemeBtn");
+
+      const graphBtn = document.getElementById("graphBtn");
+      const mobileGraphBtn = document.getElementById("mobileGraphBtn");
+      const floatingGraphBtn = document.getElementById("floatingGraphBtn");
+      const localGraphJumpBtn = document.getElementById("localGraphJumpBtn");
+      const closeGraphBtn = document.getElementById("closeGraphBtn");
+
+      const readerView = document.getElementById("readerView");
+      const graphView = document.getElementById("graphView");
+      const modeGlobalBtn = document.getElementById("modeGlobalBtn");
+      const modeLocalBtn = document.getElementById("modeLocalBtn");
+      const hopGroup = document.getElementById("hopGroup");
+      const hop1Btn = document.getElementById("hop1Btn");
+      const hop2Btn = document.getElementById("hop2Btn");
+      const showTagsCheck = document.getElementById("showTagsCheck");
+
       const menuBtn = document.getElementById("menuBtn");
       const hideSidebarBtn = document.getElementById("hideSidebarBtn");
       const showSidebarBtn = document.getElementById("showSidebarBtn");
@@ -529,6 +868,7 @@
           btn.title = tip;
         });
         try { localStorage.setItem("upsc_theme", theme); } catch (_) {}
+        if (state.graphOpen) graphEngine.draw();
       }
 
       const savedTheme = (() => {
@@ -548,6 +888,7 @@
       function setDesktopSidebarHidden(hidden) {
         layout.classList.toggle("sidebar-hidden", hidden);
         try { localStorage.setItem("upsc_sidebar_hidden", hidden ? "1" : "0"); } catch (_) {}
+        if (state.graphOpen) setTimeout(() => graphEngine.resize(), 40);
       }
 
       const savedHidden = (() => {
@@ -566,6 +907,7 @@
       });
 
       function goHome() {
+        setGraphOpen(false);
         navigateTo("README.md");
       }
       document.getElementById("desktopBrand").addEventListener("click", goHome);
@@ -582,6 +924,51 @@
         }
       });
 
+      function setGraphOpen(open, mode) {
+        state.graphOpen = open;
+        if (mode) state.graphMode = mode;
+        readerView.classList.toggle("hidden", open);
+        graphView.classList.toggle("active", open);
+        [graphBtn, mobileGraphBtn, floatingGraphBtn].forEach((b) => b.classList.toggle("active", open));
+        modeGlobalBtn.classList.toggle("active", state.graphMode === "global");
+        modeLocalBtn.classList.toggle("active", state.graphMode === "local");
+        hopGroup.style.display = state.graphMode === "local" ? "inline-flex" : "none";
+        if (open) {
+          graphEngine.rebuild();
+        }
+      }
+
+      [graphBtn, mobileGraphBtn, floatingGraphBtn].forEach((btn) => {
+        btn.addEventListener("click", () => setGraphOpen(!state.graphOpen));
+      });
+      localGraphJumpBtn.addEventListener("click", () => setGraphOpen(true, "local"));
+      closeGraphBtn.addEventListener("click", () => setGraphOpen(false));
+
+      modeGlobalBtn.addEventListener("click", () => {
+        state.graphMode = "global";
+        setGraphOpen(true, "global");
+      });
+      modeLocalBtn.addEventListener("click", () => {
+        state.graphMode = "local";
+        setGraphOpen(true, "local");
+      });
+      hop1Btn.addEventListener("click", () => {
+        state.localHops = 1;
+        hop1Btn.classList.add("active");
+        hop2Btn.classList.remove("active");
+        graphEngine.rebuild();
+      });
+      hop2Btn.addEventListener("click", () => {
+        state.localHops = 2;
+        hop2Btn.classList.add("active");
+        hop1Btn.classList.remove("active");
+        graphEngine.rebuild();
+      });
+      showTagsCheck.addEventListener("change", () => {
+        state.showTags = showTagsCheck.checked;
+        graphEngine.rebuild();
+      });
+
       function resolvePath(baseFile, relPath) {
         if (/^(https?:|mailto:|#|data:)/i.test(relPath)) return relPath;
         const clean = relPath.replace(/^\.\//, "");
@@ -593,6 +980,34 @@
           else parts.push(seg);
         }
         return parts.join("/");
+      }
+
+      function resolveWikiTarget(rawTarget, sourceFile) {
+        const clean = rawTarget.trim();
+        const [pathPart, headingPart] = clean.split("#", 2);
+        const target = pathPart.trim();
+        const heading = headingPart ? headingPart.trim() : "";
+
+        const aliases = state.graph.aliases || {};
+        const key = target.replace(/^\.\//, "").replace(/^\/+/, "").toLowerCase();
+        if (aliases[key]) {
+          return { path: aliases[key], heading, resolved: true };
+        }
+        const rel = resolvePath(sourceFile, target).toLowerCase();
+        if (aliases[rel]) {
+          return { path: aliases[rel], heading, resolved: true };
+        }
+        const exactFile = state.files.find((f) => f.toLowerCase() === key || f.toLowerCase() === rel);
+        if (exactFile) {
+          return { path: exactFile, heading, resolved: true };
+        }
+        const baseMatch = state.files.find(
+          (f) => f.split("/").pop().toLowerCase() === key || f.split("/").pop().replace(/\.md$/i, "").toLowerCase() === key
+        );
+        if (baseMatch) {
+          return { path: baseMatch, heading, resolved: true };
+        }
+        return { path: target, heading, resolved: false };
       }
 
       function formatLabel(filename) {
@@ -640,6 +1055,7 @@
           a.textContent = formatLabel(name);
           a.addEventListener("click", (e) => {
             e.preventDefault();
+            setGraphOpen(false);
             navigateTo(filePath);
             sidebar.classList.remove("open");
           });
@@ -670,11 +1086,8 @@
 
           label.addEventListener("click", () => {
             const collapsed = group.classList.toggle("collapsed");
-            if (collapsed) {
-              state.expandedFolders.delete(folderPath);
-            } else {
-              state.expandedFolders.add(folderPath);
-            }
+            if (collapsed) state.expandedFolders.delete(folderPath);
+            else state.expandedFolders.add(folderPath);
           });
 
           const items = document.createElement("div");
@@ -688,18 +1101,98 @@
       }
 
       function renderSidebar() {
-        const q = state.filter.trim().toLowerCase();
-        const filtered = q
-          ? state.files.filter((p) => p.toLowerCase().includes(q) || formatLabel(p.split("/").pop()).toLowerCase().includes(q))
-          : state.files;
+        const rawQ = state.filter.trim();
+        const q = rawQ.toLowerCase();
+        let filtered = state.files;
+
+        if (q) {
+          if (q.startsWith("#")) {
+            const tagNeedle = q.slice(1);
+            filtered = state.files.filter((p) => {
+              const node = state.nodeById[p];
+              return node && (node.tags || []).some((t) => t.toLowerCase().includes(tagNeedle));
+            });
+          } else {
+            filtered = state.files.filter((p) => {
+              const node = state.nodeById[p];
+              const tagsStr = node ? (node.tags || []).join(" ").toLowerCase() : "";
+              return (
+                p.toLowerCase().includes(q) ||
+                formatLabel(p.split("/").pop()).toLowerCase().includes(q) ||
+                tagsStr.includes(q)
+              );
+            });
+          }
+        }
 
         fileTreeEl.innerHTML = "";
         if (!filtered.length) {
-          fileTreeEl.innerHTML = '<div class="status">No matching files.</div>';
+          fileTreeEl.innerHTML = '<div class="status">No matching notes.</div>';
           return;
         }
         const tree = buildTree(filtered);
         renderTreeNode(tree, fileTreeEl, 0, "");
+      }
+
+      function filterByTag(tag) {
+        searchInput.value = "#" + tag;
+        state.filter = "#" + tag;
+        renderSidebar();
+        if (window.innerWidth <= 820) sidebar.classList.add("open");
+        else setDesktopSidebarHidden(false);
+      }
+
+      function stripFrontmatter(md) {
+        const m = md.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?/);
+        if (!m) return { body: md };
+        return { body: md.slice(m[0].length) };
+      }
+
+      function preprocessObsidianMarkdown(md, filePath) {
+        // Split around fenced code blocks and inline code so code stays literal
+        const segments = md.split(/(```[\s\S]*?```|`[^`\n]+`)/g);
+        return segments
+          .map((seg, idx) => {
+            if (idx % 2 === 1) return seg;
+
+            // ![[embed]] -> markdown image or wikilink
+            seg = seg.replace(/!\[\[([^\[\]\n]+?)\]\]/g, (_, inner) => {
+              const [rawT, alias] = inner.split("|", 2);
+              const res = resolveWikiTarget(rawT, filePath);
+              const alt = (alias || rawT).trim();
+              if (IMAGE_EXTS.test(res.path)) {
+                return `![${alt}](${res.path})`;
+              }
+              return `[[${inner}]]`;
+            });
+
+            // [[target|alias]] / [[target]] -> HTML/placeholder link
+            seg = seg.replace(/\[\[([^\[\]\n]+?)\]\]/g, (_, inner) => {
+              const [rawT, alias] = inner.split("|", 2);
+              const res = resolveWikiTarget(rawT, filePath);
+              const label = (alias || rawT.replace(/#.*$/, "")).trim();
+              if (res.resolved) {
+                const headingAttr = res.heading ? ` data-heading="${res.heading.replace(/"/g, "&quot;")}"` : "";
+                const href = `#${encodeURIComponent(res.path)}`;
+                return `<a href="${href}" class="wikilink" data-repo-link="${res.path}"${headingAttr}>${label}</a>`;
+              }
+              return `<span class="wikilink unresolved" title="Unresolved note: ${res.path.replace(/"/g, "&quot;")}">${label}</span>`;
+            });
+
+            // Inline #tags (outside heading hashes & URLs)
+            seg = seg
+              .split("\n")
+              .map((line) => {
+                if (/^\s*#{1,6}\s+/.test(line)) return line;
+                return line.replace(/(^|[\s,(])#([A-Za-z][A-Za-z0-9_/-]{0,40})(?=$|[\s,.;:!?)\]])/g, (_, pre, tag) => {
+                  return `${pre}<span class="inline-tag" data-tag="${tag}" role="button" tabindex="0">#${tag}</span>`;
+                });
+              })
+              .join("\n");
+
+            return seg;
+          })
+          .join("");
       }
 
       function fallbackMarkdown(md) {
@@ -717,6 +1210,9 @@
       }
 
       function renderMarkdown(md, filePath) {
+        const { body } = stripFrontmatter(md);
+        const processed = preprocessObsidianMarkdown(body, filePath);
+
         if (window.marked) {
           const renderer = new marked.Renderer();
           renderer.image = function (token) {
@@ -737,26 +1233,113 @@
             if (isExternal) {
               return `<a href="${resolved}" target="_blank" rel="noopener noreferrer">${text}</a>`;
             }
-            return `<a href="#${encodeURIComponent(resolved)}" data-repo-link="${resolved}">${text}</a>`;
+            const [rawPathOnly, headingOnly] = resolved.split("#", 2);
+            const targetBase = rawPathOnly || filePath;
+            const aliased = state.files.includes(targetBase)
+              ? targetBase
+              : ((state.graph.aliases || {})[targetBase.toLowerCase()] || targetBase);
+            const headingAttr = headingOnly ? ` data-heading="${headingOnly.replace(/"/g, "&quot;")}"` : "";
+            return `<a href="#${encodeURIComponent(aliased)}" data-repo-link="${aliased}"${headingAttr}>${text}</a>`;
           };
-          const rawHtml = marked.parse(md, { renderer, gfm: true, breaks: false });
+          const rawHtml = marked.parse(processed, { renderer, gfm: true, breaks: false });
           if (window.DOMPurify) {
             return DOMPurify.sanitize(rawHtml, {
-              ADD_ATTR: ["referrerpolicy", "target", "rel", "loading", "data-repo-link"]
+              ADD_ATTR: ["referrerpolicy", "target", "rel", "loading", "data-repo-link", "data-heading", "data-tag", "class", "title", "role", "tabindex"]
             });
           }
           return rawHtml;
         }
-        return `<p>${fallbackMarkdown(md)}</p>`;
+        return `<p>${fallbackMarkdown(processed)}</p>`;
       }
 
-      async function loadFile(filePath) {
+      function renderTagsAndBacklinks(filePath) {
+        const node = state.nodeById[filePath];
+        const tags = node ? node.tags || [] : [];
+        tagRowEl.innerHTML = "";
+        for (const tag of tags) {
+          const pill = document.createElement("span");
+          pill.className = "tag-pill";
+          pill.textContent = "#" + tag;
+          pill.title = `Filter notes tagged #${tag}`;
+          pill.addEventListener("click", () => filterByTag(tag));
+          tagRowEl.appendChild(pill);
+        }
+
+        const backlinks = (state.graph.backlinks || {})[filePath] || [];
+        if (!backlinks.length) {
+          backlinksPanelEl.style.display = "none";
+          backlinksPanelEl.innerHTML = "";
+          return;
+        }
+
+        backlinksPanelEl.style.display = "block";
+        backlinksPanelEl.innerHTML = "";
+
+        const hdr = document.createElement("div");
+        hdr.className = "backlinks-header";
+        const h = document.createElement("h3");
+        h.className = "backlinks-title";
+        h.textContent = `Linked Mentions (${backlinks.length})`;
+        hdr.appendChild(h);
+        backlinksPanelEl.appendChild(hdr);
+
+        const list = document.createElement("div");
+        list.className = "backlink-list";
+
+        for (const bl of backlinks) {
+          const card = document.createElement("a");
+          card.className = "backlink-card";
+          card.href = "#" + encodeURIComponent(bl.source);
+          card.addEventListener("click", (e) => {
+            e.preventDefault();
+            navigateTo(bl.source);
+          });
+
+          const srcTitle = document.createElement("div");
+          srcTitle.className = "backlink-source";
+          srcTitle.textContent = bl.sourceTitle || bl.source;
+
+          const srcPath = document.createElement("div");
+          srcPath.className = "backlink-path";
+          srcPath.textContent = bl.source;
+
+          card.appendChild(srcTitle);
+          card.appendChild(srcPath);
+
+          if (bl.snippet) {
+            const snip = document.createElement("div");
+            snip.className = "backlink-snippet";
+            snip.textContent = bl.snippet;
+            card.appendChild(snip);
+          }
+          list.appendChild(card);
+        }
+
+        backlinksPanelEl.appendChild(list);
+      }
+
+      function scrollToHeading(headingText) {
+        if (!headingText) return;
+        const norm = headingText.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+        const headings = contentEl.querySelectorAll("h1, h2, h3, h4, h5, h6");
+        for (const h of headings) {
+          const hNorm = h.textContent.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+          if (hNorm === norm || h.textContent.trim().toLowerCase() === headingText.toLowerCase()) {
+            h.scrollIntoView({ behavior: "smooth", block: "start" });
+            break;
+          }
+        }
+      }
+
+      async function loadFile(filePath, headingTarget) {
         state.activePath = filePath;
         renderSidebar();
         breadcrumbEl.textContent = filePath;
         document.title = `${formatLabel(filePath.split("/").pop())} — UPSC`;
 
         if (IMAGE_EXTS.test(filePath)) {
+          tagRowEl.innerHTML = "";
+          backlinksPanelEl.style.display = "none";
           contentEl.innerHTML = `<figure class="media"><img class="standalone-photo" src="${encodeURI(filePath)}" alt="${filePath}" referrerpolicy="no-referrer" /></figure>`;
           attachMediaHandlers();
           return;
@@ -770,9 +1353,16 @@
           contentEl.innerHTML = renderMarkdown(text, filePath);
           attachMediaHandlers();
           attachRepoLinkHandlers();
-          window.scrollTo({ top: 0, behavior: "instant" });
+          attachInlineTagHandlers();
+          renderTagsAndBacklinks(filePath);
+          if (headingTarget) {
+            scrollToHeading(headingTarget);
+          } else {
+            window.scrollTo({ top: 0, behavior: "instant" });
+          }
         } catch (err) {
           contentEl.innerHTML = `<div class="status">Could not load <code>${filePath}</code> (${err.message}).</div>`;
+          renderTagsAndBacklinks(filePath);
         }
       }
 
@@ -791,26 +1381,47 @@
         contentEl.querySelectorAll("a[data-repo-link]").forEach((a) => {
           a.addEventListener("click", (e) => {
             const target = a.getAttribute("data-repo-link");
+            const heading = a.getAttribute("data-heading") || "";
             if (target) {
               e.preventDefault();
-              navigateTo(target);
+              navigateTo(target, heading);
             }
           });
         });
       }
 
-      function navigateTo(filePath) {
+      function attachInlineTagHandlers() {
+        contentEl.querySelectorAll("[data-tag]").forEach((el) => {
+          el.addEventListener("click", (e) => {
+            e.preventDefault();
+            filterByTag(el.getAttribute("data-tag"));
+          });
+          el.addEventListener("keydown", (e) => {
+            if (e.key === "Enter" || e.key === " ") {
+              e.preventDefault();
+              filterByTag(el.getAttribute("data-tag"));
+            }
+          });
+        });
+      }
+
+      function navigateTo(filePath, headingTarget) {
         const clean = filePath.replace(/^#/, "");
-        if (decodeURIComponent(window.location.hash.slice(1)) !== clean) {
+        const currentHash = decodeURIComponent(window.location.hash.slice(1));
+        if (currentHash !== clean) {
+          state.pendingHeading = headingTarget || "";
           window.location.hash = encodeURIComponent(clean);
         } else {
-          loadFile(clean);
+          loadFile(clean, headingTarget || "");
         }
       }
 
       window.addEventListener("hashchange", () => {
         const target = decodeURIComponent(window.location.hash.slice(1)) || "README.md";
-        loadFile(target);
+        const heading = state.pendingHeading || "";
+        state.pendingHeading = "";
+        if (state.graphOpen) setGraphOpen(false);
+        loadFile(target, heading);
       });
 
       searchInput.addEventListener("input", (e) => {
@@ -818,13 +1429,431 @@
         renderSidebar();
       });
 
-      async function loadFileIndex() {
+      // --- Interactive Force-Directed Linking Web ---
+      const graphEngine = (() => {
+        const canvas = document.getElementById("graphCanvas");
+        const wrap = document.getElementById("graphCanvasWrap");
+        const tooltip = document.getElementById("graphTooltip");
+        const ctx = canvas.getContext("2d");
+
+        let width = 600;
+        let height = 460;
+        let dpr = window.devicePixelRatio || 1;
+        let nodes = [];
+        let links = [];
+        let animId = null;
+        let alpha = 0;
+        let hovered = null;
+        let draggingNode = null;
+        let panning = false;
+        let dragMoved = false;
+        let panStart = { x: 0, y: 0 };
+        let cam = { x: 0, y: 0, scale: 1 };
+
+        function resize() {
+          const rect = wrap.getBoundingClientRect();
+          if (!rect.width || !rect.height) return;
+          width = rect.width;
+          height = rect.height;
+          dpr = window.devicePixelRatio || 1;
+          canvas.width = Math.floor(width * dpr);
+          canvas.height = Math.floor(height * dpr);
+          draw();
+        }
+
+        function screenToWorld(sx, sy) {
+          return {
+            x: (sx - width / 2 - cam.x) / cam.scale,
+            y: (sy - height / 2 - cam.y) / cam.scale
+          };
+        }
+
+        function buildGraphData() {
+          const g = state.graph;
+          const allNotes = g.nodes || [];
+          const allEdges = g.edges || [];
+          const tagMap = g.tagNodes || {};
+
+          let rawNodes = [];
+          let rawEdges = [];
+
+          // Build adjacency for local mode
+          const adj = new Map();
+          const addAdj = (u, v) => {
+            if (!adj.has(u)) adj.set(u, new Set());
+            if (!adj.has(v)) adj.set(v, new Set());
+            adj.get(u).add(v);
+            adj.get(v).add(u);
+          };
+
+          allEdges.forEach((e) => addAdj(e.source, e.target));
+          if (state.showTags) {
+            Object.entries(tagMap).forEach(([tag, noteList]) => {
+              const tid = `tag:${tag}`;
+              noteList.forEach((n) => addAdj(n, tid));
+            });
+          }
+
+          let allowed = null;
+          if (state.graphMode === "local") {
+            allowed = new Set([state.activePath]);
+            let frontier = [state.activePath];
+            for (let hop = 0; hop < state.localHops; hop++) {
+              const next = [];
+              for (const u of frontier) {
+                for (const v of adj.get(u) || []) {
+                  if (!allowed.has(v)) {
+                    allowed.add(v);
+                    next.push(v);
+                  }
+                }
+              }
+              frontier = next;
+            }
+          }
+
+          const noteSet = new Set();
+          allNotes.forEach((n, idx) => {
+            if (allowed && !allowed.has(n.id)) return;
+            noteSet.add(n.id);
+            const angle = (idx / Math.max(1, allNotes.length)) * Math.PI * 2;
+            const radius = 120 + (idx % 3) * 35;
+            rawNodes.push({
+              id: n.id,
+              label: n.id === "README.md" ? "README" : formatLabel(n.id.split("/").pop()),
+              fullTitle: n.title,
+              group: n.group,
+              isTag: false,
+              degree: (n.inCount || 0) + (n.outCount || 0),
+              x: Math.cos(angle) * radius,
+              y: Math.sin(angle) * radius,
+              vx: 0,
+              vy: 0
+            });
+          });
+
+          if (state.showTags) {
+            Object.entries(tagMap).forEach(([tag, noteList], idx) => {
+              const tid = `tag:${tag}`;
+              if (allowed && !allowed.has(tid)) return;
+              const angle = (idx / Math.max(1, Object.keys(tagMap).length)) * Math.PI * 2 + 0.4;
+              rawNodes.push({
+                id: tid,
+                label: `#${tag}`,
+                fullTitle: `Tag #${tag} (${noteList.length})`,
+                group: "tag",
+                isTag: true,
+                tagName: tag,
+                degree: noteList.length,
+                x: Math.cos(angle) * 190,
+                y: Math.sin(angle) * 190,
+                vx: 0,
+                vy: 0
+              });
+              noteList.forEach((nId) => {
+                if (noteSet.has(nId)) {
+                  rawEdges.push({ source: nId, target: tid, isTagEdge: true });
+                }
+              });
+            });
+          }
+
+          allEdges.forEach((e) => {
+            if (noteSet.has(e.source) && noteSet.has(e.target)) {
+              rawEdges.push({ source: e.source, target: e.target, isTagEdge: false });
+            }
+          });
+
+          const byId = new Map(rawNodes.map((n) => [n.id, n]));
+          nodes = rawNodes;
+          links = rawEdges
+            .map((e) => ({ source: byId.get(e.source), target: byId.get(e.target), isTagEdge: e.isTagEdge }))
+            .filter((e) => e.source && e.target);
+        }
+
+        function rebuild() {
+          cam = { x: 0, y: 0, scale: 1 };
+          hovered = null;
+          buildGraphData();
+          resize();
+          alpha = 1.0;
+          if (!animId) tick();
+        }
+
+        function tick() {
+          if (alpha > 0.01 || draggingNode) {
+            const repulse = 2600;
+            const kSpring = 0.035;
+            const springLen = 105;
+            const centerGravity = 0.015;
+
+            for (let i = 0; i < nodes.length; i++) {
+              const a = nodes[i];
+              for (let j = i + 1; j < nodes.length; j++) {
+                const b = nodes[j];
+                let dx = b.x - a.x;
+                let dy = b.y - a.y;
+                let distSq = dx * dx + dy * dy + 0.01;
+                if (distSq > 160000) continue;
+                const force = (repulse / distSq) * alpha;
+                const dist = Math.sqrt(distSq);
+                const fx = (dx / dist) * force;
+                const fy = (dy / dist) * force;
+                a.vx -= fx;
+                a.vy -= fy;
+                b.vx += fx;
+                b.vy += fy;
+              }
+            }
+
+            for (const e of links) {
+              const dx = e.target.x - e.source.x;
+              const dy = e.target.y - e.source.y;
+              const dist = Math.sqrt(dx * dx + dy * dy) || 1;
+              const targetLen = e.isTagEdge ? 80 : springLen;
+              const force = (dist - targetLen) * kSpring * alpha;
+              const fx = (dx / dist) * force;
+              const fy = (dy / dist) * force;
+              e.source.vx += fx;
+              e.source.vy += fy;
+              e.target.vx -= fx;
+              e.target.vy -= fy;
+            }
+
+            for (const n of nodes) {
+              if (n === draggingNode) continue;
+              n.vx -= n.x * centerGravity * alpha;
+              n.vy -= n.y * centerGravity * alpha;
+              n.vx *= 0.82;
+              n.vy *= 0.82;
+              n.x += n.vx;
+              n.y += n.vy;
+            }
+
+            alpha *= 0.985;
+            draw();
+            animId = requestAnimationFrame(tick);
+          } else {
+            animId = null;
+            draw();
+          }
+        }
+
+        function draw() {
+          const isLight = document.documentElement.getAttribute("data-theme") === "light";
+          ctx.save();
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+          ctx.clearRect(0, 0, width, height);
+
+          ctx.translate(width / 2 + cam.x, height / 2 + cam.y);
+          ctx.scale(cam.scale, cam.scale);
+
+          const neighborIds = new Set();
+          if (hovered) {
+            neighborIds.add(hovered.id);
+            links.forEach((e) => {
+              if (e.source === hovered) neighborIds.add(e.target.id);
+              if (e.target === hovered) neighborIds.add(e.source.id);
+            });
+          }
+
+          // Edges
+          for (const e of links) {
+            const isHighlighted = hovered && (e.source === hovered || e.target === hovered);
+            const dimmed = hovered && !isHighlighted;
+            ctx.beginPath();
+            ctx.moveTo(e.source.x, e.source.y);
+            ctx.lineTo(e.target.x, e.target.y);
+            if (isHighlighted) {
+              ctx.strokeStyle = isLight ? "rgba(9, 105, 218, 0.85)" : "rgba(108, 182, 255, 0.85)";
+              ctx.lineWidth = 1.8 / cam.scale;
+            } else if (e.isTagEdge) {
+              ctx.strokeStyle = dimmed
+                ? "rgba(128, 140, 160, 0.08)"
+                : isLight ? "rgba(100, 116, 139, 0.25)" : "rgba(148, 163, 184, 0.2)";
+              ctx.lineWidth = 1 / cam.scale;
+            } else {
+              ctx.strokeStyle = dimmed
+                ? "rgba(128, 140, 160, 0.1)"
+                : isLight ? "rgba(71, 85, 105, 0.4)" : "rgba(148, 163, 184, 0.35)";
+              ctx.lineWidth = 1.25 / cam.scale;
+            }
+            ctx.stroke();
+          }
+
+          // Nodes
+          for (const n of nodes) {
+            const isActive = n.id === state.activePath;
+            const isHovered = n === hovered;
+            const isNeighbor = hovered && neighborIds.has(n.id);
+            const dimmed = hovered && !isNeighbor;
+            const radius = n.isTag ? 4.5 : Math.min(11, 5.5 + n.degree * 0.7);
+            const color = GROUP_COLORS[n.group] || GROUP_COLORS.root;
+
+            ctx.globalAlpha = dimmed ? 0.22 : 1;
+
+            if (isActive || isHovered) {
+              ctx.beginPath();
+              ctx.arc(n.x, n.y, radius + 3.5, 0, Math.PI * 2);
+              ctx.strokeStyle = isLight ? "#0969da" : "#6cb6ff";
+              ctx.lineWidth = 2 / cam.scale;
+              ctx.stroke();
+            }
+
+            ctx.beginPath();
+            ctx.arc(n.x, n.y, radius, 0, Math.PI * 2);
+            ctx.fillStyle = color;
+            ctx.fill();
+
+            // Labels
+            const showLabel = cam.scale > 0.65 || isHovered || isNeighbor || isActive;
+            if (showLabel) {
+              ctx.font = `${isHovered || isActive ? "600 " : ""}${Math.max(9, 11.5 / Math.sqrt(cam.scale))}px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`;
+              ctx.textAlign = "center";
+              ctx.textBaseline = "top";
+              ctx.fillStyle = isLight ? "#1f2328" : "#e6edf3";
+              const shortLabel = n.label.length > 34 ? n.label.slice(0, 33) + "…" : n.label;
+              ctx.fillText(shortLabel, n.x, n.y + radius + 4);
+            }
+          }
+
+          ctx.globalAlpha = 1;
+          ctx.restore();
+        }
+
+        function hitTest(sx, sy) {
+          const w = screenToWorld(sx, sy);
+          for (let i = nodes.length - 1; i >= 0; i--) {
+            const n = nodes[i];
+            const r = (n.isTag ? 5 : Math.min(11, 5.5 + n.degree * 0.7)) + 5 / cam.scale;
+            const dx = w.x - n.x;
+            const dy = w.y - n.y;
+            if (dx * dx + dy * dy <= r * r) return n;
+          }
+          return null;
+        }
+
+        canvas.addEventListener("mousemove", (e) => {
+          const rect = canvas.getBoundingClientRect();
+          const sx = e.clientX - rect.left;
+          const sy = e.clientY - rect.top;
+
+          if (draggingNode) {
+            dragMoved = true;
+            const w = screenToWorld(sx, sy);
+            draggingNode.x = w.x;
+            draggingNode.y = w.y;
+            alpha = Math.max(alpha, 0.25);
+            if (!animId) tick();
+            return;
+          }
+
+          if (panning) {
+            dragMoved = true;
+            cam.x += e.clientX - panStart.x;
+            cam.y += e.clientY - panStart.y;
+            panStart = { x: e.clientX, y: e.clientY };
+            draw();
+            return;
+          }
+
+          const hit = hitTest(sx, sy);
+          if (hit !== hovered) {
+            hovered = hit;
+            draw();
+          }
+          if (hit) {
+            canvas.style.cursor = "pointer";
+            tooltip.style.display = "block";
+            tooltip.style.left = `${Math.min(width - 220, sx + 12)}px`;
+            tooltip.style.top = `${Math.max(8, sy - 10)}px`;
+            tooltip.textContent = hit.fullTitle || hit.label;
+          } else {
+            canvas.style.cursor = "grab";
+            tooltip.style.display = "none";
+          }
+        });
+
+        canvas.addEventListener("mousedown", (e) => {
+          const rect = canvas.getBoundingClientRect();
+          const sx = e.clientX - rect.left;
+          const sy = e.clientY - rect.top;
+          dragMoved = false;
+          const hit = hitTest(sx, sy);
+          if (hit) {
+            draggingNode = hit;
+          } else {
+            panning = true;
+            panStart = { x: e.clientX, y: e.clientY };
+          }
+        });
+
+        window.addEventListener("mouseup", () => {
+          if (draggingNode && !dragMoved) {
+            const target = draggingNode;
+            draggingNode = null;
+            if (target.isTag) {
+              filterByTag(target.tagName);
+            } else {
+              setGraphOpen(false);
+              navigateTo(target.id);
+            }
+            return;
+          }
+          draggingNode = null;
+          panning = false;
+        });
+
+        canvas.addEventListener("wheel", (e) => {
+          e.preventDefault();
+          const factor = e.deltaY < 0 ? 1.12 : 0.89;
+          const newScale = Math.min(3.5, Math.max(0.25, cam.scale * factor));
+          cam.scale = newScale;
+          draw();
+        }, { passive: false });
+
+        document.getElementById("zoomInBtn").addEventListener("click", () => {
+          cam.scale = Math.min(3.5, cam.scale * 1.2);
+          draw();
+        });
+        document.getElementById("zoomOutBtn").addEventListener("click", () => {
+          cam.scale = Math.max(0.25, cam.scale / 1.2);
+          draw();
+        });
+        document.getElementById("zoomResetBtn").addEventListener("click", () => {
+          cam = { x: 0, y: 0, scale: 1 };
+          alpha = 0.6;
+          if (!animId) tick();
+        });
+
+        window.addEventListener("resize", () => {
+          if (state.graphOpen) resize();
+        });
+
+        return { rebuild, resize, draw };
+      })();
+
+      async function loadIndex() {
+        try {
+          const res = await fetch("graph.json?v=" + Date.now());
+          if (res.ok) {
+            const data = await res.json();
+            if (Array.isArray(data.nodes)) {
+              state.graph = data;
+              state.files = data.files || data.nodes.map((n) => n.id);
+              state.nodeById = Object.fromEntries((data.nodes || []).map((n) => [n.id, n]));
+              return;
+            }
+          }
+        } catch (_) {}
+
         try {
           const res = await fetch("files.json?v=" + Date.now());
           if (res.ok) {
             const data = await res.json();
             if (Array.isArray(data.files) && data.files.length) {
-              return data.files;
+              state.files = data.files;
+              return;
             }
           }
         } catch (_) {}
@@ -833,18 +1862,19 @@
           const apiRes = await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/git/trees/${BRANCH}?recursive=1`);
           if (apiRes.ok) {
             const data = await apiRes.json();
-            return (data.tree || [])
+            state.files = (data.tree || [])
               .filter((item) => item.type === "blob" && /\.(md|png|jpe?g|webp|gif|svg|avif)$/i.test(item.path))
-              .filter((item) => !item.path.startsWith("skills/") && !item.path.startsWith(".github/"))
+              .filter((item) => !item.path.startsWith("skills/") && !item.path.startsWith(".github/") && !item.path.startsWith("scripts/"))
               .map((item) => item.path);
+            return;
           }
         } catch (_) {}
 
-        return ["README.md"];
+        state.files = ["README.md"];
       }
 
       async function init() {
-        state.files = await loadFileIndex();
+        await loadIndex();
         const initial = decodeURIComponent(window.location.hash.slice(1)) || "README.md";
         await loadFile(initial);
       }

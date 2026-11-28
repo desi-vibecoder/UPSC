@@ -31,7 +31,7 @@ def clean_text(text: str) -> str:
 
 def slugify(text: str, max_len: int = 70) -> str:
     text = clean_text(text).lower()
-    text = re.sub(r"[^a-z0-9]+", "-", text).strip("-")
+    text = re.sub(r"[^a-z0-9]+\Z", "", re.sub(r"[^a-z0-9]+", "-", text)).strip("-")
     if len(text) > max_len:
         text = text[:max_len].rstrip("-")
     return text or "pib-release"
@@ -96,7 +96,6 @@ def parse_all_releases(page_html: str) -> list[dict]:
     area_html = m_area.group(1) if m_area else page_html
 
     releases: list[dict] = []
-    # Match each Ministry block: <h3 class='font104'>Ministry</h3><ul class='num'>...</ul>
     block_re = re.compile(
         r"<h3[^>]*class=['\"]font104['\"][^>]*>(.*?)</h3>\s*<ul[^>]*class=['\"]num['\"][^>]*>(.*?)</ul>",
         re.S | re.I,
@@ -317,7 +316,6 @@ class HTMLToMarkdown(HTMLParser):
         if self.skip_depth > 0:
             return
         text = data.replace("\xa0", " ")
-        # Collapse internal newlines inside HTML source to single spaces
         text = re.sub(r"[ \t\r\n]+", " ", text)
         if text == " " and (not self.out or self.out[-1].endswith(("\n", " "))):
             return
@@ -325,13 +323,13 @@ class HTMLToMarkdown(HTMLParser):
 
     def get_markdown(self) -> str:
         raw = "".join(self.out)
-        # Clean spaces around newlines
         lines = [line.rstrip() for line in raw.splitlines()]
         cleaned: list[str] = []
         blank_run = 0
         for line in lines:
-            # Remove empty bold/italic markers like "****" or "** **"
             line = re.sub(r"\*\*\s*\*\*", "", line)
+            if line.strip() in ("*", "***", "---"):
+                continue
             if not line.strip():
                 blank_run += 1
                 if blank_run <= 1:
@@ -340,8 +338,7 @@ class HTMLToMarkdown(HTMLParser):
                 blank_run = 0
                 cleaned.append(line.lstrip() if not line.startswith(("  -", "  1.", "    ")) else line)
         text = "\n".join(cleaned).strip()
-        # Strip trailing PIB separator *** if present near the end
-        text = re.sub(r"\n+\*{3}\s*$", "", text).strip()
+        text = re.sub(r"\n+\*{1,3}\s*$", "", text).strip()
         return text
 
 
@@ -350,6 +347,69 @@ def html_to_markdown(fragment: str) -> str:
     parser.feed(fragment)
     parser.close()
     return parser.get_markdown()
+
+
+def infer_upsc_links(article: dict) -> tuple[list[str], list[tuple[str, str]]]:
+    """Map ministry/keywords to UPSC GS syllabus wikilinks and tags."""
+    ministry = (article.get("ministry") or "").lower()
+    text = f"{ministry} {article.get('title', '')} {' '.join(article.get('subtitles', []))}".lower()
+
+    gs_hits: list[str] = []
+
+    def add_gs(code: str) -> None:
+        if code not in gs_hits:
+            gs_hits.append(code)
+
+    gs1_keys = ("culture", "heritage", "tourism", "tribal", "women", "archaeolog", "iffi", "cinema", "geography", "earth sciences", "sangamam")
+    gs2_keys = (
+        "external affairs", "law and justice", "parliament", "election", "panchayati",
+        "health", "education", "social justice", "women and child", "minority",
+        "personnel", "grievances", "human rights", "lokpal", "nhrc", "governance",
+        "cabinet", "president", "vice president", "prime minister", "welfare", "ayush",
+    )
+    gs3_keys = (
+        "finance", "commerce", "railways", "road transport", "shipping", "ports",
+        "civil aviation", "power", "coal", "renewable", "petroleum", "agriculture",
+        "food processing", "consumer affairs", "environment", "forest", "climate",
+        "science", "space", "atomic", "electronics", "defence", "home affairs",
+        "msme", "micro,small", "labour", "textiles", "steel", "mines", "niti aayog",
+        "economy", "infrastructure", "tunnel", "fta", "export", "nfra", "corporate affairs",
+        "skill development", "rural development", "jal shakti", "housing", "telecom", "communications",
+    )
+    gs4_keys = ("ethics", "integrity", "probity", "vigilance", "corporate governance", "lokpal")
+
+    if any(k in text for k in gs1_keys):
+        add_gs("GS1")
+    if any(k in text for k in gs2_keys):
+        add_gs("GS2")
+    if any(k in text for k in gs3_keys):
+        add_gs("GS3")
+    if any(k in text for k in gs4_keys):
+        add_gs("GS4")
+
+    if not gs_hits:
+        add_gs("GS2")
+        add_gs("GS3")
+
+    syllabus_map = {
+        "GS1": ("mains/GS_1/syllabus", "Mains GS-1 Syllabus (Culture, History, Society, Geography)"),
+        "GS2": ("mains/GS_2/syllabus", "Mains GS-2 Syllabus (Polity, Governance, Social Justice, IR)"),
+        "GS3": ("mains/GS_3/syllabus", "Mains GS-3 Syllabus (Economy, Infra, S&T, Environment, Security)"),
+        "GS4": ("mains/GS_4/syllabus", "Mains GS-4 Syllabus (Ethics, Integrity, Aptitude)"),
+    }
+
+    links: list[tuple[str, str]] = [
+        ("prelims/GS/syllabus", "Prelims GS Syllabus"),
+    ]
+    for code in gs_hits:
+        links.append(syllabus_map[code])
+
+    tags = ["PIB", "CurrentAffairs", "Prelims"] + gs_hits
+    ministry_clean = re.sub(r"[^A-Za-z0-9]+", "", article.get("ministry") or "")
+    if ministry_clean:
+        tags.append(ministry_clean[:32])
+
+    return tags, links
 
 
 def parse_article(opener: urllib.request.OpenerDirector, prid: str) -> dict:
@@ -391,7 +451,6 @@ def parse_article(opener: urllib.request.OpenerDirector, prid: str) -> dict:
             except ValueError:
                 pass
 
-    # Extract pibReleaseBody up to reel_pic / ReleaseId
     body_html = ""
     m_body = re.search(
         r'<div\s+id="pibReleaseBody"[^>]*>(.*?)</div>\s*<div\s+id="reel_pic"',
@@ -423,7 +482,14 @@ def parse_article(opener: urllib.request.OpenerDirector, prid: str) -> dict:
 
 
 def format_article_markdown(article: dict) -> str:
+    tags, upsc_links = infer_upsc_links(article)
     lines: list[str] = [
+        "---",
+        f"date: {article['iso_date']}",
+        f"prid: {article['prid']}",
+        f"tags: [{', '.join(tags)}]",
+        "---",
+        "",
         f"# {article['title']}",
         "",
         f"- **Ministry / Department:** {article['ministry'] or 'N/A'}",
@@ -431,7 +497,13 @@ def format_article_markdown(article: dict) -> str:
         f"- **PRID:** {article['prid']}",
         f"- **Source:** {article['detail_url']}",
         "",
+        "## Related UPSC Syllabus",
+        "",
     ]
+    for target, label in upsc_links:
+        lines.append(f"- [[{target}|{label}]]")
+    lines.append("")
+
     if article["subtitles"]:
         lines.append("## Key Highlights")
         lines.append("")

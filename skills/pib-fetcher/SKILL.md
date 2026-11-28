@@ -34,7 +34,7 @@ Display the fetched releases to the user **before** saving anything:
    ```
 3. Present a clear selection prompt in chat so the user can choose what to save (or preview):
    - By number(s) or range (e.g., `8, 14, 15` or `10-12`)
-   - By Ministry / Side Heading (e.g., `all Ministry of Finance`)
+   - By Ministry / Side Heading (e.g., `all Ministry of Finance` or `Ministry of Finance`)
    - `all` to save every listed release
    - `preview <numbers>` if they want a quick 2-paragraph summary before saving
    - If the filtered/listed set has 10 or fewer items, you may also offer `ask_question` (`is_multi_select: true`) with `<index>. <Ministry>: <Title>` options so the user can tick checkboxes directly.
@@ -54,9 +54,11 @@ python3 /home/vivek/UPSC/skills/pib-fetcher/scripts/fetch_pib.py save <PRID_1> <
 ```
 
 Each saved `.md` file (`YYYY-MM-DD_<slug>_<PRID>.md`) includes:
+- YAML frontmatter (`date`, `prid`, auto-inferred `tags` such as `PIB`, `CurrentAffairs`, `Prelims`, `GS1`–`GS4`, and Ministry tag)
 - Title (`# ...`)
 - Ministry / Department, Posted On timestamp, PRID, and official source link
+- `## Related UPSC Syllabus` with automatic `[[wikilinks]]` to relevant syllabus notes (`prelims/GS/syllabus`, `mains/GS_1/syllabus`–`GS_4/syllabus`)
 - Key Highlights (bulleted subheadings when present)
-- Full Release body formatted in clean Markdown (paragraphs, lists, tables)
+- Full Release body formatted in clean Markdown (paragraphs, lists, tables, inline photos)
 
 After saving, reply with clickable `file://` links to the created `.md` files.
