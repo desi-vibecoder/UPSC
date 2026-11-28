@@ -1,0 +1,56 @@
+name: Deploy UPSC Notes to GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Generate files.json index
+        run: |
+          python3 - <<'EOF'
+          import json, os, re
+
+          exts = re.compile(r"\.(md|png|jpe?g|webp|gif|svg|avif)$", re.I)
+          skip_dirs = {".git", ".github", "skills"}
+          files = []
+          for root, dirs, filenames in os.walk("."):
+              dirs[:] = sorted(d for d in dirs if d not in skip_dirs and not d.startswith("."))
+              for fn in sorted(filenames):
+                  if exts.search(fn):
+                      rel = os.path.relpath(os.path.join(root, fn), ".").replace(os.sep, "/")
+                      files.append(rel)
+          with open("files.json", "w", encoding="utf-8") as f:
+              json.dump({"files": files}, f, indent=2)
+          print(f"Indexed {len(files)} files")
+          EOF
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "."
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
