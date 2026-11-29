@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T21:21:45.423840+00:00",
+  "generated_at": "2026-11-29T19:28:45.764499+00:00",
   "files": [
     "README.md",
     "Current_Affairs/PIB/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068.md",
@@ -152,7 +152,7 @@
       {
         "source": "README.md",
         "sourceTitle": "UPSC Civil Services Examination (CSE) — Preparation Workspace",
-        "snippet": "**Paper I — General Studies** (prelims/GS/syllabus.md)"
+        "snippet": "**Paper I — General Studies** (syllabus)"
       },
       {
         "source": "Current_Affairs/PIB/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068.md",
@@ -164,28 +164,28 @@
       {
         "source": "README.md",
         "sourceTitle": "UPSC Civil Services Examination (CSE) — Preparation Workspace",
-        "snippet": "**Paper II — CSAT** (prelims/CSAT/syllabus.md)"
+        "snippet": "**Paper II — CSAT** (syllabus)"
       }
     ],
     "mains/GS_1/syllabus.md": [
       {
         "source": "README.md",
         "sourceTitle": "UPSC Civil Services Examination (CSE) — Preparation Workspace",
-        "snippet": "**GS Paper I** (mains/GS_1/syllabus.md) — *Indian Heritage and Culture, History and Geography of the World and Society* (250 marks | 3 hours)"
+        "snippet": "**GS Paper I** (syllabus) — *Indian Heritage and Culture, History and Geography of the World and Society* (250 marks | 3 hours)"
       }
     ],
     "mains/GS_2/syllabus.md": [
       {
         "source": "README.md",
         "sourceTitle": "UPSC Civil Services Examination (CSE) — Preparation Workspace",
-        "snippet": "**GS Paper II** (mains/GS_2/syllabus.md) — *Governance, Constitution, Polity, Social Justice and International Relations* (250 marks | 3 hours)"
+        "snippet": "**GS Paper II** (syllabus) — *Governance, Constitution, Polity, Social Justice and International Relations* (250 marks | 3 hours)"
       }
     ],
     "mains/GS_3/syllabus.md": [
       {
         "source": "README.md",
         "sourceTitle": "UPSC Civil Services Examination (CSE) — Preparation Workspace",
-        "snippet": "**GS Paper III** (mains/GS_3/syllabus.md) — *Technology, Economic Development, Bio-diversity, Environment, Security and Disaster Management* (250 marks | 3 hours)"
+        "snippet": "**GS Paper III** (syllabus) — *Technology, Economic Development, Bio-diversity, Environment, Security and Disaster Management* (250 marks | 3 hours)"
       },
       {
         "source": "Current_Affairs/PIB/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068.md",
@@ -197,14 +197,14 @@
       {
         "source": "README.md",
         "sourceTitle": "UPSC Civil Services Examination (CSE) — Preparation Workspace",
-        "snippet": "**GS Paper IV** (mains/GS_4/syllabus.md) — *Ethics, Integrity and Aptitude* (250 marks | 3 hours)"
+        "snippet": "**GS Paper IV** (syllabus) — *Ethics, Integrity and Aptitude* (250 marks | 3 hours)"
       }
     ],
     "interview/syllabus.md": [
       {
         "source": "README.md",
         "sourceTitle": "UPSC Civil Services Examination (CSE) — Preparation Workspace",
-        "snippet": "**Personality Test** (interview/syllabus.md) — 275 marks (no minimum qualifying marks; combined with Mains 1,750 marks = 2,025 total merit marks)"
+        "snippet": "**Personality Test** (syllabus) — 275 marks (no minimum qualifying marks; combined with Mains 1,750 marks = 2,025 total merit marks)"
       }
     ]
   },
