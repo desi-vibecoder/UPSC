@@ -664,6 +664,158 @@
       box-shadow: var(--shadow);
     }
 
+    /* Search highlights & modal */
+    mark.search-hit {
+      background: rgba(251, 191, 36, 0.28);
+      color: var(--text);
+      padding: 0.05em 0.18em;
+      border-radius: 3px;
+    }
+
+    [data-theme="light"] mark.search-hit {
+      background: rgba(250, 204, 21, 0.45);
+    }
+
+    .search-block-focus {
+      outline: 2px solid var(--accent);
+      outline-offset: 4px;
+      border-radius: 4px;
+      background: rgba(108, 182, 255, 0.07);
+      transition: background 0.6s ease, outline-color 0.6s ease;
+    }
+
+    .search-matches-hdr {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin: 0.6rem 0 0.25rem 0.2rem;
+      font-weight: 600;
+    }
+
+    .search-snippet-btn {
+      display: block;
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: none;
+      border-left: 2px solid var(--border);
+      color: var(--muted);
+      font-size: 0.78rem;
+      line-height: 1.4;
+      padding: 0.25rem 0.45rem;
+      margin: 0.15rem 0 0.2rem 0.5rem;
+      cursor: pointer;
+      border-radius: 0 4px 4px 0;
+    }
+
+    .search-snippet-btn:hover {
+      color: var(--text);
+      background: var(--surface-hover);
+      border-left-color: var(--accent);
+    }
+
+    .search-modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 45;
+      background: rgba(5, 7, 11, 0.72);
+      backdrop-filter: blur(2px);
+      align-items: flex-start;
+      justify-content: center;
+      padding: 4.5rem 1rem 1.5rem;
+    }
+
+    .search-modal.open {
+      display: flex;
+    }
+
+    .search-dialog {
+      width: 100%;
+      max-width: 640px;
+      max-height: 76vh;
+      display: flex;
+      flex-direction: column;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .search-dialog-head {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.65rem 0.85rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .search-dialog-input {
+      flex: 1;
+      background: transparent;
+      border: none;
+      color: var(--text);
+      font-size: 0.96rem;
+      outline: none;
+    }
+
+    .search-dialog-meta {
+      padding: 0.35rem 0.85rem;
+      font-size: 0.76rem;
+      color: var(--muted);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .search-dialog-results {
+      overflow-y: auto;
+      padding: 0.45rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+    }
+
+    .search-result-item {
+      display: block;
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: 1px solid transparent;
+      border-radius: 7px;
+      padding: 0.55rem 0.7rem;
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    .search-result-item:hover,
+    .search-result-item.selected {
+      background: var(--surface-hover);
+      border-color: var(--border);
+    }
+
+    .search-result-title {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .search-result-path {
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+
+    .search-result-line {
+      font-size: 0.82rem;
+      color: var(--text);
+      margin-top: 0.25rem;
+      line-height: 1.45;
+      word-break: break-word;
+    }
+
     @media (max-width: 820px) {
       .layout {
         grid-template-columns: 1fr;
@@ -710,6 +862,7 @@
     <button class="icon-btn" id="menuBtn" aria-label="Toggle sidebar">☰</button>
     <span class="brand" id="mobileBrand">UPSC</span>
     <div class="topbar-actions">
+      <button class="icon-btn emoji-btn" id="mobileSearchBtn" aria-label="Search words or lines" title="Search (Ctrl+K)">🔍</button>
       <button class="icon-btn emoji-btn" id="mobileGraphBtn" aria-label="Toggle linking web" title="Linking web">🕸️</button>
       <button class="icon-btn emoji-btn" id="mobileThemeBtn" aria-label="Toggle theme" title="Toggle theme">☀️</button>
     </div>
@@ -720,12 +873,13 @@
       <div class="brand-row">
         <span class="brand" id="desktopBrand">UPSC</span>
         <div class="brand-actions">
+          <button class="icon-btn emoji-btn" id="openSearchBtn" aria-label="Search words or lines" title="Search (Ctrl+K)">🔍</button>
           <button class="icon-btn emoji-btn" id="graphBtn" aria-label="Toggle linking web" title="Linking web">🕸️</button>
           <button class="icon-btn emoji-btn" id="themeBtn" aria-label="Toggle theme" title="Toggle theme">☀️</button>
           <button class="icon-btn" id="hideSidebarBtn" aria-label="Hide sidebar" title="Hide sidebar">«</button>
         </div>
       </div>
-      <input class="search" id="searchInput" type="search" placeholder="Filter notes or #tags..." aria-label="Filter notes or tags" />
+      <input class="search" id="searchInput" type="search" placeholder="Search words, lines, or #tags..." aria-label="Search words, lines, or tags" />
       <nav class="tree" id="fileTree">
         <div class="status">Loading notes...</div>
       </nav>
@@ -735,6 +889,7 @@
       <div class="container">
         <div class="floating-controls">
           <button class="icon-btn" id="showSidebarBtn" aria-label="Show sidebar" title="Show sidebar">☰</button>
+          <button class="icon-btn emoji-btn" id="floatingSearchBtn" aria-label="Search words or lines" title="Search (Ctrl+K)">🔍</button>
           <button class="icon-btn emoji-btn" id="floatingGraphBtn" aria-label="Toggle linking web" title="Linking web">🕸️</button>
           <button class="icon-btn emoji-btn" id="floatingThemeBtn" aria-label="Toggle theme" title="Toggle theme">☀️</button>
         </div>
@@ -790,6 +945,21 @@
     </main>
   </div>
 
+  <div class="search-modal" id="searchModal" role="dialog" aria-modal="true" aria-label="Search notes">
+    <div class="search-dialog">
+      <div class="search-dialog-head">
+        <span>🔍</span>
+        <input class="search-dialog-input" id="modalSearchInput" type="search" placeholder="Search a word, line, or #tag (case-insensitive)..." />
+        <button class="icon-btn" id="closeSearchModalBtn" title="Close (Esc)">✕</button>
+      </div>
+      <div class="search-dialog-meta" id="modalSearchMeta">
+        <span>Type any word or line to search across all notes</span>
+        <span>↑↓ · Enter · Esc</span>
+      </div>
+      <div class="search-dialog-results" id="modalSearchResults"></div>
+    </div>
+  </div>
+
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
     <img id="lightboxImg" src="" alt="" referrerpolicy="no-referrer" />
   </div>
@@ -816,6 +986,9 @@
         files: [],
         graph: { nodes: [], edges: [], backlinks: {}, tagNodes: {}, aliases: {} },
         nodeById: {},
+        searchDocs: [],
+        searchLoaded: false,
+        pendingSearch: null,
         activePath: "README.md",
         filter: "",
         expandedFolders: new Set(),
@@ -833,6 +1006,14 @@
       const tagRowEl = document.getElementById("tagRow");
       const backlinksPanelEl = document.getElementById("backlinksPanel");
       const searchInput = document.getElementById("searchInput");
+      const openSearchBtn = document.getElementById("openSearchBtn");
+      const mobileSearchBtn = document.getElementById("mobileSearchBtn");
+      const floatingSearchBtn = document.getElementById("floatingSearchBtn");
+      const searchModal = document.getElementById("searchModal");
+      const modalSearchInput = document.getElementById("modalSearchInput");
+      const modalSearchMeta = document.getElementById("modalSearchMeta");
+      const modalSearchResults = document.getElementById("modalSearchResults");
+      const closeSearchModalBtn = document.getElementById("closeSearchModalBtn");
 
       const themeBtn = document.getElementById("themeBtn");
       const mobileThemeBtn = document.getElementById("mobileThemeBtn");
@@ -1056,7 +1237,9 @@
           a.addEventListener("click", (e) => {
             e.preventDefault();
             setGraphOpen(false);
-            navigateTo(filePath);
+            const q = state.filter.trim();
+            const searchTarget = q && !q.startsWith("#") ? { query: q, lineText: "" } : null;
+            navigateTo(filePath, "", searchTarget);
             sidebar.classList.remove("open");
           });
           parentEl.appendChild(a);
@@ -1100,38 +1283,165 @@
         }
       }
 
+      function normalizeWs(str) {
+        return (str || "").replace(/\s+/g, " ").trim();
+      }
+
+      function escapeRegExp(str) {
+        return str.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      }
+
+      function appendHighlightedText(container, text, query) {
+        const q = normalizeWs(query);
+        if (!q) {
+          container.textContent = text;
+          return;
+        }
+        const re = new RegExp(`(${escapeRegExp(q)})`, "ig");
+        let last = 0;
+        let m;
+        while ((m = re.exec(text)) !== null) {
+          if (m.index > last) {
+            container.appendChild(document.createTextNode(text.slice(last, m.index)));
+          }
+          const mark = document.createElement("mark");
+          mark.className = "search-hit";
+          mark.textContent = m[0];
+          container.appendChild(mark);
+          last = m.index + m[0].length;
+          if (!m[0].length) break;
+        }
+        if (last < text.length) {
+          container.appendChild(document.createTextNode(text.slice(last)));
+        }
+      }
+
+      function searchNotes(rawQuery) {
+        const qRaw = normalizeWs(rawQuery);
+        if (!qRaw) return [];
+        const qLower = qRaw.toLowerCase();
+
+        if (qLower.startsWith("#")) {
+          const tagNeedle = qLower.slice(1);
+          return state.files
+            .filter((p) => {
+              const node = state.nodeById[p];
+              return node && (node.tags || []).some((t) => t.toLowerCase().includes(tagNeedle));
+            })
+            .map((p) => ({
+              id: p,
+              title: (state.nodeById[p] && state.nodeById[p].title) || formatLabel(p.split("/").pop()),
+              matches: (state.nodeById[p] && state.nodeById[p].tags ? state.nodeById[p].tags.map((t) => "#" + t) : [])
+            }));
+        }
+
+        const docById = new Map((state.searchDocs || []).map((d) => [d.id, d]));
+        const results = [];
+
+        for (const p of state.files) {
+          const doc = docById.get(p);
+          const node = state.nodeById[p];
+          const title = (doc && doc.title) || (node && node.title) || formatLabel(p.split("/").pop());
+          const tags = (doc && doc.tags) || (node && node.tags) || [];
+
+          const metaMatch =
+            p.toLowerCase().includes(qLower) ||
+            formatLabel(p.split("/").pop()).toLowerCase().includes(qLower) ||
+            title.toLowerCase().includes(qLower) ||
+            tags.some((t) => t.toLowerCase().includes(qLower));
+
+          const lineMatches = [];
+          if (doc && Array.isArray(doc.lines)) {
+            for (const line of doc.lines) {
+              if (normalizeWs(line).toLowerCase().includes(qLower)) {
+                lineMatches.push(line);
+              }
+            }
+          }
+
+          if (metaMatch || lineMatches.length > 0) {
+            results.push({ id: p, title, metaMatch, matches: lineMatches });
+          }
+        }
+        return results;
+      }
+
       function renderSidebar() {
         const rawQ = state.filter.trim();
         const q = rawQ.toLowerCase();
-        let filtered = state.files;
+        fileTreeEl.innerHTML = "";
 
-        if (q) {
-          if (q.startsWith("#")) {
-            const tagNeedle = q.slice(1);
-            filtered = state.files.filter((p) => {
-              const node = state.nodeById[p];
-              return node && (node.tags || []).some((t) => t.toLowerCase().includes(tagNeedle));
+        if (!q) {
+          if (!state.files.length) {
+            fileTreeEl.innerHTML = '<div class="status">No notes found.</div>';
+            return;
+          }
+          const tree = buildTree(state.files);
+          renderTreeNode(tree, fileTreeEl, 0, "");
+          return;
+        }
+
+        if (q.startsWith("#")) {
+          const tagNeedle = q.slice(1);
+          const filtered = state.files.filter((p) => {
+            const node = state.nodeById[p];
+            return node && (node.tags || []).some((t) => t.toLowerCase().includes(tagNeedle));
+          });
+          if (!filtered.length) {
+            fileTreeEl.innerHTML = '<div class="status">No matching notes.</div>';
+            return;
+          }
+          const tree = buildTree(filtered);
+          renderTreeNode(tree, fileTreeEl, 0, "");
+          return;
+        }
+
+        const results = searchNotes(rawQ);
+        if (!results.length) {
+          fileTreeEl.innerHTML = '<div class="status">No matching notes or lines.</div>';
+          return;
+        }
+
+        const tree = buildTree(results.map((r) => r.id));
+        renderTreeNode(tree, fileTreeEl, 0, "");
+
+        const withLines = results.filter((r) => r.matches.length > 0);
+        if (withLines.length) {
+          const hdr = document.createElement("div");
+          hdr.className = "search-matches-hdr";
+          const totalLines = withLines.reduce((acc, r) => acc + r.matches.length, 0);
+          hdr.textContent = `Line matches (${totalLines})`;
+          fileTreeEl.appendChild(hdr);
+
+          for (const r of withLines) {
+            const fileBtn = document.createElement("a");
+            fileBtn.className = "file-link" + (r.id === state.activePath ? " active" : "");
+            fileBtn.href = "#" + encodeURIComponent(r.id);
+            fileBtn.textContent = formatLabel(r.id.split("/").pop());
+            fileBtn.title = r.id;
+            fileBtn.addEventListener("click", (e) => {
+              e.preventDefault();
+              setGraphOpen(false);
+              navigateTo(r.id, "", { query: rawQ, lineText: r.matches[0] });
+              sidebar.classList.remove("open");
             });
-          } else {
-            filtered = state.files.filter((p) => {
-              const node = state.nodeById[p];
-              const tagsStr = node ? (node.tags || []).join(" ").toLowerCase() : "";
-              return (
-                p.toLowerCase().includes(q) ||
-                formatLabel(p.split("/").pop()).toLowerCase().includes(q) ||
-                tagsStr.includes(q)
-              );
+            fileTreeEl.appendChild(fileBtn);
+
+            r.matches.slice(0, 4).forEach((line) => {
+              const btn = document.createElement("button");
+              btn.type = "button";
+              btn.className = "search-snippet-btn";
+              const snippet = line.length > 120 ? line.slice(0, 119) + "…" : line;
+              appendHighlightedText(btn, snippet, rawQ);
+              btn.addEventListener("click", () => {
+                setGraphOpen(false);
+                navigateTo(r.id, "", { query: rawQ, lineText: line });
+                sidebar.classList.remove("open");
+              });
+              fileTreeEl.appendChild(btn);
             });
           }
         }
-
-        fileTreeEl.innerHTML = "";
-        if (!filtered.length) {
-          fileTreeEl.innerHTML = '<div class="status">No matching notes.</div>';
-          return;
-        }
-        const tree = buildTree(filtered);
-        renderTreeNode(tree, fileTreeEl, 0, "");
       }
 
       function filterByTag(tag) {
@@ -1331,7 +1641,74 @@
         }
       }
 
-      async function loadFile(filePath, headingTarget) {
+      function highlightQueryInContainer(rootEl, query) {
+        const q = normalizeWs(query);
+        if (!q) return;
+        const re = new RegExp(`(${escapeRegExp(q)})`, "ig");
+        const walker = document.createTreeWalker(rootEl, NodeFilter.SHOW_TEXT, null);
+        const textNodes = [];
+        let node;
+        while ((node = walker.nextNode())) {
+          if (!node.nodeValue || !node.parentElement) continue;
+          if (node.parentElement.closest("mark, script, style")) continue;
+          if (re.test(node.nodeValue)) {
+            re.lastIndex = 0;
+            textNodes.push(node);
+          }
+        }
+        for (const tn of textNodes) {
+          const frag = document.createDocumentFragment();
+          const val = tn.nodeValue;
+          let last = 0;
+          let m;
+          re.lastIndex = 0;
+          while ((m = re.exec(val)) !== null) {
+            if (m.index > last) frag.appendChild(document.createTextNode(val.slice(last, m.index)));
+            const mark = document.createElement("mark");
+            mark.className = "search-hit";
+            mark.textContent = m[0];
+            frag.appendChild(mark);
+            last = m.index + m[0].length;
+            if (!m[0].length) break;
+          }
+          if (last < val.length) frag.appendChild(document.createTextNode(val.slice(last)));
+          tn.parentNode.replaceChild(frag, tn);
+        }
+      }
+
+      function focusSearchMatch(searchTarget) {
+        if (!searchTarget || !searchTarget.query) return false;
+        contentEl.querySelectorAll(".search-block-focus").forEach((el) => el.classList.remove("search-block-focus"));
+        contentEl.querySelectorAll("mark.search-hit").forEach((m) => {
+          m.replaceWith(document.createTextNode(m.textContent));
+        });
+        contentEl.normalize();
+
+        const qLower = normalizeWs(searchTarget.query).toLowerCase();
+        const lineLower = normalizeWs(searchTarget.lineText || "").toLowerCase();
+
+        highlightQueryInContainer(contentEl, searchTarget.query);
+
+        const blocks = Array.from(contentEl.querySelectorAll("h1, h2, h3, h4, h5, h6, p, li, tr, blockquote, pre"));
+        let targetEl = null;
+        if (lineLower) {
+          targetEl = blocks.find((el) => normalizeWs(el.textContent).toLowerCase().includes(lineLower));
+        }
+        if (!targetEl) {
+          targetEl = blocks.find((el) => normalizeWs(el.textContent).toLowerCase().includes(qLower));
+        }
+        if (!targetEl) {
+          targetEl = contentEl.querySelector("mark.search-hit");
+        }
+        if (targetEl) {
+          targetEl.classList.add("search-block-focus");
+          targetEl.scrollIntoView({ behavior: "smooth", block: "center" });
+          return true;
+        }
+        return false;
+      }
+
+      async function loadFile(filePath, headingTarget, searchTarget) {
         state.activePath = filePath;
         renderSidebar();
         breadcrumbEl.textContent = filePath;
@@ -1355,6 +1732,9 @@
           attachRepoLinkHandlers();
           attachInlineTagHandlers();
           renderTagsAndBacklinks(filePath);
+          if (searchTarget && focusSearchMatch(searchTarget)) {
+            return;
+          }
           if (headingTarget) {
             scrollToHeading(headingTarget);
           } else {
@@ -1405,28 +1785,158 @@
         });
       }
 
-      function navigateTo(filePath, headingTarget) {
+      function navigateTo(filePath, headingTarget, searchTarget) {
         const clean = filePath.replace(/^#/, "");
         const currentHash = decodeURIComponent(window.location.hash.slice(1));
         if (currentHash !== clean) {
           state.pendingHeading = headingTarget || "";
+          state.pendingSearch = searchTarget || null;
           window.location.hash = encodeURIComponent(clean);
         } else {
-          loadFile(clean, headingTarget || "");
+          loadFile(clean, headingTarget || "", searchTarget || null);
         }
       }
 
       window.addEventListener("hashchange", () => {
         const target = decodeURIComponent(window.location.hash.slice(1)) || "README.md";
         const heading = state.pendingHeading || "";
+        const searchTarget = state.pendingSearch || null;
         state.pendingHeading = "";
+        state.pendingSearch = null;
         if (state.graphOpen) setGraphOpen(false);
-        loadFile(target, heading);
+        loadFile(target, heading, searchTarget);
       });
 
       searchInput.addEventListener("input", (e) => {
         state.filter = e.target.value;
-        renderSidebar();
+        ensureSearchIndex().then(() => renderSidebar());
+      });
+
+      // --- Search Modal (Ctrl+K / 🔍) ---
+      let modalItems = [];
+      let modalSelectedIdx = 0;
+
+      function renderModalResults() {
+        const q = modalSearchInput.value.trim();
+        modalSearchResults.innerHTML = "";
+        modalItems = [];
+        modalSelectedIdx = 0;
+
+        if (!q) {
+          modalSearchMeta.firstElementChild.textContent = `Indexed ${state.searchDocs.length || state.files.length} notes · case-insensitive word & line search`;
+          return;
+        }
+
+        const results = searchNotes(q);
+        let flat = [];
+        for (const r of results) {
+          if (r.matches.length) {
+            r.matches.forEach((line) => {
+              flat.push({ id: r.id, title: r.title, line });
+            });
+          } else {
+            flat.push({ id: r.id, title: r.title, line: "" });
+          }
+        }
+
+        modalSearchMeta.firstElementChild.textContent = `${flat.length} match${flat.length === 1 ? "" : "es"} across ${results.length} note${results.length === 1 ? "" : "s"}`;
+
+        if (!flat.length) {
+          modalSearchResults.innerHTML = '<div class="status" style="padding:0.75rem;">No matching words or lines found.</div>';
+          return;
+        }
+
+        flat.slice(0, 80).forEach((item, idx) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "search-result-item" + (idx === 0 ? " selected" : "");
+
+          const titleEl = document.createElement("div");
+          titleEl.className = "search-result-title";
+          appendHighlightedText(titleEl, item.title, q);
+
+          const pathEl = document.createElement("div");
+          pathEl.className = "search-result-path";
+          appendHighlightedText(pathEl, item.id, q);
+
+          btn.appendChild(titleEl);
+          btn.appendChild(pathEl);
+
+          if (item.line) {
+            const lineEl = document.createElement("div");
+            lineEl.className = "search-result-line";
+            appendHighlightedText(lineEl, item.line, q);
+            btn.appendChild(lineEl);
+          }
+
+          btn.addEventListener("click", () => selectModalItem(item, q));
+          modalSearchResults.appendChild(btn);
+          modalItems.push({ el: btn, item });
+        });
+      }
+
+      function selectModalItem(item, q) {
+        closeSearchModal();
+        setGraphOpen(false);
+        const searchTarget = q && !q.startsWith("#") ? { query: q, lineText: item.line } : null;
+        navigateTo(item.id, "", searchTarget);
+      }
+
+      function updateModalSelection(delta) {
+        if (!modalItems.length) return;
+        modalItems[modalSelectedIdx].el.classList.remove("selected");
+        modalSelectedIdx = (modalSelectedIdx + delta + modalItems.length) % modalItems.length;
+        const cur = modalItems[modalSelectedIdx].el;
+        cur.classList.add("selected");
+        cur.scrollIntoView({ block: "nearest" });
+      }
+
+      function openSearchModal(initialValue) {
+        searchModal.classList.add("open");
+        if (typeof initialValue === "string") modalSearchInput.value = initialValue;
+        modalSearchInput.focus();
+        modalSearchInput.select();
+        ensureSearchIndex().then(() => renderModalResults());
+      }
+
+      function closeSearchModal() {
+        searchModal.classList.remove("open");
+      }
+
+      [openSearchBtn, mobileSearchBtn, floatingSearchBtn].forEach((btn) => {
+        btn.addEventListener("click", () => openSearchModal());
+      });
+      closeSearchModalBtn.addEventListener("click", closeSearchModal);
+      searchModal.addEventListener("click", (e) => {
+        if (e.target === searchModal) closeSearchModal();
+      });
+      modalSearchInput.addEventListener("input", renderModalResults);
+      modalSearchInput.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowDown") {
+          e.preventDefault();
+          updateModalSelection(1);
+        } else if (e.key === "ArrowUp") {
+          e.preventDefault();
+          updateModalSelection(-1);
+        } else if (e.key === "Enter" && modalItems[modalSelectedIdx]) {
+          e.preventDefault();
+          selectModalItem(modalItems[modalSelectedIdx].item, modalSearchInput.value.trim());
+        }
+      });
+
+      document.addEventListener("keydown", (e) => {
+        const tag = (document.activeElement && document.activeElement.tagName) || "";
+        const inInput = tag === "INPUT" || tag === "TEXTAREA";
+        if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
+          e.preventDefault();
+          if (searchModal.classList.contains("open")) closeSearchModal();
+          else openSearchModal();
+        } else if (!inInput && e.key === "/" && !e.ctrlKey && !e.metaKey && !e.altKey) {
+          e.preventDefault();
+          openSearchModal();
+        } else if (e.key === "Escape" && searchModal.classList.contains("open")) {
+          closeSearchModal();
+        }
       });
 
       // --- Interactive Force-Directed Linking Web ---
@@ -1873,8 +2383,46 @@
         state.files = ["README.md"];
       }
 
+      async function ensureSearchIndex() {
+        if (state.searchLoaded) return;
+        state.searchLoaded = true;
+        try {
+          const res = await fetch("search.json?v=" + Date.now());
+          if (res.ok) {
+            const data = await res.json();
+            if (Array.isArray(data.docs)) {
+              state.searchDocs = data.docs;
+              return;
+            }
+          }
+        } catch (_) {}
+
+        // Fallback: fetch markdown files directly
+        const mdFiles = state.files.filter((f) => /\.md$/i.test(f));
+        const docs = await Promise.all(
+          mdFiles.map(async (p) => {
+            try {
+              const r = await fetch(encodeURI(p) + "?v=" + Date.now());
+              if (!r.ok) return null;
+              const raw = await r.text();
+              const { body } = stripFrontmatter(raw);
+              const lines = body
+                .split(/\r?\n/)
+                .map((l) => normalizeWs(l.replace(/^#{1,6}\s+/, "").replace(/^[-*+]\s+/, "")))
+                .filter(Boolean);
+              const node = state.nodeById[p];
+              return { id: p, title: (node && node.title) || p, tags: (node && node.tags) || [], lines };
+            } catch (_) {
+              return null;
+            }
+          })
+        );
+        state.searchDocs = docs.filter(Boolean);
+      }
+
       async function init() {
         await loadIndex();
+        ensureSearchIndex();
         const initial = decodeURIComponent(window.location.hash.slice(1)) || "README.md";
         await loadFile(initial);
       }

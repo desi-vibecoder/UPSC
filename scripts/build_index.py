@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build files.json and graph.json (nodes, edges, backlinks, tags) for the UPSC reader."""
+"""Build files.json, graph.json, and search.json for the UPSC reader."""
 
 import datetime as dt
 import json
@@ -179,7 +179,31 @@ def make_snippet(line: str, max_len: int = 180) -> str:
     return s
 
 
-def build_index(root_dir: str) -> tuple[dict, dict]:
+def clean_line_for_search(line: str) -> str:
+    s = line.strip()
+    if not s or re.fullmatch(r"[-*_]{3,}", s) or re.fullmatch(r"\|[\s:|\-]+\|", s):
+        return ""
+    if s.startswith("```"):
+        return ""
+    s = re.sub(r"!\[[^\]]*\]\([^)]+\)", "", s)
+    s = re.sub(r"\[\[([^\]|]+)\|([^\]]+)\]\]", r"\2", s)
+    s = re.sub(r"\[\[([^\]]+)\]\]", r"\1", s)
+    s = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", s)
+    s = re.sub(r"^#{1,6}\s+", "", s)
+    s = re.sub(r"^>\s*", "", s)
+    s = re.sub(r"^[-*+]\s+", "", s)
+    s = re.sub(r"^\d+\.\s+", "", s)
+    s = re.sub(r"\*\*(.+?)\*\*", r"\1", s)
+    s = re.sub(r"__(.+?)__", r"\1", s)
+    s = re.sub(r"(?<!\w)\*([^*\n]+?)\*(?!\w)", r"\1", s)
+    s = re.sub(r"`([^`]+)`", r"\1", s)
+    if s.startswith("|") and s.endswith("|"):
+        s = " · ".join(c.strip() for c in s.strip("|").split("|") if c.strip())
+    s = re.sub(r"\s+", " ", s).strip()
+    return s
+
+
+def build_index(root_dir: str) -> tuple[dict, dict, dict]:
     all_files = collect_files(root_dir)
     md_files = [f for f in all_files if f.lower().endswith(".md")]
     file_set, lower_map, stem_map = build_resolution_maps(all_files)
@@ -190,6 +214,7 @@ def build_index(root_dir: str) -> tuple[dict, dict]:
     backlinks: dict[str, list[dict]] = {}
     edges_seen: set[tuple[str, str]] = set()
     edges: list[dict] = []
+    search_docs: list[dict] = []
 
     for path in md_files:
         full_path = os.path.join(root_dir, path)
@@ -232,6 +257,14 @@ def build_index(root_dir: str) -> tuple[dict, dict]:
             "outCount": 0,
             "type": "note",
         }
+
+        search_lines = [cl for cl in (clean_line_for_search(ln) for ln in body.splitlines()) if cl]
+        search_docs.append({
+            "id": path,
+            "title": title,
+            "tags": tags_set,
+            "lines": search_lines,
+        })
 
         # Populate resolution alias hints for frontend
         no_ext = re.sub(r"\.md$", "", path, flags=re.I)
@@ -290,9 +323,10 @@ def build_index(root_dir: str) -> tuple[dict, dict]:
                         }
                     )
 
+    now_iso = dt.datetime.now(dt.timezone.utc).isoformat()
     files_payload = {"files": all_files}
     graph_payload = {
-        "generated_at": dt.datetime.now(dt.timezone.utc).isoformat(),
+        "generated_at": now_iso,
         "files": all_files,
         "nodes": list(nodes_map.values()),
         "edges": edges,
@@ -300,12 +334,16 @@ def build_index(root_dir: str) -> tuple[dict, dict]:
         "tagNodes": {k: sorted(v) for k, v in sorted(tag_nodes.items())},
         "aliases": aliases,
     }
-    return files_payload, graph_payload
+    search_payload = {
+        "generated_at": now_iso,
+        "docs": search_docs,
+    }
+    return files_payload, graph_payload, search_payload
 
 
 def main() -> int:
     root_dir = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else os.getcwd()
-    files_payload, graph_payload = build_index(root_dir)
+    files_payload, graph_payload, search_payload = build_index(root_dir)
 
     with open(os.path.join(root_dir, "files.json"), "w", encoding="utf-8") as f:
         json.dump(files_payload, f, indent=2, ensure_ascii=False)
@@ -313,11 +351,15 @@ def main() -> int:
     with open(os.path.join(root_dir, "graph.json"), "w", encoding="utf-8") as f:
         json.dump(graph_payload, f, indent=2, ensure_ascii=False)
 
+    with open(os.path.join(root_dir, "search.json"), "w", encoding="utf-8") as f:
+        json.dump(search_payload, f, indent=2, ensure_ascii=False)
+
     print(
         f"Indexed {len(files_payload['files'])} files, "
         f"{len(graph_payload['nodes'])} notes, "
         f"{len(graph_payload['edges'])} links, "
-        f"{len(graph_payload['tagNodes'])} tags"
+        f"{len(graph_payload['tagNodes'])} tags, "
+        f"{len(search_payload['docs'])} searchable docs"
     )
     return 0
 
