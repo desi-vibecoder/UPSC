@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T19:55:56.003025+00:00",
+  "generated_at": "2026-11-29T20:41:16.755504+00:00",
   "docs": [
     {
       "id": "README.md",
@@ -185,6 +185,27 @@
         "Prelims GS Syllabus",
         "Mains GS-2 Syllabus (Polity & Governance)",
         "Mains GS-3 Syllabus (Economy, S&T, Environment, Security)"
+      ]
+    },
+    {
+      "id": "Sources/non_government.md",
+      "title": "Non-Government & Coaching Sources",
+      "tags": [
+        "Sources",
+        "NonGovernment",
+        "Reference"
+      ],
+      "lines": [
+        "Non-Government & Coaching Sources",
+        "Reference portals for policy research, industry reports, current affairs analysis, and UPSC preparation:",
+        "NASSCOM — https://nasscom.in/",
+        "PRS Legislative Research — https://prsindia.org/",
+        "BYJU'S — https://byjus.com/",
+        "Drishti IAS — https://www.drishtiias.com/",
+        "Vajiram & Ravi — https://vajiramias.com/",
+        "Related UPSC Notes",
+        "Official Government of India (GOI) Websites",
+        "Workspace Home"
       ]
     },
     {

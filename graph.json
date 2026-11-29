@@ -1,9 +1,10 @@
 {
-  "generated_at": "2026-11-29T19:55:56.003025+00:00",
+  "generated_at": "2026-11-29T20:41:16.755504+00:00",
   "files": [
     "README.md",
     "Current_Affairs/PIB/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068.md",
     "Sources/government.md",
+    "Sources/non_government.md",
     "interview/syllabus.md",
     "mains/GS_1/syllabus.md",
     "mains/GS_2/syllabus.md",
@@ -18,7 +19,7 @@
       "title": "UPSC Civil Services Examination (CSE) — Preparation Workspace",
       "group": "root",
       "tags": [],
-      "inCount": 1,
+      "inCount": 2,
       "outCount": 7,
       "type": "note"
     },
@@ -47,8 +48,21 @@
         "GOI",
         "Reference"
       ],
-      "inCount": 0,
+      "inCount": 1,
       "outCount": 4,
+      "type": "note"
+    },
+    {
+      "id": "Sources/non_government.md",
+      "title": "Non-Government & Coaching Sources",
+      "group": "Sources",
+      "tags": [
+        "Sources",
+        "NonGovernment",
+        "Reference"
+      ],
+      "inCount": 0,
+      "outCount": 2,
       "type": "note"
     },
     {
@@ -180,6 +194,16 @@
       "source": "Sources/government.md",
       "target": "mains/GS_3/syllabus.md",
       "kind": "link"
+    },
+    {
+      "source": "Sources/non_government.md",
+      "target": "Sources/government.md",
+      "kind": "link"
+    },
+    {
+      "source": "Sources/non_government.md",
+      "target": "README.md",
+      "kind": "link"
     }
   ],
   "backlinks": {
@@ -262,6 +286,18 @@
         "source": "Sources/government.md",
         "sourceTitle": "Official Government of India (GOI) Websites & Portals",
         "snippet": "Workspace Home"
+      },
+      {
+        "source": "Sources/non_government.md",
+        "sourceTitle": "Non-Government & Coaching Sources",
+        "snippet": "Workspace Home"
+      }
+    ],
+    "Sources/government.md": [
+      {
+        "source": "Sources/non_government.md",
+        "sourceTitle": "Non-Government & Coaching Sources",
+        "snippet": "Official Government of India (GOI) Websites"
       }
     ]
   },
@@ -281,6 +317,9 @@
     "MinistryofRailways": [
       "Current_Affairs/PIB/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068.md"
     ],
+    "NonGovernment": [
+      "Sources/non_government.md"
+    ],
     "PIB": [
       "Current_Affairs/PIB/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068.md"
     ],
@@ -288,10 +327,12 @@
       "Current_Affairs/PIB/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068.md"
     ],
     "Reference": [
-      "Sources/government.md"
+      "Sources/government.md",
+      "Sources/non_government.md"
     ],
     "Sources": [
-      "Sources/government.md"
+      "Sources/government.md",
+      "Sources/non_government.md"
     ]
   },
   "aliases": {
@@ -303,6 +344,9 @@
     "sources/government.md": "Sources/government.md",
     "sources/government": "Sources/government.md",
     "government": "Sources/government.md",
+    "sources/non_government.md": "Sources/non_government.md",
+    "sources/non_government": "Sources/non_government.md",
+    "non_government": "Sources/non_government.md",
     "interview/syllabus.md": "interview/syllabus.md",
     "interview/syllabus": "interview/syllabus.md",
     "syllabus": "interview/syllabus.md",
