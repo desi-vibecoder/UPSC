@@ -1,7 +1,8 @@
 {
-  "generated_at": "2026-11-29T20:41:16.755504+00:00",
+  "generated_at": "2026-11-29T22:07:54.342007+00:00",
   "files": [
     "README.md",
+    "Current_Affairs/concentrated_poppy_straw.md",
     "Current_Affairs/PIB/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068.md",
     "Sources/government.md",
     "Sources/non_government.md",
@@ -21,6 +22,24 @@
       "tags": [],
       "inCount": 2,
       "outCount": 7,
+      "type": "note"
+    },
+    {
+      "id": "Current_Affairs/concentrated_poppy_straw.md",
+      "title": "Concentrated Poppy Straw (CPS) — Government Opium & Alkaloid Factories (GOAF)",
+      "group": "Current_Affairs",
+      "tags": [
+        "CurrentAffairs",
+        "Prelims",
+        "GS3",
+        "Economy",
+        "Agriculture",
+        "InternalSecurity",
+        "NDPS",
+        "MinistryofFinance"
+      ],
+      "inCount": 0,
+      "outCount": 3,
       "type": "note"
     },
     {
@@ -48,7 +67,7 @@
         "GOI",
         "Reference"
       ],
-      "inCount": 1,
+      "inCount": 2,
       "outCount": 4,
       "type": "note"
     },
@@ -97,7 +116,7 @@
       "title": "UPSC CSE Mains — General Studies Paper III (GS-3) Syllabus",
       "group": "mains",
       "tags": [],
-      "inCount": 3,
+      "inCount": 4,
       "outCount": 0,
       "type": "note"
     },
@@ -124,7 +143,7 @@
       "title": "UPSC CSE Prelims — Paper I: General Studies (GS) Syllabus",
       "group": "prelims",
       "tags": [],
-      "inCount": 3,
+      "inCount": 4,
       "outCount": 0,
       "type": "note"
     }
@@ -163,6 +182,21 @@
     {
       "source": "README.md",
       "target": "interview/syllabus.md",
+      "kind": "link"
+    },
+    {
+      "source": "Current_Affairs/concentrated_poppy_straw.md",
+      "target": "prelims/GS/syllabus.md",
+      "kind": "link"
+    },
+    {
+      "source": "Current_Affairs/concentrated_poppy_straw.md",
+      "target": "mains/GS_3/syllabus.md",
+      "kind": "link"
+    },
+    {
+      "source": "Current_Affairs/concentrated_poppy_straw.md",
+      "target": "Sources/government.md",
       "kind": "link"
     },
     {
@@ -214,6 +248,11 @@
         "snippet": "**Paper I — General Studies** (syllabus)"
       },
       {
+        "source": "Current_Affairs/concentrated_poppy_straw.md",
+        "sourceTitle": "Concentrated Poppy Straw (CPS) — Government Opium & Alkaloid Factories (GOAF)",
+        "snippet": "Prelims GS Syllabus"
+      },
+      {
         "source": "Current_Affairs/PIB/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068.md",
         "sourceTitle": "Indian Railways Achieves Breakthrough in 5.3-km-long Tunnel No. 10 of Sivok-Rangpo New Line Project",
         "snippet": "Prelims GS Syllabus"
@@ -257,6 +296,11 @@
         "snippet": "**GS Paper III** (syllabus) — *Technology, Economic Development, Bio-diversity, Environment, Security and Disaster Management* (250 marks | 3 hours)"
       },
       {
+        "source": "Current_Affairs/concentrated_poppy_straw.md",
+        "sourceTitle": "Concentrated Poppy Straw (CPS) — Government Opium & Alkaloid Factories (GOAF)",
+        "snippet": "Mains GS-3 Syllabus (Economy, Agriculture, S&T, Internal Security)"
+      },
+      {
         "source": "Current_Affairs/PIB/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068.md",
         "sourceTitle": "Indian Railways Achieves Breakthrough in 5.3-km-long Tunnel No. 10 of Sivok-Rangpo New Line Project",
         "snippet": "Mains GS-3 Syllabus (Economy, Infra, S&T, Environment, Security)"
@@ -281,6 +325,18 @@
         "snippet": "**Personality Test** (syllabus) — 275 marks (no minimum qualifying marks; combined with Mains 1,750 marks = 2,025 total merit marks)"
       }
     ],
+    "Sources/government.md": [
+      {
+        "source": "Current_Affairs/concentrated_poppy_straw.md",
+        "sourceTitle": "Concentrated Poppy Straw (CPS) — Government Opium & Alkaloid Factories (GOAF)",
+        "snippet": "Official Government of India (GOI) Websites"
+      },
+      {
+        "source": "Sources/non_government.md",
+        "sourceTitle": "Non-Government & Coaching Sources",
+        "snippet": "Official Government of India (GOI) Websites"
+      }
+    ],
     "README.md": [
       {
         "source": "Sources/government.md",
@@ -292,30 +348,40 @@
         "sourceTitle": "Non-Government & Coaching Sources",
         "snippet": "Workspace Home"
       }
-    ],
-    "Sources/government.md": [
-      {
-        "source": "Sources/non_government.md",
-        "sourceTitle": "Non-Government & Coaching Sources",
-        "snippet": "Official Government of India (GOI) Websites"
-      }
     ]
   },
   "tagNodes": {
+    "Agriculture": [
+      "Current_Affairs/concentrated_poppy_straw.md"
+    ],
     "CurrentAffairs": [
-      "Current_Affairs/PIB/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068.md"
+      "Current_Affairs/PIB/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068.md",
+      "Current_Affairs/concentrated_poppy_straw.md"
+    ],
+    "Economy": [
+      "Current_Affairs/concentrated_poppy_straw.md"
     ],
     "GOI": [
       "Sources/government.md"
     ],
     "GS3": [
-      "Current_Affairs/PIB/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068.md"
+      "Current_Affairs/PIB/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068.md",
+      "Current_Affairs/concentrated_poppy_straw.md"
     ],
     "Government": [
       "Sources/government.md"
     ],
+    "InternalSecurity": [
+      "Current_Affairs/concentrated_poppy_straw.md"
+    ],
+    "MinistryofFinance": [
+      "Current_Affairs/concentrated_poppy_straw.md"
+    ],
     "MinistryofRailways": [
       "Current_Affairs/PIB/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068.md"
+    ],
+    "NDPS": [
+      "Current_Affairs/concentrated_poppy_straw.md"
     ],
     "NonGovernment": [
       "Sources/non_government.md"
@@ -324,7 +390,8 @@
       "Current_Affairs/PIB/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068.md"
     ],
     "Prelims": [
-      "Current_Affairs/PIB/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068.md"
+      "Current_Affairs/PIB/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068.md",
+      "Current_Affairs/concentrated_poppy_straw.md"
     ],
     "Reference": [
       "Sources/government.md",
@@ -338,6 +405,9 @@
   "aliases": {
     "readme.md": "README.md",
     "readme": "README.md",
+    "current_affairs/concentrated_poppy_straw.md": "Current_Affairs/concentrated_poppy_straw.md",
+    "current_affairs/concentrated_poppy_straw": "Current_Affairs/concentrated_poppy_straw.md",
+    "concentrated_poppy_straw": "Current_Affairs/concentrated_poppy_straw.md",
     "current_affairs/pib/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068.md": "Current_Affairs/PIB/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068.md",
     "current_affairs/pib/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068": "Current_Affairs/PIB/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068.md",
     "2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068": "Current_Affairs/PIB/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068.md",
