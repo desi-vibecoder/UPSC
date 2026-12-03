@@ -1,9 +1,25 @@
 {
-  "generated_at": "2026-11-29T22:07:54.342007+00:00",
+  "generated_at": "2026-12-03T19:32:51.402972+00:00",
   "files": [
     "README.md",
     "Current_Affairs/concentrated_poppy_straw.md",
     "Current_Affairs/PIB/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068.md",
+    "Current_Affairs/PIB/2026-11-29_india-showcases-manufacturing-strength-and-diverse-product-portfolio-a_2343460.md",
+    "Current_Affairs/PIB/2026-11-29_indian-railways-approves-final-location-survey-for-kakdwip-gangasagar_2343433.md",
+    "Current_Affairs/PIB/2026-11-29_power-ministers-conference-concludes-with-state-and-ut-deliberations-o_2343436.md",
+    "Current_Affairs/PIB/2026-11-30_india-and-philippines-explore-expanded-avenues-for-joint-research-co-d_2343832.md",
+    "Current_Affairs/PIB/2026-11-30_itu-plenipotentiary-conference-2026-pp-26-concludes-in-doha_2343836.md",
+    "Current_Affairs/PIB/2026-11-30_press-communique_2344018.md",
+    "Current_Affairs/PIB/2026-11-30_prime-minister-lauds-attainment-of-first-criticality-by-rapp-8-in-raja_2344068.md",
+    "Current_Affairs/PIB/2026-11-30_prime-minister-shares-an-article-highlighting-that-climate-action-must_2343709.md",
+    "Current_Affairs/PIB/2026-11-30_trai-releases-amendments-to-three-regulations-on-interconnection-matte_2343801.md",
+    "Current_Affairs/PIB/2026-12-01_digital-india-bhashini-division-gains-global-recognition-featured-in-u_2344284.md",
+    "Current_Affairs/PIB/2026-12-01_india-advances-towards-unaids-95-95-95-targets-records-60-6-decline-in_2344250.md",
+    "Current_Affairs/PIB/2026-12-01_paddy-harvesting-season-2026-ends-reduction-of-over-90-in-cumulative-p_2344468.md",
+    "Current_Affairs/PIB/2026-12-02_ministry-of-panchayati-raj-to-launch-panchayat-advancement-index-pai-3_2344928.md",
+    "Current_Affairs/PIB/2026-12-02_panchayat-advancement-index-pai_2344854.md",
+    "Current_Affairs/PIB/2026-12-03_new-wearable-paper-sensor-can-screen-for-cystic-fibrosis-in-resource-p_2345215.md",
+    "Current_Affairs/PIB/2026-12-03_star-explosion-revealing-link-between-two-types-of-supernovae-provide_2345213.md",
     "Sources/government.md",
     "Sources/non_government.md",
     "interview/syllabus.md",
@@ -52,6 +68,250 @@
         "Prelims",
         "GS3",
         "MinistryofRailways"
+      ],
+      "inCount": 0,
+      "outCount": 2,
+      "type": "note"
+    },
+    {
+      "id": "Current_Affairs/PIB/2026-11-29_india-showcases-manufacturing-strength-and-diverse-product-portfolio-a_2343460.md",
+      "title": "India Showcases Manufacturing Strength and Diverse Product Portfolio at 21st Lomé International Fair in Togo",
+      "group": "Current_Affairs",
+      "tags": [
+        "PIB",
+        "CurrentAffairs",
+        "Prelims",
+        "GS3",
+        "MinistryofCommerceIndustry"
+      ],
+      "inCount": 0,
+      "outCount": 2,
+      "type": "note"
+    },
+    {
+      "id": "Current_Affairs/PIB/2026-11-29_indian-railways-approves-final-location-survey-for-kakdwip-gangasagar_2343433.md",
+      "title": "Indian Railways Approves Final Location Survey for Kakdwip-Gangasagar New Railway Line in West Bengal",
+      "group": "Current_Affairs",
+      "tags": [
+        "PIB",
+        "CurrentAffairs",
+        "Prelims",
+        "GS3",
+        "MinistryofRailways"
+      ],
+      "inCount": 0,
+      "outCount": 2,
+      "type": "note"
+    },
+    {
+      "id": "Current_Affairs/PIB/2026-11-29_power-ministers-conference-concludes-with-state-and-ut-deliberations-o_2343436.md",
+      "title": "Power Ministers’ Conference concludes with State and UT deliberations on key Power Sector Reforms",
+      "group": "Current_Affairs",
+      "tags": [
+        "PIB",
+        "CurrentAffairs",
+        "Prelims",
+        "GS2",
+        "GS3",
+        "MinistryofPower"
+      ],
+      "inCount": 0,
+      "outCount": 3,
+      "type": "note"
+    },
+    {
+      "id": "Current_Affairs/PIB/2026-11-30_india-and-philippines-explore-expanded-avenues-for-joint-research-co-d_2343832.md",
+      "title": "India and Philippines explore expanded avenues for joint research, co-development & co-production of defence equipment during 6th JDCC meeting",
+      "group": "Current_Affairs",
+      "tags": [
+        "PIB",
+        "CurrentAffairs",
+        "Prelims",
+        "GS3",
+        "MinistryofDefence"
+      ],
+      "inCount": 0,
+      "outCount": 2,
+      "type": "note"
+    },
+    {
+      "id": "Current_Affairs/PIB/2026-11-30_itu-plenipotentiary-conference-2026-pp-26-concludes-in-doha_2343836.md",
+      "title": "ITU Plenipotentiary Conference 2026 (PP-26) Concludes in Doha",
+      "group": "Current_Affairs",
+      "tags": [
+        "PIB",
+        "CurrentAffairs",
+        "Prelims",
+        "GS2",
+        "GS3",
+        "MinistryofCommunications"
+      ],
+      "inCount": 0,
+      "outCount": 3,
+      "type": "note"
+    },
+    {
+      "id": "Current_Affairs/PIB/2026-11-30_press-communique_2344018.md",
+      "title": "PRESS COMMUNIQUE",
+      "group": "Current_Affairs",
+      "tags": [
+        "PIB",
+        "CurrentAffairs",
+        "Prelims",
+        "GS2",
+        "PresidentsSecretariat"
+      ],
+      "inCount": 0,
+      "outCount": 2,
+      "type": "note"
+    },
+    {
+      "id": "Current_Affairs/PIB/2026-11-30_prime-minister-lauds-attainment-of-first-criticality-by-rapp-8-in-raja_2344068.md",
+      "title": "Prime Minister lauds attainment of first criticality by RAPP-8 in Rajasthan as a major milestone in India’s nuclear energy journey",
+      "group": "Current_Affairs",
+      "tags": [
+        "PIB",
+        "CurrentAffairs",
+        "Prelims",
+        "GS2",
+        "PrimeMinistersOffice"
+      ],
+      "inCount": 0,
+      "outCount": 2,
+      "type": "note"
+    },
+    {
+      "id": "Current_Affairs/PIB/2026-11-30_prime-minister-shares-an-article-highlighting-that-climate-action-must_2343709.md",
+      "title": "Prime Minister shares an article highlighting that climate action must go hand in hand with climate justice",
+      "group": "Current_Affairs",
+      "tags": [
+        "PIB",
+        "CurrentAffairs",
+        "Prelims",
+        "GS2",
+        "GS3",
+        "PrimeMinistersOffice"
+      ],
+      "inCount": 0,
+      "outCount": 3,
+      "type": "note"
+    },
+    {
+      "id": "Current_Affairs/PIB/2026-11-30_trai-releases-amendments-to-three-regulations-on-interconnection-matte_2343801.md",
+      "title": "TRAI releases amendments to three regulations on interconnection matters",
+      "group": "Current_Affairs",
+      "tags": [
+        "PIB",
+        "CurrentAffairs",
+        "Prelims",
+        "GS3",
+        "MinistryofCommunications"
+      ],
+      "inCount": 0,
+      "outCount": 2,
+      "type": "note"
+    },
+    {
+      "id": "Current_Affairs/PIB/2026-12-01_digital-india-bhashini-division-gains-global-recognition-featured-in-u_2344284.md",
+      "title": "Digital India BHASHINI Division Gains Global Recognition, Featured in UNDP’s Atlas of Innovation in Public Communication",
+      "group": "Current_Affairs",
+      "tags": [
+        "PIB",
+        "CurrentAffairs",
+        "Prelims",
+        "GS2",
+        "GS3",
+        "MinistryofElectronicsIT"
+      ],
+      "inCount": 0,
+      "outCount": 3,
+      "type": "note"
+    },
+    {
+      "id": "Current_Affairs/PIB/2026-12-01_india-advances-towards-unaids-95-95-95-targets-records-60-6-decline-in_2344250.md",
+      "title": "India Advances Towards UNAIDS 95-95-95 Targets, Records 60.6% Decline in New HIV Infections and 89.1% Drop in AIDS-Related Deaths Since 2010",
+      "group": "Current_Affairs",
+      "tags": [
+        "PIB",
+        "CurrentAffairs",
+        "Prelims",
+        "GS2",
+        "MinistryofHealthandFamilyWelfare"
+      ],
+      "inCount": 0,
+      "outCount": 2,
+      "type": "note"
+    },
+    {
+      "id": "Current_Affairs/PIB/2026-12-01_paddy-harvesting-season-2026-ends-reduction-of-over-90-in-cumulative-p_2344468.md",
+      "title": "Paddy Harvesting Season 2026 ends; Reduction of over 90% in Cumulative Paddy Farm Fire Incidents in Punjab, Haryana, and other parts of Delhi-NCR over 2021",
+      "group": "Current_Affairs",
+      "tags": [
+        "PIB",
+        "CurrentAffairs",
+        "Prelims",
+        "GS3",
+        "MinistryofEnvironmentForestandCl"
+      ],
+      "inCount": 0,
+      "outCount": 2,
+      "type": "note"
+    },
+    {
+      "id": "Current_Affairs/PIB/2026-12-02_ministry-of-panchayati-raj-to-launch-panchayat-advancement-index-pai-3_2344928.md",
+      "title": "Ministry of Panchayati Raj to launch Panchayat Advancement Index (PAI) 3.0 on 4th December in New Delhi",
+      "group": "Current_Affairs",
+      "tags": [
+        "PIB",
+        "CurrentAffairs",
+        "Prelims",
+        "GS2",
+        "MinistryofPanchayatiRaj"
+      ],
+      "inCount": 0,
+      "outCount": 2,
+      "type": "note"
+    },
+    {
+      "id": "Current_Affairs/PIB/2026-12-02_panchayat-advancement-index-pai_2344854.md",
+      "title": "Panchayat Advancement Index (PAI)",
+      "group": "Current_Affairs",
+      "tags": [
+        "PIB",
+        "CurrentAffairs",
+        "Prelims",
+        "GS3",
+        "PIBBackgrounder"
+      ],
+      "inCount": 0,
+      "outCount": 2,
+      "type": "note"
+    },
+    {
+      "id": "Current_Affairs/PIB/2026-12-03_new-wearable-paper-sensor-can-screen-for-cystic-fibrosis-in-resource-p_2345215.md",
+      "title": "New wearable paper sensor can screen for cystic fibrosis in resource poor settings",
+      "group": "Current_Affairs",
+      "tags": [
+        "PIB",
+        "CurrentAffairs",
+        "Prelims",
+        "GS3",
+        "MinistryofScienceTechnology"
+      ],
+      "inCount": 0,
+      "outCount": 2,
+      "type": "note"
+    },
+    {
+      "id": "Current_Affairs/PIB/2026-12-03_star-explosion-revealing-link-between-two-types-of-supernovae-provide_2345213.md",
+      "title": "Star explosion revealing link between two types of supernovae provide fresh insights on their classification",
+      "group": "Current_Affairs",
+      "tags": [
+        "PIB",
+        "CurrentAffairs",
+        "Prelims",
+        "GS3",
+        "MinistryofScienceTechnology"
       ],
       "inCount": 0,
       "outCount": 2,
@@ -107,7 +367,7 @@
       "title": "UPSC CSE Mains — General Studies Paper II (GS-2) Syllabus",
       "group": "mains",
       "tags": [],
-      "inCount": 2,
+      "inCount": 10,
       "outCount": 0,
       "type": "note"
     },
@@ -116,7 +376,7 @@
       "title": "UPSC CSE Mains — General Studies Paper III (GS-3) Syllabus",
       "group": "mains",
       "tags": [],
-      "inCount": 4,
+      "inCount": 16,
       "outCount": 0,
       "type": "note"
     },
@@ -143,7 +403,7 @@
       "title": "UPSC CSE Prelims — Paper I: General Studies (GS) Syllabus",
       "group": "prelims",
       "tags": [],
-      "inCount": 4,
+      "inCount": 20,
       "outCount": 0,
       "type": "note"
     }
@@ -210,6 +470,186 @@
       "kind": "link"
     },
     {
+      "source": "Current_Affairs/PIB/2026-11-29_india-showcases-manufacturing-strength-and-diverse-product-portfolio-a_2343460.md",
+      "target": "prelims/GS/syllabus.md",
+      "kind": "link"
+    },
+    {
+      "source": "Current_Affairs/PIB/2026-11-29_india-showcases-manufacturing-strength-and-diverse-product-portfolio-a_2343460.md",
+      "target": "mains/GS_3/syllabus.md",
+      "kind": "link"
+    },
+    {
+      "source": "Current_Affairs/PIB/2026-11-29_indian-railways-approves-final-location-survey-for-kakdwip-gangasagar_2343433.md",
+      "target": "prelims/GS/syllabus.md",
+      "kind": "link"
+    },
+    {
+      "source": "Current_Affairs/PIB/2026-11-29_indian-railways-approves-final-location-survey-for-kakdwip-gangasagar_2343433.md",
+      "target": "mains/GS_3/syllabus.md",
+      "kind": "link"
+    },
+    {
+      "source": "Current_Affairs/PIB/2026-11-29_power-ministers-conference-concludes-with-state-and-ut-deliberations-o_2343436.md",
+      "target": "prelims/GS/syllabus.md",
+      "kind": "link"
+    },
+    {
+      "source": "Current_Affairs/PIB/2026-11-29_power-ministers-conference-concludes-with-state-and-ut-deliberations-o_2343436.md",
+      "target": "mains/GS_2/syllabus.md",
+      "kind": "link"
+    },
+    {
+      "source": "Current_Affairs/PIB/2026-11-29_power-ministers-conference-concludes-with-state-and-ut-deliberations-o_2343436.md",
+      "target": "mains/GS_3/syllabus.md",
+      "kind": "link"
+    },
+    {
+      "source": "Current_Affairs/PIB/2026-11-30_india-and-philippines-explore-expanded-avenues-for-joint-research-co-d_2343832.md",
+      "target": "prelims/GS/syllabus.md",
+      "kind": "link"
+    },
+    {
+      "source": "Current_Affairs/PIB/2026-11-30_india-and-philippines-explore-expanded-avenues-for-joint-research-co-d_2343832.md",
+      "target": "mains/GS_3/syllabus.md",
+      "kind": "link"
+    },
+    {
+      "source": "Current_Affairs/PIB/2026-11-30_itu-plenipotentiary-conference-2026-pp-26-concludes-in-doha_2343836.md",
+      "target": "prelims/GS/syllabus.md",
+      "kind": "link"
+    },
+    {
+      "source": "Current_Affairs/PIB/2026-11-30_itu-plenipotentiary-conference-2026-pp-26-concludes-in-doha_2343836.md",
+      "target": "mains/GS_2/syllabus.md",
+      "kind": "link"
+    },
+    {
+      "source": "Current_Affairs/PIB/2026-11-30_itu-plenipotentiary-conference-2026-pp-26-concludes-in-doha_2343836.md",
+      "target": "mains/GS_3/syllabus.md",
+      "kind": "link"
+    },
+    {
+      "source": "Current_Affairs/PIB/2026-11-30_press-communique_2344018.md",
+      "target": "prelims/GS/syllabus.md",
+      "kind": "link"
+    },
+    {
+      "source": "Current_Affairs/PIB/2026-11-30_press-communique_2344018.md",
+      "target": "mains/GS_2/syllabus.md",
+      "kind": "link"
+    },
+    {
+      "source": "Current_Affairs/PIB/2026-11-30_prime-minister-lauds-attainment-of-first-criticality-by-rapp-8-in-raja_2344068.md",
+      "target": "prelims/GS/syllabus.md",
+      "kind": "link"
+    },
+    {
+      "source": "Current_Affairs/PIB/2026-11-30_prime-minister-lauds-attainment-of-first-criticality-by-rapp-8-in-raja_2344068.md",
+      "target": "mains/GS_2/syllabus.md",
+      "kind": "link"
+    },
+    {
+      "source": "Current_Affairs/PIB/2026-11-30_prime-minister-shares-an-article-highlighting-that-climate-action-must_2343709.md",
+      "target": "prelims/GS/syllabus.md",
+      "kind": "link"
+    },
+    {
+      "source": "Current_Affairs/PIB/2026-11-30_prime-minister-shares-an-article-highlighting-that-climate-action-must_2343709.md",
+      "target": "mains/GS_2/syllabus.md",
+      "kind": "link"
+    },
+    {
+      "source": "Current_Affairs/PIB/2026-11-30_prime-minister-shares-an-article-highlighting-that-climate-action-must_2343709.md",
+      "target": "mains/GS_3/syllabus.md",
+      "kind": "link"
+    },
+    {
+      "source": "Current_Affairs/PIB/2026-11-30_trai-releases-amendments-to-three-regulations-on-interconnection-matte_2343801.md",
+      "target": "prelims/GS/syllabus.md",
+      "kind": "link"
+    },
+    {
+      "source": "Current_Affairs/PIB/2026-11-30_trai-releases-amendments-to-three-regulations-on-interconnection-matte_2343801.md",
+      "target": "mains/GS_3/syllabus.md",
+      "kind": "link"
+    },
+    {
+      "source": "Current_Affairs/PIB/2026-12-01_digital-india-bhashini-division-gains-global-recognition-featured-in-u_2344284.md",
+      "target": "prelims/GS/syllabus.md",
+      "kind": "link"
+    },
+    {
+      "source": "Current_Affairs/PIB/2026-12-01_digital-india-bhashini-division-gains-global-recognition-featured-in-u_2344284.md",
+      "target": "mains/GS_2/syllabus.md",
+      "kind": "link"
+    },
+    {
+      "source": "Current_Affairs/PIB/2026-12-01_digital-india-bhashini-division-gains-global-recognition-featured-in-u_2344284.md",
+      "target": "mains/GS_3/syllabus.md",
+      "kind": "link"
+    },
+    {
+      "source": "Current_Affairs/PIB/2026-12-01_india-advances-towards-unaids-95-95-95-targets-records-60-6-decline-in_2344250.md",
+      "target": "prelims/GS/syllabus.md",
+      "kind": "link"
+    },
+    {
+      "source": "Current_Affairs/PIB/2026-12-01_india-advances-towards-unaids-95-95-95-targets-records-60-6-decline-in_2344250.md",
+      "target": "mains/GS_2/syllabus.md",
+      "kind": "link"
+    },
+    {
+      "source": "Current_Affairs/PIB/2026-12-01_paddy-harvesting-season-2026-ends-reduction-of-over-90-in-cumulative-p_2344468.md",
+      "target": "prelims/GS/syllabus.md",
+      "kind": "link"
+    },
+    {
+      "source": "Current_Affairs/PIB/2026-12-01_paddy-harvesting-season-2026-ends-reduction-of-over-90-in-cumulative-p_2344468.md",
+      "target": "mains/GS_3/syllabus.md",
+      "kind": "link"
+    },
+    {
+      "source": "Current_Affairs/PIB/2026-12-02_ministry-of-panchayati-raj-to-launch-panchayat-advancement-index-pai-3_2344928.md",
+      "target": "prelims/GS/syllabus.md",
+      "kind": "link"
+    },
+    {
+      "source": "Current_Affairs/PIB/2026-12-02_ministry-of-panchayati-raj-to-launch-panchayat-advancement-index-pai-3_2344928.md",
+      "target": "mains/GS_2/syllabus.md",
+      "kind": "link"
+    },
+    {
+      "source": "Current_Affairs/PIB/2026-12-02_panchayat-advancement-index-pai_2344854.md",
+      "target": "prelims/GS/syllabus.md",
+      "kind": "link"
+    },
+    {
+      "source": "Current_Affairs/PIB/2026-12-02_panchayat-advancement-index-pai_2344854.md",
+      "target": "mains/GS_3/syllabus.md",
+      "kind": "link"
+    },
+    {
+      "source": "Current_Affairs/PIB/2026-12-03_new-wearable-paper-sensor-can-screen-for-cystic-fibrosis-in-resource-p_2345215.md",
+      "target": "prelims/GS/syllabus.md",
+      "kind": "link"
+    },
+    {
+      "source": "Current_Affairs/PIB/2026-12-03_new-wearable-paper-sensor-can-screen-for-cystic-fibrosis-in-resource-p_2345215.md",
+      "target": "mains/GS_3/syllabus.md",
+      "kind": "link"
+    },
+    {
+      "source": "Current_Affairs/PIB/2026-12-03_star-explosion-revealing-link-between-two-types-of-supernovae-provide_2345213.md",
+      "target": "prelims/GS/syllabus.md",
+      "kind": "link"
+    },
+    {
+      "source": "Current_Affairs/PIB/2026-12-03_star-explosion-revealing-link-between-two-types-of-supernovae-provide_2345213.md",
+      "target": "mains/GS_3/syllabus.md",
+      "kind": "link"
+    },
+    {
       "source": "Sources/government.md",
       "target": "README.md",
       "kind": "link"
@@ -258,6 +698,86 @@
         "snippet": "Prelims GS Syllabus"
       },
       {
+        "source": "Current_Affairs/PIB/2026-11-29_india-showcases-manufacturing-strength-and-diverse-product-portfolio-a_2343460.md",
+        "sourceTitle": "India Showcases Manufacturing Strength and Diverse Product Portfolio at 21st Lomé International Fair in Togo",
+        "snippet": "Prelims GS Syllabus"
+      },
+      {
+        "source": "Current_Affairs/PIB/2026-11-29_indian-railways-approves-final-location-survey-for-kakdwip-gangasagar_2343433.md",
+        "sourceTitle": "Indian Railways Approves Final Location Survey for Kakdwip-Gangasagar New Railway Line in West Bengal",
+        "snippet": "Prelims GS Syllabus"
+      },
+      {
+        "source": "Current_Affairs/PIB/2026-11-29_power-ministers-conference-concludes-with-state-and-ut-deliberations-o_2343436.md",
+        "sourceTitle": "Power Ministers’ Conference concludes with State and UT deliberations on key Power Sector Reforms",
+        "snippet": "Prelims GS Syllabus"
+      },
+      {
+        "source": "Current_Affairs/PIB/2026-11-30_india-and-philippines-explore-expanded-avenues-for-joint-research-co-d_2343832.md",
+        "sourceTitle": "India and Philippines explore expanded avenues for joint research, co-development & co-production of defence equipment during 6th JDCC meeting",
+        "snippet": "Prelims GS Syllabus"
+      },
+      {
+        "source": "Current_Affairs/PIB/2026-11-30_itu-plenipotentiary-conference-2026-pp-26-concludes-in-doha_2343836.md",
+        "sourceTitle": "ITU Plenipotentiary Conference 2026 (PP-26) Concludes in Doha",
+        "snippet": "Prelims GS Syllabus"
+      },
+      {
+        "source": "Current_Affairs/PIB/2026-11-30_press-communique_2344018.md",
+        "sourceTitle": "PRESS COMMUNIQUE",
+        "snippet": "Prelims GS Syllabus"
+      },
+      {
+        "source": "Current_Affairs/PIB/2026-11-30_prime-minister-lauds-attainment-of-first-criticality-by-rapp-8-in-raja_2344068.md",
+        "sourceTitle": "Prime Minister lauds attainment of first criticality by RAPP-8 in Rajasthan as a major milestone in India’s nuclear energy journey",
+        "snippet": "Prelims GS Syllabus"
+      },
+      {
+        "source": "Current_Affairs/PIB/2026-11-30_prime-minister-shares-an-article-highlighting-that-climate-action-must_2343709.md",
+        "sourceTitle": "Prime Minister shares an article highlighting that climate action must go hand in hand with climate justice",
+        "snippet": "Prelims GS Syllabus"
+      },
+      {
+        "source": "Current_Affairs/PIB/2026-11-30_trai-releases-amendments-to-three-regulations-on-interconnection-matte_2343801.md",
+        "sourceTitle": "TRAI releases amendments to three regulations on interconnection matters",
+        "snippet": "Prelims GS Syllabus"
+      },
+      {
+        "source": "Current_Affairs/PIB/2026-12-01_digital-india-bhashini-division-gains-global-recognition-featured-in-u_2344284.md",
+        "sourceTitle": "Digital India BHASHINI Division Gains Global Recognition, Featured in UNDP’s Atlas of Innovation in Public Communication",
+        "snippet": "Prelims GS Syllabus"
+      },
+      {
+        "source": "Current_Affairs/PIB/2026-12-01_india-advances-towards-unaids-95-95-95-targets-records-60-6-decline-in_2344250.md",
+        "sourceTitle": "India Advances Towards UNAIDS 95-95-95 Targets, Records 60.6% Decline in New HIV Infections and 89.1% Drop in AIDS-Related Deaths Since 2010",
+        "snippet": "Prelims GS Syllabus"
+      },
+      {
+        "source": "Current_Affairs/PIB/2026-12-01_paddy-harvesting-season-2026-ends-reduction-of-over-90-in-cumulative-p_2344468.md",
+        "sourceTitle": "Paddy Harvesting Season 2026 ends; Reduction of over 90% in Cumulative Paddy Farm Fire Incidents in Punjab, Haryana, and other parts of Delhi-NCR over 2021",
+        "snippet": "Prelims GS Syllabus"
+      },
+      {
+        "source": "Current_Affairs/PIB/2026-12-02_ministry-of-panchayati-raj-to-launch-panchayat-advancement-index-pai-3_2344928.md",
+        "sourceTitle": "Ministry of Panchayati Raj to launch Panchayat Advancement Index (PAI) 3.0 on 4th December in New Delhi",
+        "snippet": "Prelims GS Syllabus"
+      },
+      {
+        "source": "Current_Affairs/PIB/2026-12-02_panchayat-advancement-index-pai_2344854.md",
+        "sourceTitle": "Panchayat Advancement Index (PAI)",
+        "snippet": "Prelims GS Syllabus"
+      },
+      {
+        "source": "Current_Affairs/PIB/2026-12-03_new-wearable-paper-sensor-can-screen-for-cystic-fibrosis-in-resource-p_2345215.md",
+        "sourceTitle": "New wearable paper sensor can screen for cystic fibrosis in resource poor settings",
+        "snippet": "Prelims GS Syllabus"
+      },
+      {
+        "source": "Current_Affairs/PIB/2026-12-03_star-explosion-revealing-link-between-two-types-of-supernovae-provide_2345213.md",
+        "sourceTitle": "Star explosion revealing link between two types of supernovae provide fresh insights on their classification",
+        "snippet": "Prelims GS Syllabus"
+      },
+      {
         "source": "Sources/government.md",
         "sourceTitle": "Official Government of India (GOI) Websites & Portals",
         "snippet": "Prelims GS Syllabus"
@@ -284,6 +804,46 @@
         "snippet": "**GS Paper II** (syllabus) — *Governance, Constitution, Polity, Social Justice and International Relations* (250 marks | 3 hours)"
       },
       {
+        "source": "Current_Affairs/PIB/2026-11-29_power-ministers-conference-concludes-with-state-and-ut-deliberations-o_2343436.md",
+        "sourceTitle": "Power Ministers’ Conference concludes with State and UT deliberations on key Power Sector Reforms",
+        "snippet": "Mains GS-2 Syllabus (Polity, Governance, Social Justice, IR)"
+      },
+      {
+        "source": "Current_Affairs/PIB/2026-11-30_itu-plenipotentiary-conference-2026-pp-26-concludes-in-doha_2343836.md",
+        "sourceTitle": "ITU Plenipotentiary Conference 2026 (PP-26) Concludes in Doha",
+        "snippet": "Mains GS-2 Syllabus (Polity, Governance, Social Justice, IR)"
+      },
+      {
+        "source": "Current_Affairs/PIB/2026-11-30_press-communique_2344018.md",
+        "sourceTitle": "PRESS COMMUNIQUE",
+        "snippet": "Mains GS-2 Syllabus (Polity, Governance, Social Justice, IR)"
+      },
+      {
+        "source": "Current_Affairs/PIB/2026-11-30_prime-minister-lauds-attainment-of-first-criticality-by-rapp-8-in-raja_2344068.md",
+        "sourceTitle": "Prime Minister lauds attainment of first criticality by RAPP-8 in Rajasthan as a major milestone in India’s nuclear energy journey",
+        "snippet": "Mains GS-2 Syllabus (Polity, Governance, Social Justice, IR)"
+      },
+      {
+        "source": "Current_Affairs/PIB/2026-11-30_prime-minister-shares-an-article-highlighting-that-climate-action-must_2343709.md",
+        "sourceTitle": "Prime Minister shares an article highlighting that climate action must go hand in hand with climate justice",
+        "snippet": "Mains GS-2 Syllabus (Polity, Governance, Social Justice, IR)"
+      },
+      {
+        "source": "Current_Affairs/PIB/2026-12-01_digital-india-bhashini-division-gains-global-recognition-featured-in-u_2344284.md",
+        "sourceTitle": "Digital India BHASHINI Division Gains Global Recognition, Featured in UNDP’s Atlas of Innovation in Public Communication",
+        "snippet": "Mains GS-2 Syllabus (Polity, Governance, Social Justice, IR)"
+      },
+      {
+        "source": "Current_Affairs/PIB/2026-12-01_india-advances-towards-unaids-95-95-95-targets-records-60-6-decline-in_2344250.md",
+        "sourceTitle": "India Advances Towards UNAIDS 95-95-95 Targets, Records 60.6% Decline in New HIV Infections and 89.1% Drop in AIDS-Related Deaths Since 2010",
+        "snippet": "Mains GS-2 Syllabus (Polity, Governance, Social Justice, IR)"
+      },
+      {
+        "source": "Current_Affairs/PIB/2026-12-02_ministry-of-panchayati-raj-to-launch-panchayat-advancement-index-pai-3_2344928.md",
+        "sourceTitle": "Ministry of Panchayati Raj to launch Panchayat Advancement Index (PAI) 3.0 on 4th December in New Delhi",
+        "snippet": "Mains GS-2 Syllabus (Polity, Governance, Social Justice, IR)"
+      },
+      {
         "source": "Sources/government.md",
         "sourceTitle": "Official Government of India (GOI) Websites & Portals",
         "snippet": "Mains GS-2 Syllabus (Polity & Governance)"
@@ -303,6 +863,66 @@
       {
         "source": "Current_Affairs/PIB/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068.md",
         "sourceTitle": "Indian Railways Achieves Breakthrough in 5.3-km-long Tunnel No. 10 of Sivok-Rangpo New Line Project",
+        "snippet": "Mains GS-3 Syllabus (Economy, Infra, S&T, Environment, Security)"
+      },
+      {
+        "source": "Current_Affairs/PIB/2026-11-29_india-showcases-manufacturing-strength-and-diverse-product-portfolio-a_2343460.md",
+        "sourceTitle": "India Showcases Manufacturing Strength and Diverse Product Portfolio at 21st Lomé International Fair in Togo",
+        "snippet": "Mains GS-3 Syllabus (Economy, Infra, S&T, Environment, Security)"
+      },
+      {
+        "source": "Current_Affairs/PIB/2026-11-29_indian-railways-approves-final-location-survey-for-kakdwip-gangasagar_2343433.md",
+        "sourceTitle": "Indian Railways Approves Final Location Survey for Kakdwip-Gangasagar New Railway Line in West Bengal",
+        "snippet": "Mains GS-3 Syllabus (Economy, Infra, S&T, Environment, Security)"
+      },
+      {
+        "source": "Current_Affairs/PIB/2026-11-29_power-ministers-conference-concludes-with-state-and-ut-deliberations-o_2343436.md",
+        "sourceTitle": "Power Ministers’ Conference concludes with State and UT deliberations on key Power Sector Reforms",
+        "snippet": "Mains GS-3 Syllabus (Economy, Infra, S&T, Environment, Security)"
+      },
+      {
+        "source": "Current_Affairs/PIB/2026-11-30_india-and-philippines-explore-expanded-avenues-for-joint-research-co-d_2343832.md",
+        "sourceTitle": "India and Philippines explore expanded avenues for joint research, co-development & co-production of defence equipment during 6th JDCC meeting",
+        "snippet": "Mains GS-3 Syllabus (Economy, Infra, S&T, Environment, Security)"
+      },
+      {
+        "source": "Current_Affairs/PIB/2026-11-30_itu-plenipotentiary-conference-2026-pp-26-concludes-in-doha_2343836.md",
+        "sourceTitle": "ITU Plenipotentiary Conference 2026 (PP-26) Concludes in Doha",
+        "snippet": "Mains GS-3 Syllabus (Economy, Infra, S&T, Environment, Security)"
+      },
+      {
+        "source": "Current_Affairs/PIB/2026-11-30_prime-minister-shares-an-article-highlighting-that-climate-action-must_2343709.md",
+        "sourceTitle": "Prime Minister shares an article highlighting that climate action must go hand in hand with climate justice",
+        "snippet": "Mains GS-3 Syllabus (Economy, Infra, S&T, Environment, Security)"
+      },
+      {
+        "source": "Current_Affairs/PIB/2026-11-30_trai-releases-amendments-to-three-regulations-on-interconnection-matte_2343801.md",
+        "sourceTitle": "TRAI releases amendments to three regulations on interconnection matters",
+        "snippet": "Mains GS-3 Syllabus (Economy, Infra, S&T, Environment, Security)"
+      },
+      {
+        "source": "Current_Affairs/PIB/2026-12-01_digital-india-bhashini-division-gains-global-recognition-featured-in-u_2344284.md",
+        "sourceTitle": "Digital India BHASHINI Division Gains Global Recognition, Featured in UNDP’s Atlas of Innovation in Public Communication",
+        "snippet": "Mains GS-3 Syllabus (Economy, Infra, S&T, Environment, Security)"
+      },
+      {
+        "source": "Current_Affairs/PIB/2026-12-01_paddy-harvesting-season-2026-ends-reduction-of-over-90-in-cumulative-p_2344468.md",
+        "sourceTitle": "Paddy Harvesting Season 2026 ends; Reduction of over 90% in Cumulative Paddy Farm Fire Incidents in Punjab, Haryana, and other parts of Delhi-NCR over 2021",
+        "snippet": "Mains GS-3 Syllabus (Economy, Infra, S&T, Environment, Security)"
+      },
+      {
+        "source": "Current_Affairs/PIB/2026-12-02_panchayat-advancement-index-pai_2344854.md",
+        "sourceTitle": "Panchayat Advancement Index (PAI)",
+        "snippet": "Mains GS-3 Syllabus (Economy, Infra, S&T, Environment, Security)"
+      },
+      {
+        "source": "Current_Affairs/PIB/2026-12-03_new-wearable-paper-sensor-can-screen-for-cystic-fibrosis-in-resource-p_2345215.md",
+        "sourceTitle": "New wearable paper sensor can screen for cystic fibrosis in resource poor settings",
+        "snippet": "Mains GS-3 Syllabus (Economy, Infra, S&T, Environment, Security)"
+      },
+      {
+        "source": "Current_Affairs/PIB/2026-12-03_star-explosion-revealing-link-between-two-types-of-supernovae-provide_2345213.md",
+        "sourceTitle": "Star explosion revealing link between two types of supernovae provide fresh insights on their classification",
         "snippet": "Mains GS-3 Syllabus (Economy, Infra, S&T, Environment, Security)"
       },
       {
@@ -356,6 +976,22 @@
     ],
     "CurrentAffairs": [
       "Current_Affairs/PIB/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068.md",
+      "Current_Affairs/PIB/2026-11-29_india-showcases-manufacturing-strength-and-diverse-product-portfolio-a_2343460.md",
+      "Current_Affairs/PIB/2026-11-29_indian-railways-approves-final-location-survey-for-kakdwip-gangasagar_2343433.md",
+      "Current_Affairs/PIB/2026-11-29_power-ministers-conference-concludes-with-state-and-ut-deliberations-o_2343436.md",
+      "Current_Affairs/PIB/2026-11-30_india-and-philippines-explore-expanded-avenues-for-joint-research-co-d_2343832.md",
+      "Current_Affairs/PIB/2026-11-30_itu-plenipotentiary-conference-2026-pp-26-concludes-in-doha_2343836.md",
+      "Current_Affairs/PIB/2026-11-30_press-communique_2344018.md",
+      "Current_Affairs/PIB/2026-11-30_prime-minister-lauds-attainment-of-first-criticality-by-rapp-8-in-raja_2344068.md",
+      "Current_Affairs/PIB/2026-11-30_prime-minister-shares-an-article-highlighting-that-climate-action-must_2343709.md",
+      "Current_Affairs/PIB/2026-11-30_trai-releases-amendments-to-three-regulations-on-interconnection-matte_2343801.md",
+      "Current_Affairs/PIB/2026-12-01_digital-india-bhashini-division-gains-global-recognition-featured-in-u_2344284.md",
+      "Current_Affairs/PIB/2026-12-01_india-advances-towards-unaids-95-95-95-targets-records-60-6-decline-in_2344250.md",
+      "Current_Affairs/PIB/2026-12-01_paddy-harvesting-season-2026-ends-reduction-of-over-90-in-cumulative-p_2344468.md",
+      "Current_Affairs/PIB/2026-12-02_ministry-of-panchayati-raj-to-launch-panchayat-advancement-index-pai-3_2344928.md",
+      "Current_Affairs/PIB/2026-12-02_panchayat-advancement-index-pai_2344854.md",
+      "Current_Affairs/PIB/2026-12-03_new-wearable-paper-sensor-can-screen-for-cystic-fibrosis-in-resource-p_2345215.md",
+      "Current_Affairs/PIB/2026-12-03_star-explosion-revealing-link-between-two-types-of-supernovae-provide_2345213.md",
       "Current_Affairs/concentrated_poppy_straw.md"
     ],
     "Economy": [
@@ -364,8 +1000,30 @@
     "GOI": [
       "Sources/government.md"
     ],
+    "GS2": [
+      "Current_Affairs/PIB/2026-11-29_power-ministers-conference-concludes-with-state-and-ut-deliberations-o_2343436.md",
+      "Current_Affairs/PIB/2026-11-30_itu-plenipotentiary-conference-2026-pp-26-concludes-in-doha_2343836.md",
+      "Current_Affairs/PIB/2026-11-30_press-communique_2344018.md",
+      "Current_Affairs/PIB/2026-11-30_prime-minister-lauds-attainment-of-first-criticality-by-rapp-8-in-raja_2344068.md",
+      "Current_Affairs/PIB/2026-11-30_prime-minister-shares-an-article-highlighting-that-climate-action-must_2343709.md",
+      "Current_Affairs/PIB/2026-12-01_digital-india-bhashini-division-gains-global-recognition-featured-in-u_2344284.md",
+      "Current_Affairs/PIB/2026-12-01_india-advances-towards-unaids-95-95-95-targets-records-60-6-decline-in_2344250.md",
+      "Current_Affairs/PIB/2026-12-02_ministry-of-panchayati-raj-to-launch-panchayat-advancement-index-pai-3_2344928.md"
+    ],
     "GS3": [
       "Current_Affairs/PIB/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068.md",
+      "Current_Affairs/PIB/2026-11-29_india-showcases-manufacturing-strength-and-diverse-product-portfolio-a_2343460.md",
+      "Current_Affairs/PIB/2026-11-29_indian-railways-approves-final-location-survey-for-kakdwip-gangasagar_2343433.md",
+      "Current_Affairs/PIB/2026-11-29_power-ministers-conference-concludes-with-state-and-ut-deliberations-o_2343436.md",
+      "Current_Affairs/PIB/2026-11-30_india-and-philippines-explore-expanded-avenues-for-joint-research-co-d_2343832.md",
+      "Current_Affairs/PIB/2026-11-30_itu-plenipotentiary-conference-2026-pp-26-concludes-in-doha_2343836.md",
+      "Current_Affairs/PIB/2026-11-30_prime-minister-shares-an-article-highlighting-that-climate-action-must_2343709.md",
+      "Current_Affairs/PIB/2026-11-30_trai-releases-amendments-to-three-regulations-on-interconnection-matte_2343801.md",
+      "Current_Affairs/PIB/2026-12-01_digital-india-bhashini-division-gains-global-recognition-featured-in-u_2344284.md",
+      "Current_Affairs/PIB/2026-12-01_paddy-harvesting-season-2026-ends-reduction-of-over-90-in-cumulative-p_2344468.md",
+      "Current_Affairs/PIB/2026-12-02_panchayat-advancement-index-pai_2344854.md",
+      "Current_Affairs/PIB/2026-12-03_new-wearable-paper-sensor-can-screen-for-cystic-fibrosis-in-resource-p_2345215.md",
+      "Current_Affairs/PIB/2026-12-03_star-explosion-revealing-link-between-two-types-of-supernovae-provide_2345213.md",
       "Current_Affairs/concentrated_poppy_straw.md"
     ],
     "Government": [
@@ -374,11 +1032,41 @@
     "InternalSecurity": [
       "Current_Affairs/concentrated_poppy_straw.md"
     ],
+    "MinistryofCommerceIndustry": [
+      "Current_Affairs/PIB/2026-11-29_india-showcases-manufacturing-strength-and-diverse-product-portfolio-a_2343460.md"
+    ],
+    "MinistryofCommunications": [
+      "Current_Affairs/PIB/2026-11-30_itu-plenipotentiary-conference-2026-pp-26-concludes-in-doha_2343836.md",
+      "Current_Affairs/PIB/2026-11-30_trai-releases-amendments-to-three-regulations-on-interconnection-matte_2343801.md"
+    ],
+    "MinistryofDefence": [
+      "Current_Affairs/PIB/2026-11-30_india-and-philippines-explore-expanded-avenues-for-joint-research-co-d_2343832.md"
+    ],
+    "MinistryofElectronicsIT": [
+      "Current_Affairs/PIB/2026-12-01_digital-india-bhashini-division-gains-global-recognition-featured-in-u_2344284.md"
+    ],
+    "MinistryofEnvironmentForestandCl": [
+      "Current_Affairs/PIB/2026-12-01_paddy-harvesting-season-2026-ends-reduction-of-over-90-in-cumulative-p_2344468.md"
+    ],
     "MinistryofFinance": [
       "Current_Affairs/concentrated_poppy_straw.md"
     ],
+    "MinistryofHealthandFamilyWelfare": [
+      "Current_Affairs/PIB/2026-12-01_india-advances-towards-unaids-95-95-95-targets-records-60-6-decline-in_2344250.md"
+    ],
+    "MinistryofPanchayatiRaj": [
+      "Current_Affairs/PIB/2026-12-02_ministry-of-panchayati-raj-to-launch-panchayat-advancement-index-pai-3_2344928.md"
+    ],
+    "MinistryofPower": [
+      "Current_Affairs/PIB/2026-11-29_power-ministers-conference-concludes-with-state-and-ut-deliberations-o_2343436.md"
+    ],
     "MinistryofRailways": [
-      "Current_Affairs/PIB/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068.md"
+      "Current_Affairs/PIB/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068.md",
+      "Current_Affairs/PIB/2026-11-29_indian-railways-approves-final-location-survey-for-kakdwip-gangasagar_2343433.md"
+    ],
+    "MinistryofScienceTechnology": [
+      "Current_Affairs/PIB/2026-12-03_new-wearable-paper-sensor-can-screen-for-cystic-fibrosis-in-resource-p_2345215.md",
+      "Current_Affairs/PIB/2026-12-03_star-explosion-revealing-link-between-two-types-of-supernovae-provide_2345213.md"
     ],
     "NDPS": [
       "Current_Affairs/concentrated_poppy_straw.md"
@@ -387,11 +1075,53 @@
       "Sources/non_government.md"
     ],
     "PIB": [
-      "Current_Affairs/PIB/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068.md"
+      "Current_Affairs/PIB/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068.md",
+      "Current_Affairs/PIB/2026-11-29_india-showcases-manufacturing-strength-and-diverse-product-portfolio-a_2343460.md",
+      "Current_Affairs/PIB/2026-11-29_indian-railways-approves-final-location-survey-for-kakdwip-gangasagar_2343433.md",
+      "Current_Affairs/PIB/2026-11-29_power-ministers-conference-concludes-with-state-and-ut-deliberations-o_2343436.md",
+      "Current_Affairs/PIB/2026-11-30_india-and-philippines-explore-expanded-avenues-for-joint-research-co-d_2343832.md",
+      "Current_Affairs/PIB/2026-11-30_itu-plenipotentiary-conference-2026-pp-26-concludes-in-doha_2343836.md",
+      "Current_Affairs/PIB/2026-11-30_press-communique_2344018.md",
+      "Current_Affairs/PIB/2026-11-30_prime-minister-lauds-attainment-of-first-criticality-by-rapp-8-in-raja_2344068.md",
+      "Current_Affairs/PIB/2026-11-30_prime-minister-shares-an-article-highlighting-that-climate-action-must_2343709.md",
+      "Current_Affairs/PIB/2026-11-30_trai-releases-amendments-to-three-regulations-on-interconnection-matte_2343801.md",
+      "Current_Affairs/PIB/2026-12-01_digital-india-bhashini-division-gains-global-recognition-featured-in-u_2344284.md",
+      "Current_Affairs/PIB/2026-12-01_india-advances-towards-unaids-95-95-95-targets-records-60-6-decline-in_2344250.md",
+      "Current_Affairs/PIB/2026-12-01_paddy-harvesting-season-2026-ends-reduction-of-over-90-in-cumulative-p_2344468.md",
+      "Current_Affairs/PIB/2026-12-02_ministry-of-panchayati-raj-to-launch-panchayat-advancement-index-pai-3_2344928.md",
+      "Current_Affairs/PIB/2026-12-02_panchayat-advancement-index-pai_2344854.md",
+      "Current_Affairs/PIB/2026-12-03_new-wearable-paper-sensor-can-screen-for-cystic-fibrosis-in-resource-p_2345215.md",
+      "Current_Affairs/PIB/2026-12-03_star-explosion-revealing-link-between-two-types-of-supernovae-provide_2345213.md"
+    ],
+    "PIBBackgrounder": [
+      "Current_Affairs/PIB/2026-12-02_panchayat-advancement-index-pai_2344854.md"
     ],
     "Prelims": [
       "Current_Affairs/PIB/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068.md",
+      "Current_Affairs/PIB/2026-11-29_india-showcases-manufacturing-strength-and-diverse-product-portfolio-a_2343460.md",
+      "Current_Affairs/PIB/2026-11-29_indian-railways-approves-final-location-survey-for-kakdwip-gangasagar_2343433.md",
+      "Current_Affairs/PIB/2026-11-29_power-ministers-conference-concludes-with-state-and-ut-deliberations-o_2343436.md",
+      "Current_Affairs/PIB/2026-11-30_india-and-philippines-explore-expanded-avenues-for-joint-research-co-d_2343832.md",
+      "Current_Affairs/PIB/2026-11-30_itu-plenipotentiary-conference-2026-pp-26-concludes-in-doha_2343836.md",
+      "Current_Affairs/PIB/2026-11-30_press-communique_2344018.md",
+      "Current_Affairs/PIB/2026-11-30_prime-minister-lauds-attainment-of-first-criticality-by-rapp-8-in-raja_2344068.md",
+      "Current_Affairs/PIB/2026-11-30_prime-minister-shares-an-article-highlighting-that-climate-action-must_2343709.md",
+      "Current_Affairs/PIB/2026-11-30_trai-releases-amendments-to-three-regulations-on-interconnection-matte_2343801.md",
+      "Current_Affairs/PIB/2026-12-01_digital-india-bhashini-division-gains-global-recognition-featured-in-u_2344284.md",
+      "Current_Affairs/PIB/2026-12-01_india-advances-towards-unaids-95-95-95-targets-records-60-6-decline-in_2344250.md",
+      "Current_Affairs/PIB/2026-12-01_paddy-harvesting-season-2026-ends-reduction-of-over-90-in-cumulative-p_2344468.md",
+      "Current_Affairs/PIB/2026-12-02_ministry-of-panchayati-raj-to-launch-panchayat-advancement-index-pai-3_2344928.md",
+      "Current_Affairs/PIB/2026-12-02_panchayat-advancement-index-pai_2344854.md",
+      "Current_Affairs/PIB/2026-12-03_new-wearable-paper-sensor-can-screen-for-cystic-fibrosis-in-resource-p_2345215.md",
+      "Current_Affairs/PIB/2026-12-03_star-explosion-revealing-link-between-two-types-of-supernovae-provide_2345213.md",
       "Current_Affairs/concentrated_poppy_straw.md"
+    ],
+    "PresidentsSecretariat": [
+      "Current_Affairs/PIB/2026-11-30_press-communique_2344018.md"
+    ],
+    "PrimeMinistersOffice": [
+      "Current_Affairs/PIB/2026-11-30_prime-minister-lauds-attainment-of-first-criticality-by-rapp-8-in-raja_2344068.md",
+      "Current_Affairs/PIB/2026-11-30_prime-minister-shares-an-article-highlighting-that-climate-action-must_2343709.md"
     ],
     "Reference": [
       "Sources/government.md",
@@ -411,6 +1141,54 @@
     "current_affairs/pib/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068.md": "Current_Affairs/PIB/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068.md",
     "current_affairs/pib/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068": "Current_Affairs/PIB/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068.md",
     "2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068": "Current_Affairs/PIB/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068.md",
+    "current_affairs/pib/2026-11-29_india-showcases-manufacturing-strength-and-diverse-product-portfolio-a_2343460.md": "Current_Affairs/PIB/2026-11-29_india-showcases-manufacturing-strength-and-diverse-product-portfolio-a_2343460.md",
+    "current_affairs/pib/2026-11-29_india-showcases-manufacturing-strength-and-diverse-product-portfolio-a_2343460": "Current_Affairs/PIB/2026-11-29_india-showcases-manufacturing-strength-and-diverse-product-portfolio-a_2343460.md",
+    "2026-11-29_india-showcases-manufacturing-strength-and-diverse-product-portfolio-a_2343460": "Current_Affairs/PIB/2026-11-29_india-showcases-manufacturing-strength-and-diverse-product-portfolio-a_2343460.md",
+    "current_affairs/pib/2026-11-29_indian-railways-approves-final-location-survey-for-kakdwip-gangasagar_2343433.md": "Current_Affairs/PIB/2026-11-29_indian-railways-approves-final-location-survey-for-kakdwip-gangasagar_2343433.md",
+    "current_affairs/pib/2026-11-29_indian-railways-approves-final-location-survey-for-kakdwip-gangasagar_2343433": "Current_Affairs/PIB/2026-11-29_indian-railways-approves-final-location-survey-for-kakdwip-gangasagar_2343433.md",
+    "2026-11-29_indian-railways-approves-final-location-survey-for-kakdwip-gangasagar_2343433": "Current_Affairs/PIB/2026-11-29_indian-railways-approves-final-location-survey-for-kakdwip-gangasagar_2343433.md",
+    "current_affairs/pib/2026-11-29_power-ministers-conference-concludes-with-state-and-ut-deliberations-o_2343436.md": "Current_Affairs/PIB/2026-11-29_power-ministers-conference-concludes-with-state-and-ut-deliberations-o_2343436.md",
+    "current_affairs/pib/2026-11-29_power-ministers-conference-concludes-with-state-and-ut-deliberations-o_2343436": "Current_Affairs/PIB/2026-11-29_power-ministers-conference-concludes-with-state-and-ut-deliberations-o_2343436.md",
+    "2026-11-29_power-ministers-conference-concludes-with-state-and-ut-deliberations-o_2343436": "Current_Affairs/PIB/2026-11-29_power-ministers-conference-concludes-with-state-and-ut-deliberations-o_2343436.md",
+    "current_affairs/pib/2026-11-30_india-and-philippines-explore-expanded-avenues-for-joint-research-co-d_2343832.md": "Current_Affairs/PIB/2026-11-30_india-and-philippines-explore-expanded-avenues-for-joint-research-co-d_2343832.md",
+    "current_affairs/pib/2026-11-30_india-and-philippines-explore-expanded-avenues-for-joint-research-co-d_2343832": "Current_Affairs/PIB/2026-11-30_india-and-philippines-explore-expanded-avenues-for-joint-research-co-d_2343832.md",
+    "2026-11-30_india-and-philippines-explore-expanded-avenues-for-joint-research-co-d_2343832": "Current_Affairs/PIB/2026-11-30_india-and-philippines-explore-expanded-avenues-for-joint-research-co-d_2343832.md",
+    "current_affairs/pib/2026-11-30_itu-plenipotentiary-conference-2026-pp-26-concludes-in-doha_2343836.md": "Current_Affairs/PIB/2026-11-30_itu-plenipotentiary-conference-2026-pp-26-concludes-in-doha_2343836.md",
+    "current_affairs/pib/2026-11-30_itu-plenipotentiary-conference-2026-pp-26-concludes-in-doha_2343836": "Current_Affairs/PIB/2026-11-30_itu-plenipotentiary-conference-2026-pp-26-concludes-in-doha_2343836.md",
+    "2026-11-30_itu-plenipotentiary-conference-2026-pp-26-concludes-in-doha_2343836": "Current_Affairs/PIB/2026-11-30_itu-plenipotentiary-conference-2026-pp-26-concludes-in-doha_2343836.md",
+    "current_affairs/pib/2026-11-30_press-communique_2344018.md": "Current_Affairs/PIB/2026-11-30_press-communique_2344018.md",
+    "current_affairs/pib/2026-11-30_press-communique_2344018": "Current_Affairs/PIB/2026-11-30_press-communique_2344018.md",
+    "2026-11-30_press-communique_2344018": "Current_Affairs/PIB/2026-11-30_press-communique_2344018.md",
+    "current_affairs/pib/2026-11-30_prime-minister-lauds-attainment-of-first-criticality-by-rapp-8-in-raja_2344068.md": "Current_Affairs/PIB/2026-11-30_prime-minister-lauds-attainment-of-first-criticality-by-rapp-8-in-raja_2344068.md",
+    "current_affairs/pib/2026-11-30_prime-minister-lauds-attainment-of-first-criticality-by-rapp-8-in-raja_2344068": "Current_Affairs/PIB/2026-11-30_prime-minister-lauds-attainment-of-first-criticality-by-rapp-8-in-raja_2344068.md",
+    "2026-11-30_prime-minister-lauds-attainment-of-first-criticality-by-rapp-8-in-raja_2344068": "Current_Affairs/PIB/2026-11-30_prime-minister-lauds-attainment-of-first-criticality-by-rapp-8-in-raja_2344068.md",
+    "current_affairs/pib/2026-11-30_prime-minister-shares-an-article-highlighting-that-climate-action-must_2343709.md": "Current_Affairs/PIB/2026-11-30_prime-minister-shares-an-article-highlighting-that-climate-action-must_2343709.md",
+    "current_affairs/pib/2026-11-30_prime-minister-shares-an-article-highlighting-that-climate-action-must_2343709": "Current_Affairs/PIB/2026-11-30_prime-minister-shares-an-article-highlighting-that-climate-action-must_2343709.md",
+    "2026-11-30_prime-minister-shares-an-article-highlighting-that-climate-action-must_2343709": "Current_Affairs/PIB/2026-11-30_prime-minister-shares-an-article-highlighting-that-climate-action-must_2343709.md",
+    "current_affairs/pib/2026-11-30_trai-releases-amendments-to-three-regulations-on-interconnection-matte_2343801.md": "Current_Affairs/PIB/2026-11-30_trai-releases-amendments-to-three-regulations-on-interconnection-matte_2343801.md",
+    "current_affairs/pib/2026-11-30_trai-releases-amendments-to-three-regulations-on-interconnection-matte_2343801": "Current_Affairs/PIB/2026-11-30_trai-releases-amendments-to-three-regulations-on-interconnection-matte_2343801.md",
+    "2026-11-30_trai-releases-amendments-to-three-regulations-on-interconnection-matte_2343801": "Current_Affairs/PIB/2026-11-30_trai-releases-amendments-to-three-regulations-on-interconnection-matte_2343801.md",
+    "current_affairs/pib/2026-12-01_digital-india-bhashini-division-gains-global-recognition-featured-in-u_2344284.md": "Current_Affairs/PIB/2026-12-01_digital-india-bhashini-division-gains-global-recognition-featured-in-u_2344284.md",
+    "current_affairs/pib/2026-12-01_digital-india-bhashini-division-gains-global-recognition-featured-in-u_2344284": "Current_Affairs/PIB/2026-12-01_digital-india-bhashini-division-gains-global-recognition-featured-in-u_2344284.md",
+    "2026-12-01_digital-india-bhashini-division-gains-global-recognition-featured-in-u_2344284": "Current_Affairs/PIB/2026-12-01_digital-india-bhashini-division-gains-global-recognition-featured-in-u_2344284.md",
+    "current_affairs/pib/2026-12-01_india-advances-towards-unaids-95-95-95-targets-records-60-6-decline-in_2344250.md": "Current_Affairs/PIB/2026-12-01_india-advances-towards-unaids-95-95-95-targets-records-60-6-decline-in_2344250.md",
+    "current_affairs/pib/2026-12-01_india-advances-towards-unaids-95-95-95-targets-records-60-6-decline-in_2344250": "Current_Affairs/PIB/2026-12-01_india-advances-towards-unaids-95-95-95-targets-records-60-6-decline-in_2344250.md",
+    "2026-12-01_india-advances-towards-unaids-95-95-95-targets-records-60-6-decline-in_2344250": "Current_Affairs/PIB/2026-12-01_india-advances-towards-unaids-95-95-95-targets-records-60-6-decline-in_2344250.md",
+    "current_affairs/pib/2026-12-01_paddy-harvesting-season-2026-ends-reduction-of-over-90-in-cumulative-p_2344468.md": "Current_Affairs/PIB/2026-12-01_paddy-harvesting-season-2026-ends-reduction-of-over-90-in-cumulative-p_2344468.md",
+    "current_affairs/pib/2026-12-01_paddy-harvesting-season-2026-ends-reduction-of-over-90-in-cumulative-p_2344468": "Current_Affairs/PIB/2026-12-01_paddy-harvesting-season-2026-ends-reduction-of-over-90-in-cumulative-p_2344468.md",
+    "2026-12-01_paddy-harvesting-season-2026-ends-reduction-of-over-90-in-cumulative-p_2344468": "Current_Affairs/PIB/2026-12-01_paddy-harvesting-season-2026-ends-reduction-of-over-90-in-cumulative-p_2344468.md",
+    "current_affairs/pib/2026-12-02_ministry-of-panchayati-raj-to-launch-panchayat-advancement-index-pai-3_2344928.md": "Current_Affairs/PIB/2026-12-02_ministry-of-panchayati-raj-to-launch-panchayat-advancement-index-pai-3_2344928.md",
+    "current_affairs/pib/2026-12-02_ministry-of-panchayati-raj-to-launch-panchayat-advancement-index-pai-3_2344928": "Current_Affairs/PIB/2026-12-02_ministry-of-panchayati-raj-to-launch-panchayat-advancement-index-pai-3_2344928.md",
+    "2026-12-02_ministry-of-panchayati-raj-to-launch-panchayat-advancement-index-pai-3_2344928": "Current_Affairs/PIB/2026-12-02_ministry-of-panchayati-raj-to-launch-panchayat-advancement-index-pai-3_2344928.md",
+    "current_affairs/pib/2026-12-02_panchayat-advancement-index-pai_2344854.md": "Current_Affairs/PIB/2026-12-02_panchayat-advancement-index-pai_2344854.md",
+    "current_affairs/pib/2026-12-02_panchayat-advancement-index-pai_2344854": "Current_Affairs/PIB/2026-12-02_panchayat-advancement-index-pai_2344854.md",
+    "2026-12-02_panchayat-advancement-index-pai_2344854": "Current_Affairs/PIB/2026-12-02_panchayat-advancement-index-pai_2344854.md",
+    "current_affairs/pib/2026-12-03_new-wearable-paper-sensor-can-screen-for-cystic-fibrosis-in-resource-p_2345215.md": "Current_Affairs/PIB/2026-12-03_new-wearable-paper-sensor-can-screen-for-cystic-fibrosis-in-resource-p_2345215.md",
+    "current_affairs/pib/2026-12-03_new-wearable-paper-sensor-can-screen-for-cystic-fibrosis-in-resource-p_2345215": "Current_Affairs/PIB/2026-12-03_new-wearable-paper-sensor-can-screen-for-cystic-fibrosis-in-resource-p_2345215.md",
+    "2026-12-03_new-wearable-paper-sensor-can-screen-for-cystic-fibrosis-in-resource-p_2345215": "Current_Affairs/PIB/2026-12-03_new-wearable-paper-sensor-can-screen-for-cystic-fibrosis-in-resource-p_2345215.md",
+    "current_affairs/pib/2026-12-03_star-explosion-revealing-link-between-two-types-of-supernovae-provide_2345213.md": "Current_Affairs/PIB/2026-12-03_star-explosion-revealing-link-between-two-types-of-supernovae-provide_2345213.md",
+    "current_affairs/pib/2026-12-03_star-explosion-revealing-link-between-two-types-of-supernovae-provide_2345213": "Current_Affairs/PIB/2026-12-03_star-explosion-revealing-link-between-two-types-of-supernovae-provide_2345213.md",
+    "2026-12-03_star-explosion-revealing-link-between-two-types-of-supernovae-provide_2345213": "Current_Affairs/PIB/2026-12-03_star-explosion-revealing-link-between-two-types-of-supernovae-provide_2345213.md",
     "sources/government.md": "Sources/government.md",
     "sources/government": "Sources/government.md",
     "government": "Sources/government.md",

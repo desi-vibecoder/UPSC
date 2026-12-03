@@ -1,6 +1,6 @@
 ---
 name: pib-fetcher
-description: 'Pull Press Information Bureau (PIB) National English press releases from https://www.pib.gov.in/allRel.aspx?reg=48&lang=1, display each Ministry/Department side heading and news headline as an interactive selection menu in chat, and save selected articles as Markdown files in /home/vivek/UPSC/Current_Affairs/PIB.'
+description: 'Pull Press Information Bureau (PIB) National English press releases from https://www.pib.gov.in/allRel.aspx?reg=48&lang=1, display each Ministry/Department side heading and news headline as an interactive selection menu in chat, and save selected articles as Markdown files in Current_Affairs/PIB.'
 ---
 
 # PIB National News Fetcher
@@ -8,7 +8,7 @@ description: 'Pull Press Information Bureau (PIB) National English press release
 Use this skill whenever the user wants to fetch, browse, select, or save PIB press releases into `Current_Affairs/PIB/`.
 
 ## Script Location
-- `/home/vivek/UPSC/skills/pib-fetcher/scripts/fetch_pib.py` (Python 3 stdlib only; invoke directly with `python3`).
+- `skills/pib-fetcher/scripts/fetch_pib.py` (Python 3 stdlib only; invoke directly with `python3`).
 
 ## Interactive Workflow
 
@@ -16,7 +16,7 @@ Use this skill whenever the user wants to fetch, browse, select, or save PIB pre
 Run the list command to fetch releases from `https://www.pib.gov.in/allRel.aspx?reg=48&lang=1`:
 
 ```bash
-python3 /home/vivek/UPSC/skills/pib-fetcher/scripts/fetch_pib.py list --json
+python3 skills/pib-fetcher/scripts/fetch_pib.py list --json
 ```
 
 Optional flags:
@@ -43,14 +43,14 @@ Display the fetched releases to the user **before** saving anything:
 If the user asks to preview before saving:
 
 ```bash
-python3 /home/vivek/UPSC/skills/pib-fetcher/scripts/fetch_pib.py preview <PRID_1> <PRID_2> ...
+python3 skills/pib-fetcher/scripts/fetch_pib.py preview <PRID_1> <PRID_2> ...
 ```
 
 ### Step 4: Save Selected Articles as Markdown
-Once the user selects one or more items, map their chosen menu numbers to `PRID`s and save them into `/home/vivek/UPSC/Current_Affairs/PIB`:
+Once the user selects one or more items, map their chosen menu numbers to `PRID`s and save them into `Current_Affairs/PIB`:
 
 ```bash
-python3 /home/vivek/UPSC/skills/pib-fetcher/scripts/fetch_pib.py save <PRID_1> <PRID_2> ... --out-dir /home/vivek/UPSC/Current_Affairs/PIB --json
+python3 skills/pib-fetcher/scripts/fetch_pib.py save <PRID_1> <PRID_2> ... --out-dir Current_Affairs/PIB --json
 ```
 
 Each saved `.md` file (`YYYY-MM-DD_<slug>_<PRID>.md`) includes:

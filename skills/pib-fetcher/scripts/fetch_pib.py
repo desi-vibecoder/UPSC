@@ -15,7 +15,9 @@ import urllib.request
 
 BASE_URL = "https://www.pib.gov.in"
 ALL_REL_URL = f"{BASE_URL}/allRel.aspx?reg=48&lang=1"
-DEFAULT_OUT_DIR = "/home/vivek/UPSC/Current_Affairs/PIB"
+DEFAULT_OUT_DIR = os.path.abspath(
+    os.path.join(os.path.dirname(__file__), "..", "..", "..", "Current_Affairs", "PIB")
+)
 USER_AGENT = (
     "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"
