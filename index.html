@@ -573,6 +573,7 @@
       border: 1px solid var(--border);
       border-radius: 10px;
       overflow: hidden;
+      touch-action: none;
     }
 
     #graphCanvas {
@@ -580,6 +581,10 @@
       height: 100%;
       display: block;
       cursor: grab;
+      touch-action: none;
+      -webkit-user-select: none;
+      user-select: none;
+      -webkit-touch-callout: none;
     }
 
     #graphCanvas:active {
@@ -1960,6 +1965,9 @@
         let panning = false;
         let dragMoved = false;
         let panStart = { x: 0, y: 0 };
+        let touchStartPos = { x: 0, y: 0 };
+        let pinchState = null;
+        let lastTouchTime = 0;
         let cam = { x: 0, y: 0, scale: 1 };
 
         function resize() {
@@ -2233,11 +2241,20 @@
           ctx.restore();
         }
 
-        function hitTest(sx, sy) {
+        function getCanvasPoint(clientX, clientY) {
+          const rect = canvas.getBoundingClientRect();
+          return {
+            rect,
+            sx: clientX - rect.left,
+            sy: clientY - rect.top
+          };
+        }
+
+        function hitTest(sx, sy, extraRadius = 0) {
           const w = screenToWorld(sx, sy);
           for (let i = nodes.length - 1; i >= 0; i--) {
             const n = nodes[i];
-            const r = (n.isTag ? 5 : Math.min(11, 5.5 + n.degree * 0.7)) + 5 / cam.scale;
+            const r = (n.isTag ? 5 : Math.min(11, 5.5 + n.degree * 0.7)) + (5 + extraRadius) / cam.scale;
             const dx = w.x - n.x;
             const dy = w.y - n.y;
             if (dx * dx + dy * dy <= r * r) return n;
@@ -2245,27 +2262,51 @@
           return null;
         }
 
+        function openNode(target) {
+          if (target.isTag) {
+            filterByTag(target.tagName);
+          } else {
+            setGraphOpen(false);
+            navigateTo(target.id);
+          }
+        }
+
+        function moveNode(node, sx, sy) {
+          const w = screenToWorld(sx, sy);
+          node.x = w.x;
+          node.y = w.y;
+          alpha = Math.max(alpha, 0.25);
+          if (!animId) tick();
+        }
+
+        function panBy(dx, dy) {
+          cam.x += dx;
+          cam.y += dy;
+          draw();
+        }
+
+        function getTouchMetrics(t1, t2, rect) {
+          return {
+            dist: Math.hypot(t2.clientX - t1.clientX, t2.clientY - t1.clientY),
+            midX: (t1.clientX + t2.clientX) / 2 - rect.left,
+            midY: (t1.clientY + t2.clientY) / 2 - rect.top
+          };
+        }
+
         canvas.addEventListener("mousemove", (e) => {
-          const rect = canvas.getBoundingClientRect();
-          const sx = e.clientX - rect.left;
-          const sy = e.clientY - rect.top;
+          if (Date.now() - lastTouchTime < 500) return;
+          const { sx, sy } = getCanvasPoint(e.clientX, e.clientY);
 
           if (draggingNode) {
             dragMoved = true;
-            const w = screenToWorld(sx, sy);
-            draggingNode.x = w.x;
-            draggingNode.y = w.y;
-            alpha = Math.max(alpha, 0.25);
-            if (!animId) tick();
+            moveNode(draggingNode, sx, sy);
             return;
           }
 
           if (panning) {
             dragMoved = true;
-            cam.x += e.clientX - panStart.x;
-            cam.y += e.clientY - panStart.y;
+            panBy(e.clientX - panStart.x, e.clientY - panStart.y);
             panStart = { x: e.clientX, y: e.clientY };
-            draw();
             return;
           }
 
@@ -2287,9 +2328,8 @@
         });
 
         canvas.addEventListener("mousedown", (e) => {
-          const rect = canvas.getBoundingClientRect();
-          const sx = e.clientX - rect.left;
-          const sy = e.clientY - rect.top;
+          if (Date.now() - lastTouchTime < 500) return;
+          const { sx, sy } = getCanvasPoint(e.clientX, e.clientY);
           dragMoved = false;
           const hit = hitTest(sx, sy);
           if (hit) {
@@ -2301,20 +2341,140 @@
         });
 
         window.addEventListener("mouseup", () => {
+          if (Date.now() - lastTouchTime < 500) return;
           if (draggingNode && !dragMoved) {
             const target = draggingNode;
             draggingNode = null;
-            if (target.isTag) {
-              filterByTag(target.tagName);
-            } else {
-              setGraphOpen(false);
-              navigateTo(target.id);
-            }
+            openNode(target);
             return;
           }
           draggingNode = null;
           panning = false;
         });
+
+        canvas.addEventListener("touchstart", (e) => {
+          e.preventDefault();
+          lastTouchTime = Date.now();
+          tooltip.style.display = "none";
+
+          if (e.touches.length === 1) {
+            const t = e.touches[0];
+            const { sx, sy } = getCanvasPoint(t.clientX, t.clientY);
+            pinchState = null;
+            dragMoved = false;
+            touchStartPos = { x: t.clientX, y: t.clientY };
+            const hit = hitTest(sx, sy, 10);
+            if (hit) {
+              draggingNode = hit;
+              hovered = hit;
+              panning = false;
+              draw();
+            } else {
+              draggingNode = null;
+              hovered = null;
+              panning = true;
+              panStart = { x: t.clientX, y: t.clientY };
+            }
+          } else if (e.touches.length >= 2) {
+            draggingNode = null;
+            panning = false;
+            hovered = null;
+            dragMoved = true;
+            const rect = canvas.getBoundingClientRect();
+            pinchState = getTouchMetrics(e.touches[0], e.touches[1], rect);
+            draw();
+          }
+        }, { passive: false });
+
+        canvas.addEventListener("touchmove", (e) => {
+          e.preventDefault();
+          lastTouchTime = Date.now();
+
+          if (e.touches.length === 1) {
+            const t = e.touches[0];
+            const { sx, sy } = getCanvasPoint(t.clientX, t.clientY);
+            if (draggingNode) {
+              if (!dragMoved && Math.hypot(t.clientX - touchStartPos.x, t.clientY - touchStartPos.y) <= 6) {
+                return;
+              }
+              dragMoved = true;
+              moveNode(draggingNode, sx, sy);
+              return;
+            }
+            if (panning) {
+              if (!dragMoved && Math.hypot(t.clientX - touchStartPos.x, t.clientY - touchStartPos.y) > 4) {
+                dragMoved = true;
+              }
+              panBy(t.clientX - panStart.x, t.clientY - panStart.y);
+              panStart = { x: t.clientX, y: t.clientY };
+            }
+          } else if (e.touches.length >= 2) {
+            const rect = canvas.getBoundingClientRect();
+            const next = getTouchMetrics(e.touches[0], e.touches[1], rect);
+            if (!pinchState) {
+              pinchState = next;
+              return;
+            }
+            if (pinchState.dist > 0 && next.dist > 0) {
+              const factor = next.dist / pinchState.dist;
+              const newScale = Math.min(3.5, Math.max(0.25, cam.scale * factor));
+              const worldMid = screenToWorld(pinchState.midX, pinchState.midY);
+              cam.scale = newScale;
+              cam.x = next.midX - width / 2 - worldMid.x * cam.scale;
+              cam.y = next.midY - height / 2 - worldMid.y * cam.scale;
+              draw();
+            }
+            pinchState = next;
+          }
+        }, { passive: false });
+
+        function endTouch(e) {
+          e.preventDefault();
+          lastTouchTime = Date.now();
+          if (e.touches.length === 1) {
+            pinchState = null;
+            draggingNode = null;
+            hovered = null;
+            panning = true;
+            dragMoved = true;
+            panStart = { x: e.touches[0].clientX, y: e.touches[0].clientY };
+            draw();
+            return;
+          }
+          if (e.touches.length === 0) {
+            if (draggingNode && !dragMoved) {
+              const target = draggingNode;
+              draggingNode = null;
+              hovered = null;
+              panning = false;
+              pinchState = null;
+              draw();
+              openNode(target);
+              return;
+            }
+            draggingNode = null;
+            panning = false;
+            pinchState = null;
+            hovered = null;
+            draw();
+          }
+        }
+
+        canvas.addEventListener("touchend", endTouch, { passive: false });
+        canvas.addEventListener("touchcancel", (e) => {
+          e.preventDefault();
+          lastTouchTime = Date.now();
+          draggingNode = null;
+          panning = false;
+          pinchState = null;
+          hovered = null;
+          draw();
+        }, { passive: false });
+
+        // Prevent iOS Safari native pinch-zoom gestures on the graph container
+        const preventGesture = (e) => e.preventDefault();
+        wrap.addEventListener("gesturestart", preventGesture, { passive: false });
+        wrap.addEventListener("gesturechange", preventGesture, { passive: false });
 
         canvas.addEventListener("wheel", (e) => {
           e.preventDefault();
