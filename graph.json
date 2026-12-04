@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T19:32:51.402972+00:00",
+  "generated_at": "2026-12-04T01:06:05.539997+00:00",
   "files": [
     "README.md",
     "Current_Affairs/concentrated_poppy_straw.md",
@@ -23,12 +23,13 @@
     "Sources/government.md",
     "Sources/non_government.md",
     "interview/syllabus.md",
-    "mains/GS_1/syllabus.md",
-    "mains/GS_2/syllabus.md",
-    "mains/GS_3/syllabus.md",
-    "mains/GS_4/syllabus.md",
-    "prelims/CSAT/syllabus.md",
-    "prelims/GS/syllabus.md"
+    "mains/Essay/essay_syllabus.md",
+    "mains/GS_1/GS_1_syllabus.md",
+    "mains/GS_2/GS_2_syllabus.md",
+    "mains/GS_3/GS_3_syllabus.md",
+    "mains/GS_4/GS_4_syllabus.md",
+    "prelims/CSAT/csat_syllabus.md",
+    "prelims/GS/gs_pre_syllabus.md"
   ],
   "nodes": [
     {
@@ -37,7 +38,7 @@
       "group": "root",
       "tags": [],
       "inCount": 2,
-      "outCount": 7,
+      "outCount": 8,
       "type": "note"
     },
     {
@@ -55,7 +56,7 @@
         "MinistryofFinance"
       ],
       "inCount": 0,
-      "outCount": 3,
+      "outCount": 1,
       "type": "note"
     },
     {
@@ -70,7 +71,7 @@
         "MinistryofRailways"
       ],
       "inCount": 0,
-      "outCount": 2,
+      "outCount": 0,
       "type": "note"
     },
     {
@@ -85,7 +86,7 @@
         "MinistryofCommerceIndustry"
       ],
       "inCount": 0,
-      "outCount": 2,
+      "outCount": 0,
       "type": "note"
     },
     {
@@ -100,7 +101,7 @@
         "MinistryofRailways"
       ],
       "inCount": 0,
-      "outCount": 2,
+      "outCount": 0,
       "type": "note"
     },
     {
@@ -116,7 +117,7 @@
         "MinistryofPower"
       ],
       "inCount": 0,
-      "outCount": 3,
+      "outCount": 0,
       "type": "note"
     },
     {
@@ -131,7 +132,7 @@
         "MinistryofDefence"
       ],
       "inCount": 0,
-      "outCount": 2,
+      "outCount": 0,
       "type": "note"
     },
     {
@@ -147,7 +148,7 @@
         "MinistryofCommunications"
       ],
       "inCount": 0,
-      "outCount": 3,
+      "outCount": 0,
       "type": "note"
     },
     {
@@ -162,7 +163,7 @@
         "PresidentsSecretariat"
       ],
       "inCount": 0,
-      "outCount": 2,
+      "outCount": 0,
       "type": "note"
     },
     {
@@ -177,7 +178,7 @@
         "PrimeMinistersOffice"
       ],
       "inCount": 0,
-      "outCount": 2,
+      "outCount": 0,
       "type": "note"
     },
     {
@@ -193,7 +194,7 @@
         "PrimeMinistersOffice"
       ],
       "inCount": 0,
-      "outCount": 3,
+      "outCount": 0,
       "type": "note"
     },
     {
@@ -208,7 +209,7 @@
         "MinistryofCommunications"
       ],
       "inCount": 0,
-      "outCount": 2,
+      "outCount": 0,
       "type": "note"
     },
     {
@@ -224,7 +225,7 @@
         "MinistryofElectronicsIT"
       ],
       "inCount": 0,
-      "outCount": 3,
+      "outCount": 0,
       "type": "note"
     },
     {
@@ -239,7 +240,7 @@
         "MinistryofHealthandFamilyWelfare"
       ],
       "inCount": 0,
-      "outCount": 2,
+      "outCount": 0,
       "type": "note"
     },
     {
@@ -254,7 +255,7 @@
         "MinistryofEnvironmentForestandCl"
       ],
       "inCount": 0,
-      "outCount": 2,
+      "outCount": 0,
       "type": "note"
     },
     {
@@ -269,7 +270,7 @@
         "MinistryofPanchayatiRaj"
       ],
       "inCount": 0,
-      "outCount": 2,
+      "outCount": 0,
       "type": "note"
     },
     {
@@ -284,7 +285,7 @@
         "PIBBackgrounder"
       ],
       "inCount": 0,
-      "outCount": 2,
+      "outCount": 0,
       "type": "note"
     },
     {
@@ -299,7 +300,7 @@
         "MinistryofScienceTechnology"
       ],
       "inCount": 0,
-      "outCount": 2,
+      "outCount": 0,
       "type": "note"
     },
     {
@@ -314,7 +315,7 @@
         "MinistryofScienceTechnology"
       ],
       "inCount": 0,
-      "outCount": 2,
+      "outCount": 0,
       "type": "note"
     },
     {
@@ -328,7 +329,7 @@
         "Reference"
       ],
       "inCount": 2,
-      "outCount": 4,
+      "outCount": 1,
       "type": "note"
     },
     {
@@ -354,7 +355,16 @@
       "type": "note"
     },
     {
-      "id": "mains/GS_1/syllabus.md",
+      "id": "mains/Essay/essay_syllabus.md",
+      "title": "UPSC CSE Mains — Paper I: Essay Syllabus",
+      "group": "mains",
+      "tags": [],
+      "inCount": 1,
+      "outCount": 0,
+      "type": "note"
+    },
+    {
+      "id": "mains/GS_1/GS_1_syllabus.md",
       "title": "UPSC CSE Mains — General Studies Paper I (GS-1) Syllabus",
       "group": "mains",
       "tags": [],
@@ -363,25 +373,25 @@
       "type": "note"
     },
     {
-      "id": "mains/GS_2/syllabus.md",
+      "id": "mains/GS_2/GS_2_syllabus.md",
       "title": "UPSC CSE Mains — General Studies Paper II (GS-2) Syllabus",
       "group": "mains",
       "tags": [],
-      "inCount": 10,
+      "inCount": 1,
       "outCount": 0,
       "type": "note"
     },
     {
-      "id": "mains/GS_3/syllabus.md",
+      "id": "mains/GS_3/GS_3_syllabus.md",
       "title": "UPSC CSE Mains — General Studies Paper III (GS-3) Syllabus",
       "group": "mains",
       "tags": [],
-      "inCount": 16,
+      "inCount": 1,
       "outCount": 0,
       "type": "note"
     },
     {
-      "id": "mains/GS_4/syllabus.md",
+      "id": "mains/GS_4/GS_4_syllabus.md",
       "title": "UPSC CSE Mains — General Studies Paper IV (GS-4) Syllabus",
       "group": "mains",
       "tags": [],
@@ -390,7 +400,7 @@
       "type": "note"
     },
     {
-      "id": "prelims/CSAT/syllabus.md",
+      "id": "prelims/CSAT/csat_syllabus.md",
       "title": "UPSC CSE Prelims — Paper II: Civil Services Aptitude Test (CSAT) Syllabus",
       "group": "prelims",
       "tags": [],
@@ -399,11 +409,11 @@
       "type": "note"
     },
     {
-      "id": "prelims/GS/syllabus.md",
+      "id": "prelims/GS/gs_pre_syllabus.md",
       "title": "UPSC CSE Prelims — Paper I: General Studies (GS) Syllabus",
       "group": "prelims",
       "tags": [],
-      "inCount": 20,
+      "inCount": 1,
       "outCount": 0,
       "type": "note"
     }
@@ -411,32 +421,37 @@
   "edges": [
     {
       "source": "README.md",
-      "target": "prelims/GS/syllabus.md",
+      "target": "prelims/GS/gs_pre_syllabus.md",
       "kind": "link"
     },
     {
       "source": "README.md",
-      "target": "prelims/CSAT/syllabus.md",
+      "target": "prelims/CSAT/csat_syllabus.md",
       "kind": "link"
     },
     {
       "source": "README.md",
-      "target": "mains/GS_1/syllabus.md",
+      "target": "mains/Essay/essay_syllabus.md",
       "kind": "link"
     },
     {
       "source": "README.md",
-      "target": "mains/GS_2/syllabus.md",
+      "target": "mains/GS_1/GS_1_syllabus.md",
       "kind": "link"
     },
     {
       "source": "README.md",
-      "target": "mains/GS_3/syllabus.md",
+      "target": "mains/GS_2/GS_2_syllabus.md",
       "kind": "link"
     },
     {
       "source": "README.md",
-      "target": "mains/GS_4/syllabus.md",
+      "target": "mains/GS_3/GS_3_syllabus.md",
+      "kind": "link"
+    },
+    {
+      "source": "README.md",
+      "target": "mains/GS_4/GS_4_syllabus.md",
       "kind": "link"
     },
     {
@@ -446,227 +461,12 @@
     },
     {
       "source": "Current_Affairs/concentrated_poppy_straw.md",
-      "target": "prelims/GS/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/concentrated_poppy_straw.md",
-      "target": "mains/GS_3/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/concentrated_poppy_straw.md",
       "target": "Sources/government.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/PIB/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068.md",
-      "target": "prelims/GS/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/PIB/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068.md",
-      "target": "mains/GS_3/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/PIB/2026-11-29_india-showcases-manufacturing-strength-and-diverse-product-portfolio-a_2343460.md",
-      "target": "prelims/GS/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/PIB/2026-11-29_india-showcases-manufacturing-strength-and-diverse-product-portfolio-a_2343460.md",
-      "target": "mains/GS_3/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/PIB/2026-11-29_indian-railways-approves-final-location-survey-for-kakdwip-gangasagar_2343433.md",
-      "target": "prelims/GS/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/PIB/2026-11-29_indian-railways-approves-final-location-survey-for-kakdwip-gangasagar_2343433.md",
-      "target": "mains/GS_3/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/PIB/2026-11-29_power-ministers-conference-concludes-with-state-and-ut-deliberations-o_2343436.md",
-      "target": "prelims/GS/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/PIB/2026-11-29_power-ministers-conference-concludes-with-state-and-ut-deliberations-o_2343436.md",
-      "target": "mains/GS_2/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/PIB/2026-11-29_power-ministers-conference-concludes-with-state-and-ut-deliberations-o_2343436.md",
-      "target": "mains/GS_3/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/PIB/2026-11-30_india-and-philippines-explore-expanded-avenues-for-joint-research-co-d_2343832.md",
-      "target": "prelims/GS/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/PIB/2026-11-30_india-and-philippines-explore-expanded-avenues-for-joint-research-co-d_2343832.md",
-      "target": "mains/GS_3/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/PIB/2026-11-30_itu-plenipotentiary-conference-2026-pp-26-concludes-in-doha_2343836.md",
-      "target": "prelims/GS/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/PIB/2026-11-30_itu-plenipotentiary-conference-2026-pp-26-concludes-in-doha_2343836.md",
-      "target": "mains/GS_2/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/PIB/2026-11-30_itu-plenipotentiary-conference-2026-pp-26-concludes-in-doha_2343836.md",
-      "target": "mains/GS_3/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/PIB/2026-11-30_press-communique_2344018.md",
-      "target": "prelims/GS/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/PIB/2026-11-30_press-communique_2344018.md",
-      "target": "mains/GS_2/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/PIB/2026-11-30_prime-minister-lauds-attainment-of-first-criticality-by-rapp-8-in-raja_2344068.md",
-      "target": "prelims/GS/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/PIB/2026-11-30_prime-minister-lauds-attainment-of-first-criticality-by-rapp-8-in-raja_2344068.md",
-      "target": "mains/GS_2/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/PIB/2026-11-30_prime-minister-shares-an-article-highlighting-that-climate-action-must_2343709.md",
-      "target": "prelims/GS/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/PIB/2026-11-30_prime-minister-shares-an-article-highlighting-that-climate-action-must_2343709.md",
-      "target": "mains/GS_2/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/PIB/2026-11-30_prime-minister-shares-an-article-highlighting-that-climate-action-must_2343709.md",
-      "target": "mains/GS_3/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/PIB/2026-11-30_trai-releases-amendments-to-three-regulations-on-interconnection-matte_2343801.md",
-      "target": "prelims/GS/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/PIB/2026-11-30_trai-releases-amendments-to-three-regulations-on-interconnection-matte_2343801.md",
-      "target": "mains/GS_3/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/PIB/2026-12-01_digital-india-bhashini-division-gains-global-recognition-featured-in-u_2344284.md",
-      "target": "prelims/GS/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/PIB/2026-12-01_digital-india-bhashini-division-gains-global-recognition-featured-in-u_2344284.md",
-      "target": "mains/GS_2/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/PIB/2026-12-01_digital-india-bhashini-division-gains-global-recognition-featured-in-u_2344284.md",
-      "target": "mains/GS_3/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/PIB/2026-12-01_india-advances-towards-unaids-95-95-95-targets-records-60-6-decline-in_2344250.md",
-      "target": "prelims/GS/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/PIB/2026-12-01_india-advances-towards-unaids-95-95-95-targets-records-60-6-decline-in_2344250.md",
-      "target": "mains/GS_2/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/PIB/2026-12-01_paddy-harvesting-season-2026-ends-reduction-of-over-90-in-cumulative-p_2344468.md",
-      "target": "prelims/GS/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/PIB/2026-12-01_paddy-harvesting-season-2026-ends-reduction-of-over-90-in-cumulative-p_2344468.md",
-      "target": "mains/GS_3/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/PIB/2026-12-02_ministry-of-panchayati-raj-to-launch-panchayat-advancement-index-pai-3_2344928.md",
-      "target": "prelims/GS/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/PIB/2026-12-02_ministry-of-panchayati-raj-to-launch-panchayat-advancement-index-pai-3_2344928.md",
-      "target": "mains/GS_2/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/PIB/2026-12-02_panchayat-advancement-index-pai_2344854.md",
-      "target": "prelims/GS/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/PIB/2026-12-02_panchayat-advancement-index-pai_2344854.md",
-      "target": "mains/GS_3/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/PIB/2026-12-03_new-wearable-paper-sensor-can-screen-for-cystic-fibrosis-in-resource-p_2345215.md",
-      "target": "prelims/GS/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/PIB/2026-12-03_new-wearable-paper-sensor-can-screen-for-cystic-fibrosis-in-resource-p_2345215.md",
-      "target": "mains/GS_3/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/PIB/2026-12-03_star-explosion-revealing-link-between-two-types-of-supernovae-provide_2345213.md",
-      "target": "prelims/GS/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Current_Affairs/PIB/2026-12-03_star-explosion-revealing-link-between-two-types-of-supernovae-provide_2345213.md",
-      "target": "mains/GS_3/syllabus.md",
       "kind": "link"
     },
     {
       "source": "Sources/government.md",
       "target": "README.md",
-      "kind": "link"
-    },
-    {
-      "source": "Sources/government.md",
-      "target": "prelims/GS/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Sources/government.md",
-      "target": "mains/GS_2/syllabus.md",
-      "kind": "link"
-    },
-    {
-      "source": "Sources/government.md",
-      "target": "mains/GS_3/syllabus.md",
       "kind": "link"
     },
     {
@@ -681,257 +481,49 @@
     }
   ],
   "backlinks": {
-    "prelims/GS/syllabus.md": [
+    "prelims/GS/gs_pre_syllabus.md": [
       {
         "source": "README.md",
         "sourceTitle": "UPSC Civil Services Examination (CSE) — Preparation Workspace",
         "snippet": "**Paper I — General Studies** (syllabus)"
-      },
-      {
-        "source": "Current_Affairs/concentrated_poppy_straw.md",
-        "sourceTitle": "Concentrated Poppy Straw (CPS) — Government Opium & Alkaloid Factories (GOAF)",
-        "snippet": "Prelims GS Syllabus"
-      },
-      {
-        "source": "Current_Affairs/PIB/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068.md",
-        "sourceTitle": "Indian Railways Achieves Breakthrough in 5.3-km-long Tunnel No. 10 of Sivok-Rangpo New Line Project",
-        "snippet": "Prelims GS Syllabus"
-      },
-      {
-        "source": "Current_Affairs/PIB/2026-11-29_india-showcases-manufacturing-strength-and-diverse-product-portfolio-a_2343460.md",
-        "sourceTitle": "India Showcases Manufacturing Strength and Diverse Product Portfolio at 21st Lomé International Fair in Togo",
-        "snippet": "Prelims GS Syllabus"
-      },
-      {
-        "source": "Current_Affairs/PIB/2026-11-29_indian-railways-approves-final-location-survey-for-kakdwip-gangasagar_2343433.md",
-        "sourceTitle": "Indian Railways Approves Final Location Survey for Kakdwip-Gangasagar New Railway Line in West Bengal",
-        "snippet": "Prelims GS Syllabus"
-      },
-      {
-        "source": "Current_Affairs/PIB/2026-11-29_power-ministers-conference-concludes-with-state-and-ut-deliberations-o_2343436.md",
-        "sourceTitle": "Power Ministers’ Conference concludes with State and UT deliberations on key Power Sector Reforms",
-        "snippet": "Prelims GS Syllabus"
-      },
-      {
-        "source": "Current_Affairs/PIB/2026-11-30_india-and-philippines-explore-expanded-avenues-for-joint-research-co-d_2343832.md",
-        "sourceTitle": "India and Philippines explore expanded avenues for joint research, co-development & co-production of defence equipment during 6th JDCC meeting",
-        "snippet": "Prelims GS Syllabus"
-      },
-      {
-        "source": "Current_Affairs/PIB/2026-11-30_itu-plenipotentiary-conference-2026-pp-26-concludes-in-doha_2343836.md",
-        "sourceTitle": "ITU Plenipotentiary Conference 2026 (PP-26) Concludes in Doha",
-        "snippet": "Prelims GS Syllabus"
-      },
-      {
-        "source": "Current_Affairs/PIB/2026-11-30_press-communique_2344018.md",
-        "sourceTitle": "PRESS COMMUNIQUE",
-        "snippet": "Prelims GS Syllabus"
-      },
-      {
-        "source": "Current_Affairs/PIB/2026-11-30_prime-minister-lauds-attainment-of-first-criticality-by-rapp-8-in-raja_2344068.md",
-        "sourceTitle": "Prime Minister lauds attainment of first criticality by RAPP-8 in Rajasthan as a major milestone in India’s nuclear energy journey",
-        "snippet": "Prelims GS Syllabus"
-      },
-      {
-        "source": "Current_Affairs/PIB/2026-11-30_prime-minister-shares-an-article-highlighting-that-climate-action-must_2343709.md",
-        "sourceTitle": "Prime Minister shares an article highlighting that climate action must go hand in hand with climate justice",
-        "snippet": "Prelims GS Syllabus"
-      },
-      {
-        "source": "Current_Affairs/PIB/2026-11-30_trai-releases-amendments-to-three-regulations-on-interconnection-matte_2343801.md",
-        "sourceTitle": "TRAI releases amendments to three regulations on interconnection matters",
-        "snippet": "Prelims GS Syllabus"
-      },
-      {
-        "source": "Current_Affairs/PIB/2026-12-01_digital-india-bhashini-division-gains-global-recognition-featured-in-u_2344284.md",
-        "sourceTitle": "Digital India BHASHINI Division Gains Global Recognition, Featured in UNDP’s Atlas of Innovation in Public Communication",
-        "snippet": "Prelims GS Syllabus"
-      },
-      {
-        "source": "Current_Affairs/PIB/2026-12-01_india-advances-towards-unaids-95-95-95-targets-records-60-6-decline-in_2344250.md",
-        "sourceTitle": "India Advances Towards UNAIDS 95-95-95 Targets, Records 60.6% Decline in New HIV Infections and 89.1% Drop in AIDS-Related Deaths Since 2010",
-        "snippet": "Prelims GS Syllabus"
-      },
-      {
-        "source": "Current_Affairs/PIB/2026-12-01_paddy-harvesting-season-2026-ends-reduction-of-over-90-in-cumulative-p_2344468.md",
-        "sourceTitle": "Paddy Harvesting Season 2026 ends; Reduction of over 90% in Cumulative Paddy Farm Fire Incidents in Punjab, Haryana, and other parts of Delhi-NCR over 2021",
-        "snippet": "Prelims GS Syllabus"
-      },
-      {
-        "source": "Current_Affairs/PIB/2026-12-02_ministry-of-panchayati-raj-to-launch-panchayat-advancement-index-pai-3_2344928.md",
-        "sourceTitle": "Ministry of Panchayati Raj to launch Panchayat Advancement Index (PAI) 3.0 on 4th December in New Delhi",
-        "snippet": "Prelims GS Syllabus"
-      },
-      {
-        "source": "Current_Affairs/PIB/2026-12-02_panchayat-advancement-index-pai_2344854.md",
-        "sourceTitle": "Panchayat Advancement Index (PAI)",
-        "snippet": "Prelims GS Syllabus"
-      },
-      {
-        "source": "Current_Affairs/PIB/2026-12-03_new-wearable-paper-sensor-can-screen-for-cystic-fibrosis-in-resource-p_2345215.md",
-        "sourceTitle": "New wearable paper sensor can screen for cystic fibrosis in resource poor settings",
-        "snippet": "Prelims GS Syllabus"
-      },
-      {
-        "source": "Current_Affairs/PIB/2026-12-03_star-explosion-revealing-link-between-two-types-of-supernovae-provide_2345213.md",
-        "sourceTitle": "Star explosion revealing link between two types of supernovae provide fresh insights on their classification",
-        "snippet": "Prelims GS Syllabus"
-      },
-      {
-        "source": "Sources/government.md",
-        "sourceTitle": "Official Government of India (GOI) Websites & Portals",
-        "snippet": "Prelims GS Syllabus"
       }
     ],
-    "prelims/CSAT/syllabus.md": [
+    "prelims/CSAT/csat_syllabus.md": [
       {
         "source": "README.md",
         "sourceTitle": "UPSC Civil Services Examination (CSE) — Preparation Workspace",
         "snippet": "**Paper II — CSAT** (syllabus)"
       }
     ],
-    "mains/GS_1/syllabus.md": [
+    "mains/Essay/essay_syllabus.md": [
+      {
+        "source": "README.md",
+        "sourceTitle": "UPSC Civil Services Examination (CSE) — Preparation Workspace",
+        "snippet": "**Paper I — Essay** (syllabus) — *2 essays across Sections A & B* (250 marks | 3 hours)"
+      }
+    ],
+    "mains/GS_1/GS_1_syllabus.md": [
       {
         "source": "README.md",
         "sourceTitle": "UPSC Civil Services Examination (CSE) — Preparation Workspace",
         "snippet": "**GS Paper I** (syllabus) — *Indian Heritage and Culture, History and Geography of the World and Society* (250 marks | 3 hours)"
       }
     ],
-    "mains/GS_2/syllabus.md": [
+    "mains/GS_2/GS_2_syllabus.md": [
       {
         "source": "README.md",
         "sourceTitle": "UPSC Civil Services Examination (CSE) — Preparation Workspace",
         "snippet": "**GS Paper II** (syllabus) — *Governance, Constitution, Polity, Social Justice and International Relations* (250 marks | 3 hours)"
-      },
-      {
-        "source": "Current_Affairs/PIB/2026-11-29_power-ministers-conference-concludes-with-state-and-ut-deliberations-o_2343436.md",
-        "sourceTitle": "Power Ministers’ Conference concludes with State and UT deliberations on key Power Sector Reforms",
-        "snippet": "Mains GS-2 Syllabus (Polity, Governance, Social Justice, IR)"
-      },
-      {
-        "source": "Current_Affairs/PIB/2026-11-30_itu-plenipotentiary-conference-2026-pp-26-concludes-in-doha_2343836.md",
-        "sourceTitle": "ITU Plenipotentiary Conference 2026 (PP-26) Concludes in Doha",
-        "snippet": "Mains GS-2 Syllabus (Polity, Governance, Social Justice, IR)"
-      },
-      {
-        "source": "Current_Affairs/PIB/2026-11-30_press-communique_2344018.md",
-        "sourceTitle": "PRESS COMMUNIQUE",
-        "snippet": "Mains GS-2 Syllabus (Polity, Governance, Social Justice, IR)"
-      },
-      {
-        "source": "Current_Affairs/PIB/2026-11-30_prime-minister-lauds-attainment-of-first-criticality-by-rapp-8-in-raja_2344068.md",
-        "sourceTitle": "Prime Minister lauds attainment of first criticality by RAPP-8 in Rajasthan as a major milestone in India’s nuclear energy journey",
-        "snippet": "Mains GS-2 Syllabus (Polity, Governance, Social Justice, IR)"
-      },
-      {
-        "source": "Current_Affairs/PIB/2026-11-30_prime-minister-shares-an-article-highlighting-that-climate-action-must_2343709.md",
-        "sourceTitle": "Prime Minister shares an article highlighting that climate action must go hand in hand with climate justice",
-        "snippet": "Mains GS-2 Syllabus (Polity, Governance, Social Justice, IR)"
-      },
-      {
-        "source": "Current_Affairs/PIB/2026-12-01_digital-india-bhashini-division-gains-global-recognition-featured-in-u_2344284.md",
-        "sourceTitle": "Digital India BHASHINI Division Gains Global Recognition, Featured in UNDP’s Atlas of Innovation in Public Communication",
-        "snippet": "Mains GS-2 Syllabus (Polity, Governance, Social Justice, IR)"
-      },
-      {
-        "source": "Current_Affairs/PIB/2026-12-01_india-advances-towards-unaids-95-95-95-targets-records-60-6-decline-in_2344250.md",
-        "sourceTitle": "India Advances Towards UNAIDS 95-95-95 Targets, Records 60.6% Decline in New HIV Infections and 89.1% Drop in AIDS-Related Deaths Since 2010",
-        "snippet": "Mains GS-2 Syllabus (Polity, Governance, Social Justice, IR)"
-      },
-      {
-        "source": "Current_Affairs/PIB/2026-12-02_ministry-of-panchayati-raj-to-launch-panchayat-advancement-index-pai-3_2344928.md",
-        "sourceTitle": "Ministry of Panchayati Raj to launch Panchayat Advancement Index (PAI) 3.0 on 4th December in New Delhi",
-        "snippet": "Mains GS-2 Syllabus (Polity, Governance, Social Justice, IR)"
-      },
-      {
-        "source": "Sources/government.md",
-        "sourceTitle": "Official Government of India (GOI) Websites & Portals",
-        "snippet": "Mains GS-2 Syllabus (Polity & Governance)"
       }
     ],
-    "mains/GS_3/syllabus.md": [
+    "mains/GS_3/GS_3_syllabus.md": [
       {
         "source": "README.md",
         "sourceTitle": "UPSC Civil Services Examination (CSE) — Preparation Workspace",
         "snippet": "**GS Paper III** (syllabus) — *Technology, Economic Development, Bio-diversity, Environment, Security and Disaster Management* (250 marks | 3 hours)"
-      },
-      {
-        "source": "Current_Affairs/concentrated_poppy_straw.md",
-        "sourceTitle": "Concentrated Poppy Straw (CPS) — Government Opium & Alkaloid Factories (GOAF)",
-        "snippet": "Mains GS-3 Syllabus (Economy, Agriculture, S&T, Internal Security)"
-      },
-      {
-        "source": "Current_Affairs/PIB/2026-11-28_indian-railways-achieves-breakthrough-in-5-3-km-long-tunnel-no-10-of-s_2343068.md",
-        "sourceTitle": "Indian Railways Achieves Breakthrough in 5.3-km-long Tunnel No. 10 of Sivok-Rangpo New Line Project",
-        "snippet": "Mains GS-3 Syllabus (Economy, Infra, S&T, Environment, Security)"
-      },
-      {
-        "source": "Current_Affairs/PIB/2026-11-29_india-showcases-manufacturing-strength-and-diverse-product-portfolio-a_2343460.md",
-        "sourceTitle": "India Showcases Manufacturing Strength and Diverse Product Portfolio at 21st Lomé International Fair in Togo",
-        "snippet": "Mains GS-3 Syllabus (Economy, Infra, S&T, Environment, Security)"
-      },
-      {
-        "source": "Current_Affairs/PIB/2026-11-29_indian-railways-approves-final-location-survey-for-kakdwip-gangasagar_2343433.md",
-        "sourceTitle": "Indian Railways Approves Final Location Survey for Kakdwip-Gangasagar New Railway Line in West Bengal",
-        "snippet": "Mains GS-3 Syllabus (Economy, Infra, S&T, Environment, Security)"
-      },
-      {
-        "source": "Current_Affairs/PIB/2026-11-29_power-ministers-conference-concludes-with-state-and-ut-deliberations-o_2343436.md",
-        "sourceTitle": "Power Ministers’ Conference concludes with State and UT deliberations on key Power Sector Reforms",
-        "snippet": "Mains GS-3 Syllabus (Economy, Infra, S&T, Environment, Security)"
-      },
-      {
-        "source": "Current_Affairs/PIB/2026-11-30_india-and-philippines-explore-expanded-avenues-for-joint-research-co-d_2343832.md",
-        "sourceTitle": "India and Philippines explore expanded avenues for joint research, co-development & co-production of defence equipment during 6th JDCC meeting",
-        "snippet": "Mains GS-3 Syllabus (Economy, Infra, S&T, Environment, Security)"
-      },
-      {
-        "source": "Current_Affairs/PIB/2026-11-30_itu-plenipotentiary-conference-2026-pp-26-concludes-in-doha_2343836.md",
-        "sourceTitle": "ITU Plenipotentiary Conference 2026 (PP-26) Concludes in Doha",
-        "snippet": "Mains GS-3 Syllabus (Economy, Infra, S&T, Environment, Security)"
-      },
-      {
-        "source": "Current_Affairs/PIB/2026-11-30_prime-minister-shares-an-article-highlighting-that-climate-action-must_2343709.md",
-        "sourceTitle": "Prime Minister shares an article highlighting that climate action must go hand in hand with climate justice",
-        "snippet": "Mains GS-3 Syllabus (Economy, Infra, S&T, Environment, Security)"
-      },
-      {
-        "source": "Current_Affairs/PIB/2026-11-30_trai-releases-amendments-to-three-regulations-on-interconnection-matte_2343801.md",
-        "sourceTitle": "TRAI releases amendments to three regulations on interconnection matters",
-        "snippet": "Mains GS-3 Syllabus (Economy, Infra, S&T, Environment, Security)"
-      },
-      {
-        "source": "Current_Affairs/PIB/2026-12-01_digital-india-bhashini-division-gains-global-recognition-featured-in-u_2344284.md",
-        "sourceTitle": "Digital India BHASHINI Division Gains Global Recognition, Featured in UNDP’s Atlas of Innovation in Public Communication",
-        "snippet": "Mains GS-3 Syllabus (Economy, Infra, S&T, Environment, Security)"
-      },
-      {
-        "source": "Current_Affairs/PIB/2026-12-01_paddy-harvesting-season-2026-ends-reduction-of-over-90-in-cumulative-p_2344468.md",
-        "sourceTitle": "Paddy Harvesting Season 2026 ends; Reduction of over 90% in Cumulative Paddy Farm Fire Incidents in Punjab, Haryana, and other parts of Delhi-NCR over 2021",
-        "snippet": "Mains GS-3 Syllabus (Economy, Infra, S&T, Environment, Security)"
-      },
-      {
-        "source": "Current_Affairs/PIB/2026-12-02_panchayat-advancement-index-pai_2344854.md",
-        "sourceTitle": "Panchayat Advancement Index (PAI)",
-        "snippet": "Mains GS-3 Syllabus (Economy, Infra, S&T, Environment, Security)"
-      },
-      {
-        "source": "Current_Affairs/PIB/2026-12-03_new-wearable-paper-sensor-can-screen-for-cystic-fibrosis-in-resource-p_2345215.md",
-        "sourceTitle": "New wearable paper sensor can screen for cystic fibrosis in resource poor settings",
-        "snippet": "Mains GS-3 Syllabus (Economy, Infra, S&T, Environment, Security)"
-      },
-      {
-        "source": "Current_Affairs/PIB/2026-12-03_star-explosion-revealing-link-between-two-types-of-supernovae-provide_2345213.md",
-        "sourceTitle": "Star explosion revealing link between two types of supernovae provide fresh insights on their classification",
-        "snippet": "Mains GS-3 Syllabus (Economy, Infra, S&T, Environment, Security)"
-      },
-      {
-        "source": "Sources/government.md",
-        "sourceTitle": "Official Government of India (GOI) Websites & Portals",
-        "snippet": "Mains GS-3 Syllabus (Economy, S&T, Environment, Security)"
       }
     ],
-    "mains/GS_4/syllabus.md": [
+    "mains/GS_4/GS_4_syllabus.md": [
       {
         "source": "README.md",
         "sourceTitle": "UPSC Civil Services Examination (CSE) — Preparation Workspace",
@@ -1198,17 +790,26 @@
     "interview/syllabus.md": "interview/syllabus.md",
     "interview/syllabus": "interview/syllabus.md",
     "syllabus": "interview/syllabus.md",
-    "mains/gs_1/syllabus.md": "mains/GS_1/syllabus.md",
-    "mains/gs_1/syllabus": "mains/GS_1/syllabus.md",
-    "mains/gs_2/syllabus.md": "mains/GS_2/syllabus.md",
-    "mains/gs_2/syllabus": "mains/GS_2/syllabus.md",
-    "mains/gs_3/syllabus.md": "mains/GS_3/syllabus.md",
-    "mains/gs_3/syllabus": "mains/GS_3/syllabus.md",
-    "mains/gs_4/syllabus.md": "mains/GS_4/syllabus.md",
-    "mains/gs_4/syllabus": "mains/GS_4/syllabus.md",
-    "prelims/csat/syllabus.md": "prelims/CSAT/syllabus.md",
-    "prelims/csat/syllabus": "prelims/CSAT/syllabus.md",
-    "prelims/gs/syllabus.md": "prelims/GS/syllabus.md",
-    "prelims/gs/syllabus": "prelims/GS/syllabus.md"
+    "mains/essay/essay_syllabus.md": "mains/Essay/essay_syllabus.md",
+    "mains/essay/essay_syllabus": "mains/Essay/essay_syllabus.md",
+    "essay_syllabus": "mains/Essay/essay_syllabus.md",
+    "mains/gs_1/gs_1_syllabus.md": "mains/GS_1/GS_1_syllabus.md",
+    "mains/gs_1/gs_1_syllabus": "mains/GS_1/GS_1_syllabus.md",
+    "gs_1_syllabus": "mains/GS_1/GS_1_syllabus.md",
+    "mains/gs_2/gs_2_syllabus.md": "mains/GS_2/GS_2_syllabus.md",
+    "mains/gs_2/gs_2_syllabus": "mains/GS_2/GS_2_syllabus.md",
+    "gs_2_syllabus": "mains/GS_2/GS_2_syllabus.md",
+    "mains/gs_3/gs_3_syllabus.md": "mains/GS_3/GS_3_syllabus.md",
+    "mains/gs_3/gs_3_syllabus": "mains/GS_3/GS_3_syllabus.md",
+    "gs_3_syllabus": "mains/GS_3/GS_3_syllabus.md",
+    "mains/gs_4/gs_4_syllabus.md": "mains/GS_4/GS_4_syllabus.md",
+    "mains/gs_4/gs_4_syllabus": "mains/GS_4/GS_4_syllabus.md",
+    "gs_4_syllabus": "mains/GS_4/GS_4_syllabus.md",
+    "prelims/csat/csat_syllabus.md": "prelims/CSAT/csat_syllabus.md",
+    "prelims/csat/csat_syllabus": "prelims/CSAT/csat_syllabus.md",
+    "csat_syllabus": "prelims/CSAT/csat_syllabus.md",
+    "prelims/gs/gs_pre_syllabus.md": "prelims/GS/gs_pre_syllabus.md",
+    "prelims/gs/gs_pre_syllabus": "prelims/GS/gs_pre_syllabus.md",
+    "gs_pre_syllabus": "prelims/GS/gs_pre_syllabus.md"
   }
 }

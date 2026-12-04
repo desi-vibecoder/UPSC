@@ -22,11 +22,12 @@
     "Sources/government.md",
     "Sources/non_government.md",
     "interview/syllabus.md",
-    "mains/GS_1/syllabus.md",
-    "mains/GS_2/syllabus.md",
-    "mains/GS_3/syllabus.md",
-    "mains/GS_4/syllabus.md",
-    "prelims/CSAT/syllabus.md",
-    "prelims/GS/syllabus.md"
+    "mains/Essay/essay_syllabus.md",
+    "mains/GS_1/GS_1_syllabus.md",
+    "mains/GS_2/GS_2_syllabus.md",
+    "mains/GS_3/GS_3_syllabus.md",
+    "mains/GS_4/GS_4_syllabus.md",
+    "prelims/CSAT/csat_syllabus.md",
+    "prelims/GS/gs_pre_syllabus.md"
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T19:32:51.402972+00:00",
+  "generated_at": "2026-12-04T01:06:05.539997+00:00",
   "docs": [
     {
       "id": "README.md",
@@ -7,7 +7,7 @@
       "tags": [],
       "lines": [
         "UPSC Civil Services Examination (CSE) — Preparation Workspace",
-        "This workspace is organized into the three stages of the UPSC Civil Services Examination plus Current Affairs, with dedicated folders and syllabus.md files in Markdown format.",
+        "This workspace is organized into the three stages of the UPSC Civil Services Examination plus Current Affairs, with dedicated folders and syllabus files in Markdown format.",
         "Exam Stages & Directory Structure",
         "Preliminary Examination (prelims/)",
         "Objective-type screening test (marks are not counted toward the final merit list).",
@@ -17,6 +17,7 @@
         "200 marks | 2 hours | 80 MCQs | Qualifying (minimum 33% / 66 marks)",
         "Main Examination (mains/)",
         "Written descriptive examination (9 papers total: 2 qualifying language papers + 7 merit-counting papers totaling 1,750 marks, including Essay, GS I–IV, and Optional I–II).",
+        "Paper I — Essay (syllabus) — 2 essays across Sections A & B (250 marks | 3 hours)",
         "GS Paper I (syllabus) — Indian Heritage and Culture, History and Geography of the World and Society (250 marks | 3 hours)",
         "GS Paper II (syllabus) — Governance, Constitution, Polity, Social Justice and International Relations (250 marks | 3 hours)",
         "GS Paper III (syllabus) — Technology, Economic Development, Bio-diversity, Environment, Security and Disaster Management (250 marks | 3 hours)",
@@ -1035,7 +1036,34 @@
       ]
     },
     {
-      "id": "mains/GS_1/syllabus.md",
+      "id": "mains/Essay/essay_syllabus.md",
+      "title": "UPSC CSE Mains — Paper I: Essay Syllabus",
+      "tags": [],
+      "lines": [
+        "UPSC CSE Mains — Paper I: Essay Syllabus",
+        "Exam Pattern",
+        "Paper: Paper I in the Mains Examination scheme (Essay)",
+        "Maximum Marks: 250 (2 essays × 125 marks each)",
+        "Duration: 3 Hours",
+        "Format: Descriptive / conventional, divided into Section A and Section B (4 topics in each section; candidates must write one essay from each section, typically ~1,000–1,200 words per essay)",
+        "Merit Weightage: Counted toward the written Mains total (1,750 marks) and final merit (2,025 marks)",
+        "Official Syllabus",
+        "\"Candidates may be required to write essays on multiple topics. They will be expected to keep closely to the subject of the essay, to arrange their ideas in an orderly fashion, and to write concisely. Credit will be given for effective and exact expression.\"",
+        "Paper Structure & Scope",
+        "Section A",
+        "Typically features philosophical, abstract, reflective, or value-oriented prompts (choosing 1 out of 4 topics).",
+        "Section B",
+        "Typically features contemporary socio-economic, political, governance, scientific, environmental, or policy-oriented themes (choosing 1 out of 4 topics).",
+        "Evaluation & Medium Notes",
+        "Core Evaluation Criteria:",
+        "Staying closely aligned with the chosen subject/topic",
+        "Orderly, coherent, and logical arrangement of ideas",
+        "Conciseness, clarity, and effective, exact expression",
+        "Language Medium: The question paper is set in Hindi and English. Candidates may write the essay in English or in any one of the languages included in the Eighth Schedule of the Constitution of India, as opted for in their application form."
+      ]
+    },
+    {
+      "id": "mains/GS_1/GS_1_syllabus.md",
       "title": "UPSC CSE Mains — General Studies Paper I (GS-1) Syllabus",
       "tags": [],
       "lines": [
@@ -1067,7 +1095,7 @@
       ]
     },
     {
-      "id": "mains/GS_2/syllabus.md",
+      "id": "mains/GS_2/GS_2_syllabus.md",
       "title": "UPSC CSE Mains — General Studies Paper II (GS-2) Syllabus",
       "tags": [],
       "lines": [
@@ -1106,7 +1134,7 @@
       ]
     },
     {
-      "id": "mains/GS_3/syllabus.md",
+      "id": "mains/GS_3/GS_3_syllabus.md",
       "title": "UPSC CSE Mains — General Studies Paper III (GS-3) Syllabus",
       "tags": [],
       "lines": [
@@ -1147,7 +1175,7 @@
       ]
     },
     {
-      "id": "mains/GS_4/syllabus.md",
+      "id": "mains/GS_4/GS_4_syllabus.md",
       "title": "UPSC CSE Mains — General Studies Paper IV (GS-4) Syllabus",
       "tags": [],
       "lines": [
@@ -1182,7 +1210,7 @@
       ]
     },
     {
-      "id": "prelims/CSAT/syllabus.md",
+      "id": "prelims/CSAT/csat_syllabus.md",
       "title": "UPSC CSE Prelims — Paper II: Civil Services Aptitude Test (CSAT) Syllabus",
       "tags": [],
       "lines": [
@@ -1208,7 +1236,7 @@
       ]
     },
     {
-      "id": "prelims/GS/syllabus.md",
+      "id": "prelims/GS/gs_pre_syllabus.md",
       "title": "UPSC CSE Prelims — Paper I: General Studies (GS) Syllabus",
       "tags": [],
       "lines": [
